@@ -5,6 +5,7 @@ final class Content {
     public static function hooks() {
         add_action('init',[self::class,'types']);
         add_filter('posts_where',[self::class,'where'],PHP_INT_MAX,2);
+        add_filter('the_posts',[self::class,'random_visible_posts'],PHP_INT_MAX,2);
         add_action('pre_get_posts',function($query){if (!Members::reader()) $query->set('suppress_filters',false);});
         add_filter('comments_clauses',[self::class,'comments'],PHP_INT_MAX);
         add_filter('map_meta_cap',[self::class,'caps'],PHP_INT_MAX,4);
@@ -104,6 +105,11 @@ final class Content {
         if (!Members::reader()) {global $wpdb;$where.=' AND '.self::sql("{$wpdb->posts}.ID");}
         if(!current_user_can('atshme_manage_members')) {global $wpdb;$where.=" AND {$wpdb->posts}.post_author NOT IN (SELECT user_id FROM {$wpdb->usermeta} WHERE meta_key='_atshme_state' AND meta_value IN ('withdrawn','withdrawing'))";}
         return $where;
+    }
+    public static function random_visible_posts($posts,$query) {
+        if (!function_exists('wp_is_random_content_query') || !wp_is_random_content_query($query)) return $posts;
+        // Core can reuse a random selection pool; check the current audience before redirecting.
+        return array_values(array_filter($posts,static fn($post)=>!self::denied($post->ID)));
     }
     public static function comments($clauses) {
         if (!Members::reader()) {global $wpdb;$clauses['where'].=' AND '.self::sql("{$wpdb->comments}.comment_post_ID");}
