@@ -1,7 +1,7 @@
 # Translation catalog for atshift Members.
 # Licensed under GPL-2.0-or-later.
 msgid ""
-msgstr "Project-Id-Version: atshift Members 1.0.1\nReport-Msgid-Bugs-To: https://plugins.at-shift.net/\nPOT-Creation-Date: 2026-09-27 00:00+0000\nPO-Revision-Date: 2026-09-27 00:00+0000\nLast-Translator: atshift\nLanguage-Team: atshift\nLanguage: zh_TW\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Domain: atshift-members\n"
+msgstr "Project-Id-Version: atshift Members 1.0.4\nReport-Msgid-Bugs-To: https://plugins.at-shift.net/\nPOT-Creation-Date: 2026-09-27 00:00+0000\nPO-Revision-Date: 2026-09-27 00:00+0000\nLast-Translator: atshift\nLanguage-Team: atshift\nLanguage: zh_TW\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\nX-Domain: atshift-members\n"
 
 #: includes/class-profile.php:102
 msgid " (Optional)"
@@ -11,19 +11,19 @@ msgstr " （可選）"
 msgid " (Required)"
 msgstr " （必填）"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:463
 msgid " (default)"
 msgstr " （預設）"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:537
 msgid " (required)"
 msgstr " （必填）"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:521
 msgid " (user classification) "
 msgstr " （使用者分類） "
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid " Email Notifications"
 msgstr " 電子郵件通知"
 
@@ -33,7 +33,7 @@ msgstr " 和 "
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:620
+#: includes/class-admin.php:637
 msgid "%1$s specifies the public directory containing WordPress, and %2$s specifies members-only storage. WordPress must be able to read and write in the private directory."
 msgstr "%1$s指定包含WordPress的公共目錄，%2$s指定僅限會員的儲存。WordPress必須能夠在私人目錄中讀寫。"
 
@@ -45,31 +45,31 @@ msgstr "%1$s: %2$s"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:52
+#: includes/class-content.php:53
 msgid "%s Archives"
 msgstr "%s 檔案"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:54
+#: includes/class-content.php:55
 msgid "%s Attributes"
 msgstr "%s屬性"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:76
+#: includes/class-content.php:77
 msgid "%s Link"
 msgstr "%s連結"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:64
+#: includes/class-content.php:65
 msgid "%s List"
 msgstr "%s列表"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:62
+#: includes/class-content.php:63
 msgid "%s List Navigation"
 msgstr "%s列表導航"
 
@@ -81,31 +81,31 @@ msgstr "%s使配置個人資料欄位和擴充套件註冊、帳戶顯示和編�
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:68
+#: includes/class-content.php:69
 msgid "%s published privately."
 msgstr "%s 私人發布。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:66
+#: includes/class-content.php:67
 msgid "%s published."
 msgstr "%s發佈。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:70
+#: includes/class-content.php:71
 msgid "%s reverted to draft."
 msgstr "%s恢復為草案。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:72
+#: includes/class-content.php:73
 msgid "%s scheduled."
 msgstr "%s已安排。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:74
+#: includes/class-content.php:75
 msgid "%s updated."
 msgstr "%s已更新。"
 
@@ -121,7 +121,7 @@ msgstr "（無標題）"
 msgid ", "
 msgstr "、 "
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid ". Create an account if you do not have one."
 msgstr ".如果您沒有帳戶，請建立一個帳戶。"
 
@@ -137,27 +137,27 @@ msgstr "2.註冊和管理"
 msgid "3. Pro Add-on Features"
 msgstr "3.專業附加功能"
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid ": Access is temporarily suspended. The member cannot log in, but their information and content are retained. Change the status back to Active to restore access."
 msgstr "：訪問暫時暫停。會員無法登入，但他們的資訊和內容將被保留。將狀態更改回「活動」以恢復訪問權限。"
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid ": Can log in and use member features."
 msgstr "：可以登入並使用會員功能。"
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid ": Classification name; "
 msgstr "：分類名稱； "
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid ": Registration is awaiting review. The member cannot log in yet. Change the status to Active after reviewing their information."
 msgstr "：註冊正在等待審查。該會員還無法登入。在審查其資訊後，請將狀態更改為「已啟用」。"
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid ": Rejection reason"
 msgstr "：拒絕原因"
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid ": Requested classification; "
 msgstr "：請求的分類； "
 
@@ -165,17 +165,17 @@ msgstr "：請求的分類； "
 msgid "A closed account cannot be restored by removing its suspension."
 msgstr "無法透過解除暫停來恢復已關閉的帳戶。"
 
-#: includes/class-admin.php:365
+#: includes/class-admin.php:377
 msgid "A free plugin for adding fields such as phone numbers and arranging profile forms. It is optional: atshift Members can also provide basic name and biography fields on its own."
 msgstr "一個免費外掛，用於新增字段，如電話號碼，並安排個人資料表格。它是可選的：atshift Members也可以單獨提供基本姓名和簡歷字段。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:78
+#: includes/class-content.php:79
 msgid "A link to a %s."
 msgstr "指向%s的連結。"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:486
 msgid "A page for member account procedures."
 msgstr "一個關於會員帳戶程式的頁面。"
 
@@ -183,27 +183,31 @@ msgstr "一個關於會員帳戶程式的頁面。"
 msgid "A password reset was requested for your account. Follow this link to reset it.\n{link}\n\nIf you did not request this, please ignore this email."
 msgstr "您的帳戶已請求重置密碼。請點擊此連結重置密碼。\n\n{link}\n\n如果您沒有請求此內容，請忽略此 email。"
 
-#: includes/class-admin.php:562
+#: includes/class-admin.php:579
 msgid "A private key used to verify responses with Cloudflare. Saved values are never displayed. Leave this blank to keep the current key. If you change the site key, enter its matching secret key as well."
 msgstr "用於驗證與Cloudflare的響應的私鑰。儲存的值永遠不會顯示。將此留空以保留當前密鑰。如果您更改網站密鑰，請同時輸入其匹配的密鑰。"
 
-#: includes/class-admin.php:607
+#: includes/class-admin.php:624
 msgid "A small marker file is also placed in shared storage to verify the connection."
 msgstr "還在共享儲存中放置一個小型標記檔案，以驗證連線。"
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:356
+msgid "AI access via MCP"
+msgstr "透過 MCP 串接 AI"
+
+#: includes/class-admin.php:426
 msgid "About Member Status and Changes"
 msgstr "關於會員狀態和變更"
 
-#: includes/class-admin.php:606
+#: includes/class-admin.php:623
 msgid "Absolute Path to the Members-Only Storage Directory"
 msgstr "前往僅限會員的儲存目錄的絕對路徑"
 
-#: includes/class-admin.php:605
+#: includes/class-admin.php:622
 msgid "Absolute Path to the Public Directory Containing WordPress"
 msgstr "包含WordPress的公共目錄的絕對路徑"
 
-#: includes/class-admin.php:487
+#: includes/class-admin.php:504
 msgid "Accepting Member Registrations"
 msgstr "接受會員註冊"
 
@@ -243,7 +247,7 @@ msgstr "帳戶資訊"
 msgid "Activate"
 msgstr "啟用"
 
-#: includes/class-admin.php:409 includes/class-member-list-table.php:34 includes/class-members.php:5
+#: includes/class-admin.php:426 includes/class-member-list-table.php:34 includes/class-members.php:5
 msgid "Active"
 msgstr "已啟用"
 
@@ -251,21 +255,21 @@ msgstr "已啟用"
 msgid "Active members"
 msgstr "活躍會員"
 
-#: includes/class-content.php:32
+#: includes/class-content.php:33
 msgid "Add New"
 msgstr "新增"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:34
+#: includes/class-content.php:35
 msgid "Add New %s"
 msgstr "新增新%s"
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Add a Turnstile widget for this site and register the domains where it will be used."
 msgstr "為此網站新增一個Turnstile小部件，並註冊將其使用的域名。"
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:545
 msgid "Add or Change Fields"
 msgstr "新增或更改欄位"
 
@@ -279,11 +283,11 @@ msgstr "新增 UPF 提供的個人資料圖片欄位。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:620
+#: includes/class-admin.php:637
 msgid "Add these settings to %s before the comment that says to stop editing. If they already exist, edit them instead of adding duplicates."
 msgstr "在說停止編輯的評論之前，將這些設定新增到%s中。如果它們已經存在，請編輯它們，而不是新增重複的設定。"
 
-#: includes/class-admin.php:358
+#: includes/class-admin.php:365
 msgid "Add tools for reviewing posts, sending announcements, and sharing responsibilities among staff."
 msgstr "新增用於審查文章、傳送公告以及在員工之間分享責任的工具。"
 
@@ -291,7 +295,7 @@ msgstr "新增用於審查文章、傳送公告以及在員工之間分享責任
 msgid "Additional Settings"
 msgstr "其他設定"
 
-#: includes/class-admin.php:371
+#: includes/class-admin.php:388
 msgid "Adds more design controls to the free atshift Freeform Login plugin. Use a custom logo and adjust the form's position, opacity, border, corner radius, and shadow. Button borders and shadows can also be customized."
 msgstr "為免費的atshift Freeform Login外掛新增更多設計控制。使用自定義徽標，並調整表單的位置、不透明度、邊框、角半徑和陰影。按鈕邊框和陰影也可以自定義。"
 
@@ -309,15 +313,15 @@ msgstr "全部"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:50
+#: includes/class-content.php:51
 msgid "All %s"
 msgstr "所有%s"
 
-#: includes/class-admin.php:380
+#: includes/class-admin.php:397
 msgid "All Members"
 msgstr "所有會員"
 
-#: includes/class-admin.php:385
+#: includes/class-admin.php:402
 msgid "Allowed User Categories"
 msgstr "允許的使用者類別"
 
@@ -329,11 +333,11 @@ msgstr "管理員需要驗證接收者帳戶是否已轉移內容。"
 msgid "An operation is in progress. Please try again."
 msgstr "操作正在進行中。請重試。"
 
-#: includes/class-admin.php:369
+#: includes/class-admin.php:386
 msgid "An optional plugin for styling your login page to match your site and enabling passkey login. It is not required for member registration."
 msgstr "一個可選外掛，用於為您的登入頁面進行定製，使其與您的網站匹配，並啟用密碼登入。它不適用於會員註冊。"
 
-#: includes/class-admin.php:360
+#: includes/class-admin.php:367
 msgid "Announcement Emails and Scheduling"
 msgstr "公告電子郵件和排程"
 
@@ -345,11 +349,15 @@ msgstr "套用"
 msgid "Approval or Access Restored"
 msgstr "核准或訪問恢復"
 
-#: includes/class-admin.php:451
+#: includes/class-admin.php:468
 msgid "Ask a site administrator to change the allowed post types."
 msgstr "請網站管理員更改允許的文章型別。"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:372
+msgid "Ask an AI assistant to check member counts, pending reviews, and delivery status within your scope. If the site administrator allows requests, you can submit post edits, classification changes, announcements, invitations, account suspensions, and permission changes for human approval."
+msgstr "你可以請 AI 助理查看管理範圍內的會員人數、待審核的申請及傳送狀態。如果網站管理員允許提交申請，你可以申請修改文章、變更會員分類、傳送公告、邀請會員、停用帳號或變更權限。申請須經人工核准才會生效。"
+
+#: includes/class-admin.php:368
 msgid "Assign post approvals, announcement delivery, and CSV member onboarding to individual staff members."
 msgstr "將職位核准、公告傳送和CSV會員入職分配給個別員工。"
 
@@ -369,15 +377,15 @@ msgstr "附加檔案"
 msgid "Attachment Visibility"
 msgstr "附件可見性"
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:544
 msgid "Authentication Features Available After Registration"
 msgstr "註冊後可使用的身份驗證功能"
 
-#: includes/class-admin.php:397
+#: includes/class-admin.php:414
 msgid "Author Links"
 msgstr "作者連結"
 
-#: includes/class-admin.php:441 includes/class-member-list-table.php:9
+#: includes/class-admin.php:458 includes/class-member-list-table.php:9
 msgid "Available Post Types"
 msgstr "可用的文章型別"
 
@@ -385,15 +393,15 @@ msgstr "可用的文章型別"
 msgid "Banned"
 msgstr "已封鎖"
 
-#: includes/class-admin.php:424
+#: includes/class-admin.php:441
 msgid "Banned accounts cannot log in. Accounts, content, and records are retained. Only a site administrator can restore access."
 msgstr "被禁止的帳戶無法登入。帳戶、內容和記錄將被保留。只有網站管理員才能恢復訪問權限。"
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:566
 msgid "Before launching a membership site, check any page caching plugins and server caches to prevent one member's information from being shown to someone else. "
 msgstr "在啟動會員網站之前，請檢查任何頁面快取外掛和伺服器快取，以防止某個會員的資訊顯示給其他人。 "
 
-#: includes/class-admin.php:607
+#: includes/class-admin.php:624
 msgid "Before saving, the plugin checks that it can create, read, and delete a test file in the specified directory."
 msgstr "在儲存之前，外掛會檢查它是否可以在指定的目錄中建立、讀取和刪除測試檔案。"
 
@@ -401,7 +409,7 @@ msgstr "在儲存之前，外掛會檢查它是否可以在指定的目錄中建
 msgid "Biography"
 msgstr "個人簡介"
 
-#: includes/class-admin.php:596
+#: includes/class-admin.php:613
 msgid "Body"
 msgstr "內文"
 
@@ -491,27 +499,27 @@ msgstr "更改可見性"
 msgid "Change posting permissions in Posting Settings."
 msgstr "在「發佈設定」中更改發佈權限。"
 
-#: includes/class-admin.php:436
+#: includes/class-admin.php:453
 msgid "Change role:"
 msgstr "更改角色："
 
-#: includes/class-admin.php:429
+#: includes/class-admin.php:446
 msgid "Change status:"
 msgstr "更改狀態："
 
-#: includes/class-admin.php:451
+#: includes/class-admin.php:468
 msgid "Change the allowed post types in Posting Settings."
 msgstr "更改「發佈設定」中的允許發佈型別。"
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid "Changing a member's status sends them a notification email and ends any active login sessions."
 msgstr "更改會員的狀態會向他們傳送通知email，並終止任何正在執行的登入會話。"
 
-#: includes/class-admin.php:548
+#: includes/class-admin.php:565
 msgid "Check Cache Settings Before Launch"
 msgstr "啟動前檢查快取設定"
 
-#: includes/class-admin.php:607
+#: includes/class-admin.php:624
 msgid "Check and Save Storage Location"
 msgstr "檢查並儲存儲存位置"
 
@@ -623,7 +631,7 @@ msgstr "選擇是否接受新註冊，以及他們是否需要核准。您還可
 msgid "Choose which members are allowed to post."
 msgstr "選擇哪些會員可以發帖。"
 
-#: includes/class-admin.php:377
+#: includes/class-admin.php:394
 msgid "Choose which members can create content for each post type registered on this site. All Members means members whose status is Active. By default, only standard WordPress posts are available to all members."
 msgstr "選擇哪些會員可以為本網站註冊的每個文章型別建立內容。所有會員是指狀態為活躍的會員。預設情況下，所有會員只能使用標準的WordPress文章。"
 
@@ -643,7 +651,7 @@ msgstr "城市/市政當局"
 msgid "Classifications allowed to view the directory (when selected classifications are used)"
 msgstr "允許檢視目錄的分類（當選擇的分類被使用時）"
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Click Save Registration Settings on the right to apply your changes."
 msgstr "單擊右側的「儲存註冊設定」以應用您的更改。"
 
@@ -655,19 +663,19 @@ msgstr "關閉帳戶"
 msgid "Closing your account deletes your account and personal data and prevents further login. If you want to preserve contributions, you can transfer selected posts to the site operator. Review the deletion and transfer details on the next screen."
 msgstr "關閉您的帳戶將刪除您的帳戶和個人資料，並防止進一步登入。如果您想保留貢獻，您可以將選定的文章轉移到網站管理人員。請在下一個畫面上檢視刪除和轉移詳情。"
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Configure IP addresses and NAS credentials on the server. atshift Members uses the mounted directory. It does not set up VPN or cloud API connections, import existing documents, or migrate files when storage locations change."
 msgstr "在伺服器上配置IP地址和NAS憑據。atshift Members使用已掛載的目錄。當儲存位置發生變化時，它不會設定VPN或雲API連線、匯入現有文件或遷移檔案。"
 
-#: includes/class-admin.php:554
+#: includes/class-admin.php:571
 msgid "Configured"
 msgstr "已設定"
 
-#: includes/class-admin.php:632
+#: includes/class-admin.php:649
 msgid "Configured in wp-config.php"
 msgstr "在wp-config.php中配置"
 
-#: includes/class-admin.php:566
+#: includes/class-admin.php:583
 msgid "Configured means the keys have been saved. Test an actual request form afterward to verify connectivity and domain settings."
 msgstr "配置表示密鑰已儲存。之後請測試實際的請求表格，以驗證連線性和域設定。"
 
@@ -699,11 +707,11 @@ msgstr "確認電子郵件地址更改"
 msgid "Confirm your email address to continue registration."
 msgstr "請確認您的email地址以繼續註冊。"
 
-#: includes/class-admin.php:588
+#: includes/class-admin.php:605
 msgid "Confirms that the password has changed. The password itself is never included."
 msgstr "確認密碼已更改。密碼本身從不包含在內。"
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Copy the issued Site Key and Secret Key into the fields below, then save them."
 msgstr "將發行的網站金鑰和密鑰複製到下面的欄位中，然後儲存它們。"
 
@@ -803,7 +811,7 @@ msgstr "無法驗證。請求新的確認email。"
 msgid "Create Member Home"
 msgstr "建立會員主頁"
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:499
 msgid "Create Member Pages"
 msgstr "建立會員頁面"
 
@@ -811,41 +819,41 @@ msgstr "建立會員頁面"
 msgid "Create a page with account and posting links. Approval status is also shown when the Pro add-on is active. You can edit the generated page in the block editor."
 msgstr "建立一個包含帳戶和發帖連結的頁面。當專業附加元件處於活動狀態時，也會顯示核准狀態。您可以在塊編輯器中編輯生成的頁面。"
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:499
 msgid "Create all missing member pages. Existing pages are left unchanged."
 msgstr "建立所有缺少的會員頁面。現有頁面保持不變。"
 
-#: includes/class-admin.php:367
+#: includes/class-admin.php:379
 msgid "Create hierarchical user classifications, such as branches, departments, or membership types. This paid add-on requires the free atshift User Profile Fields plugin."
 msgstr "建立分層使用者分類，例如分支機構、部門或會員型別。此付費外掛需要免費的atshift User Profile Fields外掛。"
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:529
 msgid "Create profile fields in atshift User Profile Fields."
 msgstr "在atshift User Profile Fields中建立個人資料欄位。"
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:482
 msgid "Create the five pages used for registration and account management. Click Create Member Pages to add all five. Pages that already exist are left unchanged; only missing pages are created."
 msgstr "建立用於註冊和帳戶管理的五頁。單擊「建立會員頁面」以新增所有五頁。已經存在的頁面保持不變；只建立缺少的頁面。"
 
-#: includes/class-admin.php:615
+#: includes/class-admin.php:632
 msgid "Create the members-only directory outside the server's public directory first. Set the path here or in wp-config.php. The plugin does not create the directory automatically."
 msgstr "首先在伺服器公共目錄之外建立僅限會員的目錄。在此處或在wp-config.php中設定路徑。外掛不會自動建立目錄。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:389
+#: includes/class-admin.php:406
 msgid "Create user categories in %s."
 msgstr "在%s中建立使用者類別。"
 
-#: includes/class-admin.php:631
+#: includes/class-admin.php:648
 msgid "Current storage: "
 msgstr "當前儲存： "
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:443
 msgid "Currently Active"
 msgstr "目前活躍"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:443
 msgid "Currently Suspended"
 msgstr "目前暫停"
 
@@ -853,7 +861,7 @@ msgstr "目前暫停"
 msgid "Customize the automatic emails sent for registration, password changes, and other account events. Default text is provided. Messages are sent through the standard WordPress mail function."
 msgstr "自定義為註冊、更改密碼和其他帳戶事件傳送的自動email。提供預設文字。訊息透過標準WordPress郵件功能傳送。"
 
-#: includes/class-admin.php:488
+#: includes/class-admin.php:505
 msgid "Decide whether new members can start using the site immediately. Approval is unnecessary if the site is open to everyone."
 msgstr "決定新會員是否可以立即開始使用該網站。如果該網站向所有人開放，則無需核准。"
 
@@ -861,11 +869,11 @@ msgstr "決定新會員是否可以立即開始使用該網站。如果該網站
 msgid "Delete Attachment"
 msgstr "刪除附件"
 
-#: includes/class-admin.php:563
+#: includes/class-admin.php:580
 msgid "Delete Saved Keys"
 msgstr "刪除已儲存的"
 
-#: includes/class-admin.php:563
+#: includes/class-admin.php:580
 msgid "Delete both keys"
 msgstr "刪除兩個金鑰"
 
@@ -905,11 +913,11 @@ msgstr "顯示指定範圍內的會員，並儲存類別選擇以及會員資訊
 msgid "Displays passkey registration and management on the account editing page"
 msgstr "在帳戶編輯頁面上顯示密碼註冊和管理資訊。"
 
-#: includes/class-admin.php:611
+#: includes/class-admin.php:628
 msgid "Documents, reports, images, and videos intended only for members need a storage location that is not publicly accessible. This includes PDF, Word, Excel, and PowerPoint files."
 msgstr "僅供會員使用的文件、報告、影象和影片需要一個非公開可訪問的儲存位置。這包括PDF、Word、Excel和PowerPoint檔案。"
 
-#: includes/class-admin.php:365 includes/class-admin.php:369
+#: includes/class-admin.php:377 includes/class-admin.php:386
 msgid "Download from WordPress.org"
 msgstr "從WordPress.org下載"
 
@@ -919,7 +927,7 @@ msgstr "將檔案拖放上傳"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:36
+#: includes/class-content.php:37
 msgid "Edit %s"
 msgstr "編輯%s"
 
@@ -931,11 +939,11 @@ msgstr "編輯帳戶資訊"
 msgid "Edit Member Home"
 msgstr "編輯會員主頁"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:487
 msgid "Edit Page"
 msgstr "編輯頁面"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:549
 msgid "Edit Profile Fields in atshift User Profile Fields"
 msgstr "在atshift User Profile Fields中編輯個人資料欄位"
 
@@ -955,19 +963,19 @@ msgstr "電子郵件地址 "
 msgid "Email Change Notification (Old and New Addresses)"
 msgstr "電子郵件更改通知（舊地址和新地址）"
 
-#: includes/class-admin.php:298 includes/class-admin.php:597
+#: includes/class-admin.php:298 includes/class-admin.php:614
 msgid "Email Settings"
 msgstr "電子郵件設定"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Email address (required; verified by confirmation email)"
 msgstr "電子郵件地址（必填；透過確認email驗證）"
 
-#: includes/class-admin.php:360
+#: includes/class-admin.php:367
 msgid "Email announcement titles and links to members who have opted in. Combine multiple announcements into one email or schedule delivery."
 msgstr "電子郵件公告標題和已選擇加入的會員的連結。將多個公告合併到一個email或安排傳送。"
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "Enable approval below if your organization needs to check membership eligibility."
 msgstr "如果您的組織需要檢查會員資格，請啟用下面的核准功能。"
 
@@ -993,7 +1001,7 @@ msgstr "請輸入以 http:// 或 https:// 開頭的網站 URL，最多 100 個�
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Enter field identifiers used in code, not labels such as Biography. For example, use %1$s for the nickname and %2$s for the biography. To use just these two fields, enter %3$s."
 msgstr "輸入程式中使用的欄位識別符號，而不是標籤，如簡歷。例如，用%1$s用於nickname，用於簡歷的用於%2$s。要只使用這兩個欄位，請輸入%3$s。"
 
@@ -1007,7 +1015,7 @@ msgstr "輸入Cloudflare發放的兩個密鑰。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:577
+#: includes/class-admin.php:594
 msgid "Enter your organization name and contact details. For example, %1$s uses %2$s as a placeholder for the site name. The signature is appended to all emails sent by this plugin, including atshift Members Pro announcements. You do not need to repeat it in each template. Leave this field empty to omit the signature."
 msgstr "輸入您的組織名稱和聯絡詳細資訊。例如，%1$s使用%2$s作為網站名稱的占位符。簽名會附加到此外掛傳送的所有email中，包括atshift Members Pro公告。您無需在每個模板中重複它。將此欄位留空以省略簽名。"
 
@@ -1015,7 +1023,7 @@ msgstr "輸入您的組織名稱和聯絡詳細資訊。例如，%1$s使用%2$s�
 msgid "Everyone"
 msgstr "人人"
 
-#: includes/class-admin.php:617
+#: includes/class-admin.php:634
 msgid "Example Configuration for wp-config.php"
 msgstr "wp-config.php的示例配置"
 
@@ -1023,31 +1031,31 @@ msgstr "wp-config.php的示例配置"
 msgid "Exclude Users from the Directory"
 msgstr "將使用者排除在目錄之外"
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:566
 msgid "Exclude member pages from caching."
 msgstr "將會員頁面排除在快取之外。"
 
-#: includes/class-admin.php:510
+#: includes/class-admin.php:527
 msgid "Excluded fields are omitted from member forms. Integration Not Implemented means the field does not yet have an atshift Members integration. Email addresses, passwords, and saving are handled by atshift Members account procedures."
 msgstr "排除的欄位將從會員表中省略。未實現整合意味著該欄位尚未具有atshift Members整合。電子郵件地址、密碼和儲存由atshift Members帳戶程式處理。"
 
-#: includes/class-admin.php:596
+#: includes/class-admin.php:613
 msgid "Explain what happened and what the recipient should do next."
 msgstr "解釋發生了什麼，以及收件人接下來應該做什麼。"
 
-#: includes/class-admin.php:474 includes/class-admin.php:540
+#: includes/class-admin.php:491 includes/class-admin.php:557
 msgid "Extend Your Site Further"
 msgstr "進一步擴充套件您的網站"
 
-#: includes/class-admin.php:363
+#: includes/class-admin.php:370
 msgid "Features Available with User Categories"
 msgstr "可用於使用者類別的功能"
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Field Identifiers to Use"
 msgstr "要使用的欄位識別符號"
 
-#: includes/class-admin.php:631
+#: includes/class-admin.php:648
 msgid "File Server / NAS (Mounted Share)"
 msgstr "檔案伺服器/NAS（已安裝共享）"
 
@@ -1055,13 +1063,13 @@ msgstr "檔案伺服器/NAS（已安裝共享）"
 msgid "File not found."
 msgstr "找不到檔案。"
 
-#: includes/class-admin.php:628
+#: includes/class-admin.php:645
 msgid "Files marked Public are saved to the standard WordPress media directory. Anyone who knows the file URL can open them directly, even if the post is restricted to members. Storage does not change automatically when a post's visibility changes."
 msgstr "標記為「公共」的檔案將儲存在標準的WordPress媒體目錄中。任何知道檔案URL的人都可以直接開啟它們，即使文章僅限會員。文章的可見性更改時，儲存不會自動更改。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:60
+#: includes/class-content.php:61
 msgid "Filter %s"
 msgstr "過濾器%s"
 
@@ -1073,11 +1081,11 @@ msgstr "最終帳戶結算審查"
 msgid "First Name"
 msgstr "名"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:531
 msgid "First name, then last name"
 msgstr "名字，然後姓氏"
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "For custom fields added in code, use the identifiers assigned when they were created. Code to render the fields in registration and editing forms and save their values is also required."
 msgstr "對於在程式中新增的自定義欄位，請使用它們建立時分配的識別符號。還需要編寫程式來在註冊和編輯表單中顯示這些欄位並儲存其值。"
 
@@ -1091,19 +1099,19 @@ msgstr "對於與另一個所有者檔案共享儲存的檔案，僅會刪除您
 msgid "Functionality extended by %s"
 msgstr "由%s擴充套件的功能"
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Grant a dedicated account read, write, and delete permissions, then mount the shared directory on the server."
 msgstr "授予一個專用的帳戶讀取、寫入和刪除權限，然後在伺服器上掛載共享目錄。"
 
-#: includes/class-admin.php:553
+#: includes/class-admin.php:570
 msgid "Helps prevent automated registration and password reset requests. Add the two keys issued by Cloudflare to enable checks on this plugin's request forms."
 msgstr "有助於防止自動註冊和密碼重置請求。新增Cloudflare發放的兩個金鑰，以啟用對此外掛請求表格的檢查。"
 
-#: includes/class-admin.php:397
+#: includes/class-admin.php:414
 msgid "Hide standard author links that contain usernames"
 msgstr "隱藏包含使用者名的標準作者連結"
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "How to Get Your Keys"
 msgstr "如何取得金鑰"
 
@@ -1117,21 +1125,21 @@ msgstr "我已經審查了將被刪除和轉移的內容。此操作無法撤銷
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:617
+#: includes/class-admin.php:634
 msgid "If the public directory is %1$s, create a members-only directory outside it, such as %2$s. Replace these examples with the actual paths on your server."
 msgstr "如果公共目錄是%1$s，請在其外建立一個僅限會員的目錄，例如%2$s。將這些示例替換為您伺服器上的實際路徑。"
 
-#: includes/class-admin.php:385
+#: includes/class-admin.php:402
 msgid "If you select multiple categories, membership in any one of them is sufficient."
 msgstr "如果您選擇多個類別，則其中任何一個類別的會員資格都足夠。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:579
+#: includes/class-admin.php:596
 msgid "In email subjects and bodies, %1$s is replaced with the site name and %2$s with a link to the relevant account procedure. Keep %2$s in emails that provide a link."
 msgstr "在email主題和實體中，%1$s被網站名稱替換，%2$s被指向相關帳戶程式的連結替換。在提供連結的email中保留%2$s。"
 
-#: includes/class-admin.php:391
+#: includes/class-admin.php:408
 msgid "Include child categories"
 msgstr "包含子分類"
 
@@ -1145,7 +1153,7 @@ msgstr "插入所選檔案"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:56
+#: includes/class-content.php:57
 msgid "Insert into %s"
 msgstr "插入到%s中"
 
@@ -1163,11 +1171,11 @@ msgstr "無效的檔案識別符號。"
 msgid "Invalid post selection."
 msgstr "選定的文章無效。"
 
-#: includes/class-admin.php:382
+#: includes/class-admin.php:399
 msgid "Keep the current category settings"
 msgstr "保留當前類別設定"
 
-#: includes/class-admin.php:554
+#: includes/class-admin.php:571
 msgid "Key status: "
 msgstr "金鑰狀態： "
 
@@ -1175,7 +1183,7 @@ msgstr "金鑰狀態： "
 msgid "Last Name"
 msgstr "姓"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:531
 msgid "Last name, then first name"
 msgstr "姓氏，然後名字"
 
@@ -1183,11 +1191,11 @@ msgstr "姓氏，然後名字"
 msgid "Leading or trailing spaces and control characters are not allowed."
 msgstr "不允許有前置空格、後置空格或控制字元。"
 
-#: includes/class-admin.php:571
+#: includes/class-admin.php:588
 msgid "Leave blank to use the WordPress sender name."
 msgstr "留空以使用WordPress發件人名稱。"
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Leave empty to add no profile fields. If needed, specify identifiers for names, nickname, display name, website URL, biography, or other supported fields."
 msgstr "留空以新增無個人資料欄位。如有必要，請指定姓名、nickname、顯示名稱、網站URL、傳記或其他支援欄位的識別符號。"
 
@@ -1215,15 +1223,23 @@ msgstr "再次登入並檢視最終確認。"
 msgid "Log out before registering."
 msgstr "註冊前請登出。"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Logged-in members can view their information here and proceed to edit it or close their account."
 msgstr "已登入的會員可以在這裡檢視他們的資訊，然後繼續編輯或關閉他們的帳戶。"
 
-#: includes/class-admin.php:620
+#: includes/class-admin.php:358
+msgid "MCP is off by default. Requires WordPress 6.9 or later and MCP Adapter."
+msgstr "MCP 預設為停用。使用這項功能需要 WordPress 6.9 或更新版本及 MCP Adapter。"
+
+#: includes/class-admin.php:359
+msgid "MCP setup guide"
+msgstr "MCP 設定指南"
+
+#: includes/class-admin.php:637
 msgid "Make sure no other server configuration exposes the members-only directory to the public."
 msgstr "確保沒有其他伺服器配置將僅限會員的目錄公開給公眾。"
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Make the shared directory accessible from the WordPress server. If connecting from outside your organization, arrange a connection such as a VPN on the server first."
 msgstr "使共享目錄可以從WordPress伺服器訪問。如果從組織外部連線，請先在伺服器上安排連線，例如使用VPN。"
 
@@ -1243,15 +1259,15 @@ msgstr "媒體庫"
 msgid "Member"
 msgstr "會員"
 
-#: includes/class-admin.php:437
+#: includes/class-admin.php:454
 msgid "Member (Posting Permissions)"
 msgstr "會員（發佈權限）"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Announcement"
 msgstr "會員公告"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Announcements"
 msgstr "會員公告"
 
@@ -1263,11 +1279,11 @@ msgstr "會員清單"
 msgid "Member Home"
 msgstr "會員主頁"
 
-#: includes/class-admin.php:432 includes/class-admin.php:439
+#: includes/class-admin.php:449 includes/class-admin.php:456
 msgid "Member Information"
 msgstr "會員資訊"
 
-#: includes/class-admin.php:362
+#: includes/class-admin.php:369
 msgid "Member Invitations via CSV"
 msgstr "透過CSV發送會員邀請"
 
@@ -1275,19 +1291,19 @@ msgstr "透過CSV發送會員邀請"
 msgid "Member Management"
 msgstr "會員管理"
 
-#: includes/class-admin.php:297 includes/class-admin.php:482
+#: includes/class-admin.php:297 includes/class-admin.php:499
 msgid "Member Page Setup"
 msgstr "會員頁面設定"
 
-#: includes/class-admin.php:464
+#: includes/class-admin.php:481
 msgid "Member Pages"
 msgstr "會員頁面"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Post"
 msgstr "會員文章"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Posts"
 msgstr "會員文章"
 
@@ -1295,11 +1311,11 @@ msgstr "會員文章"
 msgid "Member Registration"
 msgstr "會員註冊"
 
-#: includes/class-admin.php:436
+#: includes/class-admin.php:453
 msgid "Member Role"
 msgstr "會員角色"
 
-#: includes/class-admin.php:427 includes/class-member-list-table.php:9
+#: includes/class-admin.php:444 includes/class-member-list-table.php:9
 msgid "Member Status"
 msgstr "會員狀態"
 
@@ -1315,7 +1331,7 @@ msgstr "會員註冊目前已關閉。"
 msgid "Member resources"
 msgstr "會員資源"
 
-#: includes/class-admin.php:380
+#: includes/class-admin.php:397
 msgid "Members Allowed to Post"
 msgstr "允許會員發帖"
 
@@ -1327,15 +1343,15 @@ msgstr "會員基本簡介"
 msgid "Members Only"
 msgstr "僅限會員"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Members can close their account here. Their content is deleted by default, but they can choose contributions to transfer to the site operator."
 msgstr "會員可以在這裡關閉他們的帳戶。他們的內容預設情況下會被刪除，但他們可以選擇將貢獻轉移給網站管理人員。"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Members can edit their name, biography, and other information here. Changing an email address requires confirmation of the new address."
 msgstr "會員可以在這裡編輯他們的姓名、簡歷和其他資訊。更改email地址需要確認新地址。"
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:544
 msgid "Members can register and manage passkeys. After signing up, add a passkey on Edit Account Information to use it for future logins."
 msgstr "會員可以註冊和管理密碼。註冊後，在「編輯帳戶資訊」中新增密碼，以便將其用於未來的登入。"
 
@@ -1345,15 +1361,15 @@ msgstr "選定分類中的會員"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:407
+#: includes/class-admin.php:424
 msgid "Members updated: %1$d / Unchanged: %2$d / Could not update: %3$d"
 msgstr "會員更新：%1$d / 不變：%2$d / 無法更新：%3$d"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Members who have forgotten their password can request a password reset email here."
 msgstr "忘記密碼的會員可以在此處申請重置密碼email。"
 
-#: includes/class-admin.php:377
+#: includes/class-admin.php:394
 msgid "Members with permission can create, edit, publish, and delete their own content. They gain no permission to edit other people's content. These settings do not change who can read content. Published standard WordPress posts remain visible to the public."
 msgstr "獲得許可的會員可以建立、編輯、發佈和刪除自己的內容。他們沒有權限編輯他人的內容。這些設定不會改變誰可以閱讀內容。已發佈的標準WordPress文章仍然可以向公眾顯示。"
 
@@ -1395,13 +1411,13 @@ msgstr "我的%s"
 msgid "Name"
 msgstr "名稱"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:531
 msgid "Name Order"
 msgstr "姓名順序"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:38
+#: includes/class-content.php:39
 msgid "New %s"
 msgstr "新%s"
 
@@ -1413,11 +1429,11 @@ msgstr "新電子郵件地址"
 msgid "New Email Address Verification"
 msgstr "新電子郵件地址驗證"
 
-#: includes/class-admin.php:490
+#: includes/class-admin.php:507
 msgid "New Member Registrations"
 msgstr "新會員註冊"
 
-#: includes/class-admin.php:563
+#: includes/class-admin.php:580
 msgid "New registration and password reset requests will be unavailable until you save new keys."
 msgstr "在您儲存新金鑰之前，新的註冊和密碼重置請求將不可用。"
 
@@ -1435,17 +1451,17 @@ msgstr "暱稱"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:48
+#: includes/class-content.php:49
 msgid "No %s found in Trash."
 msgstr "在垃圾桶中沒有找到%s。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:46
+#: includes/class-content.php:47
 msgid "No %s found."
 msgstr "未找到%s。"
 
-#: includes/class-admin.php:380
+#: includes/class-admin.php:397
 msgid "No Members"
 msgstr "沒有會員"
 
@@ -1457,7 +1473,7 @@ msgstr "沒有可用檔案可供選擇。"
 msgid "No members match your criteria."
 msgstr "沒有會員符合您的條件。"
 
-#: includes/class-admin.php:450
+#: includes/class-admin.php:467
 msgid "No posting permissions."
 msgstr "沒有發佈權限。"
 
@@ -1473,35 +1489,35 @@ msgstr "網站管理人員不會保留任何文章。"
 msgid "None Allowed"
 msgstr "不允許任何"
 
-#: includes/class-admin.php:554
+#: includes/class-admin.php:571
 msgid "Not Configured"
 msgstr "未配置"
 
-#: includes/class-content.php:133 includes/class-content.php:137 includes/class-content.php:139
+#: includes/class-content.php:139 includes/class-content.php:143 includes/class-content.php:145
 msgid "Not found."
 msgstr "未找到。"
 
-#: includes/class-admin.php:590
+#: includes/class-admin.php:607
 msgid "Notifies both the old and new addresses when an email change is complete."
 msgstr "在email更改完成時，通知舊地址和新地址。"
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid "Notifies the member only when a user category change is finally approved or rejected. No email is sent on submission, intermediate approval, or cancellation."
 msgstr "只有在使用者類別更改最終獲得核准或被拒絕時才通知會員。提交、中間核准或取消時不會傳送email。"
 
-#: includes/class-admin.php:490
+#: includes/class-admin.php:507
 msgid "Off (do not accept new registration requests)"
 msgstr "關閉（不接受新的註冊請求）"
 
-#: includes/class-admin.php:363 includes/class-admin.php:365 includes/class-admin.php:367 includes/class-admin.php:369 includes/class-admin.php:371
+#: includes/class-admin.php:375 includes/class-admin.php:377 includes/class-admin.php:384 includes/class-admin.php:386 includes/class-admin.php:388
 msgid "Official Website"
 msgstr "官方網站"
 
-#: includes/class-admin.php:490
+#: includes/class-admin.php:507
 msgid "On (accept new registration requests)"
 msgstr "在（接受新的註冊請求）上"
 
-#: includes/class-admin.php:627
+#: includes/class-admin.php:644
 msgid "Once storage is configured, media controls in posts and the Media screen offer Public and Members Only options. Members-only images, galleries, and videos appear within posts; documents use download links. Only authorized members can access them."
 msgstr "一旦配置了儲存，則文章中的媒體控制器和媒體畫面提供公共和僅限會員選項。僅限會員的影象、畫廊和影片會出現在文章中；文件使用下載連結。只有授權的會員才能訪問它們。"
 
@@ -1509,7 +1525,7 @@ msgstr "一旦配置了儲存，則文章中的媒體控制器和媒體畫面提
 msgid "Only active members are listed. Login names, email addresses, and administrative permissions are never shown. When Everyone is selected, the chosen profile details are available without logging in."
 msgstr "僅列出活躍會員。登入名稱、email地址和管理權限從不顯示。當選擇「所有人」時，即使不登入也能檢視所選個人資料的詳細資訊。"
 
-#: includes/class-admin.php:408
+#: includes/class-admin.php:425
 msgid "Only members within your assigned scope are shown."
 msgstr "僅顯示您分配範圍內的會員。"
 
@@ -1533,7 +1549,7 @@ msgstr "開啟檔案"
 msgid "Open each post and check its text, images, and attachments for information you do not want to retain."
 msgstr "開啟每個文章，檢查其文字、圖片和附件，以檢視您不想保留的資訊。"
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Open the Cloudflare dashboard (new tab)"
 msgstr "開啟Cloudflare儀表板（新選項卡）"
 
@@ -1549,7 +1565,7 @@ msgstr "可選會員分類。需要UPF Pro預設應用程式API。"
 msgid "Other Plugin Roles"
 msgstr "其他外掛角色"
 
-#: includes/class-content.php:123 includes/class-content.php:127
+#: includes/class-content.php:129 includes/class-content.php:133
 msgid "Page not found."
 msgstr "找不到頁面。"
 
@@ -1557,7 +1573,7 @@ msgstr "找不到頁面。"
 msgid "Password (at least 12 characters)"
 msgstr "密碼（至少12個字元）"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Password (required; set during registration)"
 msgstr "密碼（必填；在註冊時設定）"
 
@@ -1565,7 +1581,7 @@ msgstr "密碼（必填；在註冊時設定）"
 msgid "Password Change Notification"
 msgstr "密碼更改通知"
 
-#: includes/class-admin.php:409 includes/class-admin.php:426 includes/class-mail.php:13 includes/class-member-list-table.php:34 includes/class-members.php:5
+#: includes/class-admin.php:426 includes/class-admin.php:443 includes/class-mail.php:13 includes/class-member-list-table.php:34 includes/class-members.php:5
 msgid "Pending Approval"
 msgstr "待審核"
 
@@ -1573,7 +1589,7 @@ msgstr "待審核"
 msgid "Permanently delete this attachment"
 msgstr "永久刪除此附件"
 
-#: includes/class-admin.php:377
+#: includes/class-admin.php:394
 msgid "Permissions by Post Type"
 msgstr "按文章型別劃分的權限"
 
@@ -1601,19 +1617,15 @@ msgstr "請使用會員註冊頁面。"
 msgid "Please wait a moment and try again."
 msgstr "請稍等片刻，然後再試一次。"
 
-#: includes/class-admin.php:359
+#: includes/class-admin.php:366
 msgid "Post Approval"
 msgstr "文章審核"
-
-#: includes/class-admin.php:363
-msgid "Post approval applies to Member Posts, Public Pages, and Member Announcements only. It does not apply to standard WordPress posts or other post types."
-msgstr "核准後的文章僅適用於會員文章、公共頁面和會員公告。它不適用於標準的WordPress文章或其他文章型別。"
 
 #: includes/class-profile-preset.php:48
 msgid "Postal Code"
 msgstr "郵政編碼"
 
-#: includes/class-admin.php:296 includes/class-admin.php:398
+#: includes/class-admin.php:296 includes/class-admin.php:415
 msgid "Posting Settings"
 msgstr "發佈設定"
 
@@ -1637,7 +1649,7 @@ msgstr "要轉移到網站管理人員的文章"
 msgid "Prefecture / State"
 msgstr "縣/州"
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Prepare a non-public directory exclusively for member files and specify its path on the server."
 msgstr "準備一個專門用於會員檔案的非公開目錄，並在伺服器上指定其路徑。"
 
@@ -1657,11 +1669,11 @@ msgstr "處理中..."
 msgid "Profile Details to Show"
 msgstr "要顯示的個人資料詳細資訊"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:532
 msgid "Profile Fields for Registration and Editing"
 msgstr "用於註冊和編輯的個人資料欄"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:516
 msgid "Profile Fields from the Integration"
 msgstr "整合中的個人資料欄位"
 
@@ -1669,7 +1681,7 @@ msgstr "整合中的個人資料欄位"
 msgid "Profile Picture"
 msgstr "個人資料照片"
 
-#: includes/class-admin.php:493
+#: includes/class-admin.php:510
 msgid "Profile information collected during registration. Members can view it on Your Account Information and update it on Edit Account Information."
 msgstr "在註冊期間收集的個人資料資訊。會員可以在「您的帳戶資訊」中檢視，並在「編輯帳戶資訊」中更新。"
 
@@ -1677,7 +1689,7 @@ msgstr "在註冊期間收集的個人資料資訊。會員可以在「您的帳
 msgid "Profile saved."
 msgstr "個人資料已儲存。"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Prospective members enter their email address here, then follow the confirmation email to continue registration."
 msgstr "潛在會員在此輸入他們的email地址，然後按照確認email繼續註冊。"
 
@@ -1697,19 +1709,19 @@ msgstr "公開"
 msgid "Public Media"
 msgstr "公共媒體"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Public Page"
 msgstr "公共頁面"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Public Pages"
 msgstr "公共頁面"
 
-#: includes/class-admin.php:363 includes/class-admin.php:367 includes/class-admin.php:371
+#: includes/class-admin.php:375 includes/class-admin.php:384 includes/class-admin.php:388
 msgid "Purchase and Official Website"
 msgstr "購買和官方網站"
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Read Cloudflare's official instructions (new tab)"
 msgstr "閱讀Cloudflare的官方說明（新選項卡）"
 
@@ -1725,7 +1737,7 @@ msgstr "註冊與管理通行金鑰"
 msgid "Register and manage passkeys with atshift Freeform Login."
 msgstr "使用atshift Freeform Login註冊和管理密碼。"
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "Registration Approval"
 msgstr "註冊核准"
 
@@ -1741,11 +1753,11 @@ msgstr "註冊電子郵件驗證"
 msgid "Registration Needs Review"
 msgstr "註冊需要審查"
 
-#: includes/class-admin.php:295 includes/class-admin.php:546
+#: includes/class-admin.php:295 includes/class-admin.php:563
 msgid "Registration Settings"
 msgstr "註冊設定"
 
-#: includes/class-admin.php:492
+#: includes/class-admin.php:509
 msgid "Registration and Editing Forms"
 msgstr "註冊和編輯表格"
 
@@ -1793,11 +1805,11 @@ msgstr "請求重新設定新密碼的連結。"
 msgid "Request received. If we can process it, you will receive an email. If it does not arrive, please wait before trying again."
 msgstr "請求已收到。如果我們可以處理它，您將收到一個email。如果它沒有到達，請稍等再試。"
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "Require operator approval after registration"
 msgstr "註冊後需要管理商核准"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Required Account Registration and Editing Fields"
 msgstr "所需的帳戶註冊和編輯欄位"
 
@@ -1821,7 +1833,7 @@ msgstr "審查帳戶關閉"
 msgid "Review and Edit Content"
 msgstr "審查和編輯內容"
 
-#: includes/class-admin.php:359
+#: includes/class-admin.php:366
 msgid "Review content before publication. Supports sequential reviews, revision requests, resubmission, and approval history."
 msgstr "在發佈前審查內容。支援順序審查、修訂請求、重新提交和核准歷史記錄。"
 
@@ -1837,11 +1849,11 @@ msgstr "角色"
 msgid "Save"
 msgstr "儲存"
 
-#: includes/class-admin.php:432 includes/class-admin.php:439
+#: includes/class-admin.php:449 includes/class-admin.php:456
 msgid "Save Changes"
 msgstr "儲存更改"
 
-#: includes/class-admin.php:597
+#: includes/class-admin.php:614
 msgid "Save Email Settings"
 msgstr "儲存電子郵件設定"
 
@@ -1849,11 +1861,11 @@ msgstr "儲存電子郵件設定"
 msgid "Save Member Directory Settings"
 msgstr "儲存會員目錄設定"
 
-#: includes/class-admin.php:398
+#: includes/class-admin.php:415
 msgid "Save Posting Settings"
 msgstr "儲存發佈設定"
 
-#: includes/class-admin.php:546
+#: includes/class-admin.php:563
 msgid "Save Registration Settings"
 msgstr "儲存註冊設定"
 
@@ -1861,35 +1873,35 @@ msgstr "儲存註冊設定"
 msgid "Save Settings"
 msgstr "儲存設定"
 
-#: includes/class-admin.php:564
+#: includes/class-admin.php:581
 msgid "Save Turnstile Settings"
 msgstr "儲存 Turnstile 設定"
 
-#: includes/class-admin.php:398
+#: includes/class-admin.php:415
 msgid "Save permissions for all post types. Removing permission does not delete existing content."
 msgstr "儲存所有文章型別的權限。刪除權限不會刪除現有內容。"
 
-#: includes/class-admin.php:546
+#: includes/class-admin.php:563
 msgid "Save registration availability, approval requirements, and profile field settings."
 msgstr "儲存註冊可用性、核准要求和個人資料欄位設定。"
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:456
 msgid "Save the member status and role changes made on this screen."
 msgstr "儲存此畫面上所做的會員狀態和角色更改。"
 
-#: includes/class-admin.php:597
+#: includes/class-admin.php:614
 msgid "Save the sender name, shared signature, and all email subjects and bodies."
 msgstr "儲存發件人姓名、共享簽名以及所有email主題和正文。"
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:449
 msgid "Save this member's status."
 msgstr "儲存此會員的狀態。"
 
-#: includes/class-admin.php:564
+#: includes/class-admin.php:581
 msgid "Save your Cloudflare Turnstile keys separately from the registration settings."
 msgstr "將您的Cloudflare Turnstile金鑰與註冊設定分開儲存。"
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:448
 msgid "Saving a status change sends the member a notification email and ends any active login sessions."
 msgstr "儲存狀態更改會向會員傳送通知email，並終止任何正在執行的登入會話。"
 
@@ -1903,11 +1915,11 @@ msgstr "搜尋"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:44
+#: includes/class-content.php:45
 msgid "Search %s"
 msgstr "搜尋%s"
 
-#: includes/class-admin.php:414
+#: includes/class-admin.php:431
 msgid "Search Members"
 msgstr "搜尋會員"
 
@@ -1915,7 +1927,7 @@ msgstr "搜尋會員"
 msgid "Search by Filename"
 msgstr "按檔名搜尋"
 
-#: includes/class-admin.php:562
+#: includes/class-admin.php:579
 msgid "Secret Key"
 msgstr "私密金鑰"
 
@@ -1953,7 +1965,7 @@ msgstr "選擇允許的使用者類別。"
 msgid "Select the posts to transfer and confirm that you have reviewed their content and attachments."
 msgstr "選擇要轉移的文章，並確認您已檢視其內容和附件。"
 
-#: includes/class-admin.php:381
+#: includes/class-admin.php:398
 msgid "Selected Categories"
 msgstr "精選類別"
 
@@ -1965,39 +1977,39 @@ msgstr "即使被選定的使用者符合列表範圍，他們仍然會被隱藏
 msgid "Send Confirmation to the New Address"
 msgstr "將確認資訊傳送到新地址"
 
-#: includes/class-admin.php:362
+#: includes/class-admin.php:369
 msgid "Send registration invitations to a list of prospective members. Each recipient confirms the invitation and completes registration."
 msgstr "向潛在會員名單傳送註冊邀請。每個收件人都會確認邀請並完成註冊。"
 
-#: includes/class-admin.php:569
+#: includes/class-admin.php:586
 msgid "Sender Information"
 msgstr "發件人資訊"
 
-#: includes/class-admin.php:571
+#: includes/class-admin.php:588
 msgid "Sender Name "
 msgstr "發件人姓名 "
 
-#: includes/class-admin.php:585
+#: includes/class-admin.php:602
 msgid "Sent to the former member when account closure and deletion have finished."
 msgstr "在帳戶關閉和刪除完成後，將發送到前會員。"
 
-#: includes/class-admin.php:587
+#: includes/class-admin.php:604
 msgid "Sent to the member with a reset link when a password reset is requested."
 msgstr "當請求重置密碼時，會向會員傳送帶有重置連結的郵件。"
 
-#: includes/class-admin.php:581
+#: includes/class-admin.php:598
 msgid "Sent to the submitted email address with a confirmation link when a registration request is accepted."
 msgstr "當接受註冊請求時，會發送到提交的email地址，並附上確認連結。"
 
-#: includes/class-admin.php:586
+#: includes/class-admin.php:603
 msgid "Sent when an operator suspends a member's account."
 msgstr "在管理商暫停會員帳戶時傳送。"
 
-#: includes/class-admin.php:584
+#: includes/class-admin.php:601
 msgid "Sent when approval or removal of a suspension activates the account."
 msgstr "在核准或解除暫停啟動帳戶時傳送。"
 
-#: includes/class-admin.php:582
+#: includes/class-admin.php:599
 msgid "Sent when registration is complete and no approval is required."
 msgstr "在註冊完成且不需要核准時傳送。"
 
@@ -2033,7 +2045,7 @@ msgstr "設定已更改。重新載入此畫面。"
 msgid "Settings saved."
 msgstr "設定已儲存。"
 
-#: includes/class-admin.php:573
+#: includes/class-admin.php:590
 msgid "Shared Signature"
 msgstr "共享簽名"
 
@@ -2049,11 +2061,11 @@ msgstr "顯示您可以使用的公共檔案。"
 msgid "Site Administrator"
 msgstr "網站管理員"
 
-#: includes/class-admin.php:561
+#: includes/class-admin.php:578
 msgid "Site Key"
 msgstr "網站金鑰"
 
-#: includes/class-admin.php:27 includes/class-admin.php:437 includes/class-member-list-table.php:60 includes/class-members.php:15
+#: includes/class-admin.php:27 includes/class-admin.php:454 includes/class-member-list-table.php:60 includes/class-members.php:15
 msgid "Site Operator"
 msgstr "網站營運人員"
 
@@ -2077,7 +2089,7 @@ msgstr "網站管理員無法從此畫面關閉他們的帳戶。"
 msgid "Site operators"
 msgstr "現場管理商"
 
-#: includes/class-admin.php:438
+#: includes/class-admin.php:455
 msgid "Site operators can approve members and change their status. They can also be changed back to members. Changing a role ends the user's active login sessions."
 msgstr "網站管理人員可以核准會員並更改他們的身份。他們也可以將會員身份更改回會員身份。更改角色會終止使用者的活躍登入會話。"
 
@@ -2097,11 +2109,11 @@ msgstr "某些註冊欄位不允許。"
 msgid "Some selected members cannot be updated. Select them again. No changes have been made."
 msgstr "一些選定的會員無法更新。請再次選擇它們。沒有進行任何更改。"
 
-#: includes/class-admin.php:564
+#: includes/class-admin.php:581
 msgid "Spam Protection"
 msgstr "垃圾郵件保護"
 
-#: includes/class-admin.php:553
+#: includes/class-admin.php:570
 msgid "Spam Protection (Cloudflare Turnstile)"
 msgstr "垃圾郵件保護（Cloudflare Turnstile）"
 
@@ -2113,15 +2125,15 @@ msgstr "在伺服器上指定絕對路徑。"
 msgid "Specify the public directory containing WordPress and a separate readable and writable directory outside it."
 msgstr "指定包含WordPress的公共目錄，以及在其外有一個單獨的可讀和可寫目錄。"
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:368
 msgid "Staff Responsibilities"
 msgstr "員工職責"
 
-#: includes/class-admin.php:397
+#: includes/class-admin.php:414
 msgid "Standard author archives are also disabled. Display names and output generated by other plugins are not changed."
 msgstr "標準作者存檔也已停用。由其他外掛生成的顯示名稱和輸出不會發生更改。"
 
-#: includes/class-admin.php:610
+#: includes/class-admin.php:627
 msgid "Storage for Member Documents and Images"
 msgstr "會員文件和影象的儲存"
 
@@ -2129,7 +2141,7 @@ msgstr "會員文件和影象的儲存"
 msgid "Storage is configured in wp-config.php."
 msgstr "儲存是在wp-config.php中配置的。"
 
-#: includes/class-admin.php:633
+#: includes/class-admin.php:650
 msgid "Storage path: "
 msgstr "儲存路徑： "
 
@@ -2137,11 +2149,11 @@ msgstr "儲存路徑： "
 msgid "Street Address"
 msgstr "街道地址"
 
-#: includes/class-admin.php:596
+#: includes/class-admin.php:613
 msgid "Subject"
 msgstr "主旨"
 
-#: includes/class-admin.php:636
+#: includes/class-admin.php:653
 msgid "Supported attachments include JPEG, PNG, GIF, WebP, PDF, Word (doc, docx), Excel (xls, xlsx), PowerPoint (ppt, pptx), text (txt), ZIP, and video (MP4, WebM). Upload size limits follow WordPress and server settings. Attachments added through this feature require member login even when attached to a public page."
 msgstr "支援的附件包括JPEG、PNG、GIF、WebP、PDF、Word（doc、docx）、Excel（xls、xlsx）、PowerPoint（ppt、pptx）、文字（txt）、ZIP和影片（MP4、WebM）。上傳大小限制遵循WordPress和伺服器設定。透過此功能新增的附件即使附加到公共頁面，也需要會員登入。"
 
@@ -2149,11 +2161,11 @@ msgstr "支援的附件包括JPEG、PNG、GIF、WebP、PDF、Word（doc、docx�
 msgid "Suspend"
 msgstr "暫停使用"
 
-#: includes/class-admin.php:409 includes/class-member-list-table.php:34 includes/class-members.php:5
+#: includes/class-admin.php:426 includes/class-member-list-table.php:34 includes/class-members.php:5
 msgid "Suspended"
 msgstr "已暫停使用"
 
-#: includes/class-admin.php:583
+#: includes/class-admin.php:600
 msgid "Tells the member that their account is awaiting approval."
 msgstr "告知會員他們的帳戶正在等待核准。"
 
@@ -2161,7 +2173,7 @@ msgstr "告知會員他們的帳戶正在等待核准。"
 msgid "Test keys cannot be used on a production site. Get keys for this site from Cloudflare."
 msgstr "測試金鑰不能在生產現場使用。從Cloudflare獲取此網站的金鑰。"
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid "The Available Post Types column shows where each member can create content. Site administrators can change these permissions in Posting Settings."
 msgstr "「可用文章型別」列顯示了每個會員可以在哪裡建立內容。網站管理員可以在「發佈設定」中更改這些權限。"
 
@@ -2171,7 +2183,7 @@ msgstr "無法驗證分類整合。請重新開啟此畫面。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:536
+#: includes/class-admin.php:553
 msgid "The fields are specified by %s in the WordPress configuration file (wp-config.php)."
 msgstr "這些欄位由%s在WordPress個人資料（wp-config.php）中指定。"
 
@@ -2213,11 +2225,11 @@ msgstr "網站上顯示的名字。留空以使用您的nickname。"
 msgid "The page is created as a draft. Existing pages, the site front page, and the login redirect are not changed. The member directory is not inserted automatically."
 msgstr "該頁面被建立為草稿。現有頁面、網站主頁和登入重定向不會被更改。會員目錄不會自動插入。"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:516
 msgid "The profile configured in atshift User Profile Fields is used for registration and account editing."
 msgstr "在atshift User Profile Fields中配置的個人資料用於註冊和帳戶編輯。"
 
-#: includes/class-admin.php:530
+#: includes/class-admin.php:547
 msgid "The profile layout, field order, and conditional rules are used automatically. You do not need to select fields again or grant additional front-end display or self-editing permissions here."
 msgstr "個人資料佈局、欄位順序和條件規則會自動使用。您無需在此處再次選擇欄位或授予額外的前端顯示或自編輯權限。"
 
@@ -2261,11 +2273,11 @@ msgstr "這些檔案僅對授權會員可見。 "
 msgid "These files are visible to everyone. "
 msgstr "這些檔案對所有人都是可見的。 "
 
-#: includes/class-admin.php:556
+#: includes/class-admin.php:573
 msgid "These keys are configured on the server by the person who set up your site. Ask them to make any changes."
 msgstr "這些金鑰是由設定您的網站的人在伺服器上配置的。請他們進行任何更改。"
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:483
 msgid "These pages are published in WordPress, but that does not make members' personal information public. The plugin checks access and displays account details, editing forms, and withdrawal forms only to the account owner. Leave these pages published."
 msgstr "這些頁面在WordPress上發佈，但这並不能使會員的個人資訊公開。外掛會檢查訪問權限，並僅向帳戶所有者顯示帳戶詳細資訊、編輯表格和提款表格。請保留這些頁面發佈。"
 
@@ -2355,7 +2367,7 @@ msgstr "此驗證資訊無法使用。"
 msgid "To continue registration, open the following link within 30 minutes and click the confirmation button.\n{link}\n\nIf you did not request this, please ignore this email."
 msgstr "要繼續註冊，請在30分鐘內開啟以下連結並單擊確認按鈕。\n\n{link}\n\n如果您沒有請求此內容，請忽略此 email。"
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:486
 msgid "To create a page yourself, paste this shortcode into its content: "
 msgstr "要自己建立一個頁面，請將此簡碼貼上到其內容中： "
 
@@ -2367,7 +2379,7 @@ msgstr "要在您的文章中顯示影象，請將此貼上到簡碼塊中： "
 msgid "To keep a field out of registration and account editing forms, open the field in atshift User Profile Fields and turn on \"Hide from member registration and account forms\" under Member Forms."
 msgstr "要將欄位排除在註冊和帳戶編輯表單之外，請在atshift User Profile Fields中開啟該欄位，然後在「會員表單」下開啟「隱藏在會員註冊和帳戶表單中」。"
 
-#: includes/class-admin.php:534
+#: includes/class-admin.php:551
 msgid "To use custom fields defined in code, provide the integration that renders and saves them in registration and editing forms, then specify their identifiers. Leave this empty if no additional fields are needed."
 msgstr "要使用程式中定義的自定義欄位，請提供在註冊和編輯表單中顯示和儲存它們的整合，然後指定它們的識別符號。如果不需要其他欄位，請將此留空。"
 
@@ -2375,7 +2387,7 @@ msgstr "要使用程式中定義的自定義欄位，請提供在註冊和編輯
 msgid "To verify your identity, log in again and complete this within 10 minutes."
 msgstr "要驗證您的身份，請再次登入，並在10分鐘內完成此操作。"
 
-#: includes/class-admin.php:367
+#: includes/class-admin.php:379
 msgid "Together with atshift Members, it lets you choose posting permissions by user category. Add atshift Members Pro to delegate member management by category and send targeted announcements."
 msgstr "與atshift Members一起，它允許您按使用者類別選擇發佈權限。新增atshift Members Pro以按類別委派會員管理並傳送有針對性的公告。"
 
@@ -2387,7 +2399,7 @@ msgstr "將選定的文章轉移給網站管理人員，並關閉我的帳戶"
 msgid "Try Pro Add-on"
 msgstr "試用專業附加元件"
 
-#: includes/class-admin.php:489
+#: includes/class-admin.php:506
 msgid "Turning this off stops new registration requests. People who have already received a confirmation email can still complete registration before the link expires. Existing members can continue to log in."
 msgstr "關閉此設定將停止新的註冊請求。已經收到確認email的人仍然可以在連結到期前完成註冊。現有會員可以繼續登入。"
 
@@ -2395,7 +2407,7 @@ msgstr "關閉此設定將停止新的註冊請求。已經收到確認email的�
 msgid "Unavailable"
 msgstr "無法使用"
 
-#: includes/class-admin.php:387
+#: includes/class-admin.php:404
 msgid "Unavailable category ("
 msgstr "不可用的類別（"
 
@@ -2417,7 +2429,7 @@ msgstr "上傳圖片、影片和文件。"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:58
+#: includes/class-content.php:59
 msgid "Uploaded to This %s"
 msgstr "上傳到這個%s"
 
@@ -2443,7 +2455,7 @@ msgstr "使用%s向已選擇加入的會員傳送公告email，或將其安排�
 msgid "Use 1–60 letters, numbers, periods, hyphens, or underscores. Your username cannot be changed after registration. You can also log in with your email address."
 msgstr "使用1-60個字母、數字、句號、連字號或下劃線。註冊後，您的使用者名稱不能更改。您也可以使用您的email地址登入。"
 
-#: includes/class-admin.php:623
+#: includes/class-admin.php:640
 msgid "Use a File Server or NAS"
 msgstr "使用檔案伺服器或NAS"
 
@@ -2451,23 +2463,27 @@ msgstr "使用檔案伺服器或NAS"
 msgid "Use a password of at least 12 characters and no more than 256 bytes."
 msgstr "使用至少12個字元的密碼，且不超過256位元組。"
 
-#: includes/class-admin.php:613
+#: includes/class-admin.php:630
 msgid "Use a private directory on the web server or a file server/NAS share already mounted on that server."
 msgstr "使用網路伺服器上的私人目錄或已安裝在該伺服器上的檔案伺服器/NAS共享。"
 
-#: includes/class-admin.php:363
+#: includes/class-admin.php:381
+msgid "Use an AI assistant to find and count members by profile fields selected by an administrator. You can also propose profile and classification changes for administrator approval."
+msgstr "你可以請 AI 助理依據管理員選取的個人資料欄位搜尋會員並統計人數，也可以提出個人資料及會員分類的修改建議，交由管理員核准。"
+
+#: includes/class-admin.php:370
 msgid "Use atshift User Profile Fields and its Pro Add-on to create hierarchical classifications such as branches, departments, or membership types. Use these categories to assign member management responsibilities and target announcements."
 msgstr "使用atshift User Profile Fields及其專業附加元件建立分層分類，如分支機構、部門或會員型別。使用這些類別分配會員管理職責和目標公告。"
 
-#: includes/class-admin.php:614
+#: includes/class-admin.php:631
 msgid "Use the Web Server Running WordPress"
 msgstr "使用執行WordPress的Web伺服器"
 
-#: includes/class-admin.php:570
+#: includes/class-admin.php:587
 msgid "Use your organization's or site's name so recipients can recognize the sender, for example, Example Association Office."
 msgstr "使用您組織或網站的名稱，以便收件人可以識別發件人，例如，示例協會辦公室。"
 
-#: includes/class-admin.php:561
+#: includes/class-admin.php:578
 msgid "Used to display the verification widget on your forms."
 msgstr "用於在表格上顯示驗證小部件。"
 
@@ -2475,7 +2491,7 @@ msgstr "用於在表格上顯示驗證小部件。"
 msgid "User (Posting Permissions)"
 msgstr "使用者（發佈權限）"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:475
 msgid "User Categories and Posting Permissions"
 msgstr "使用者類別和發佈權限"
 
@@ -2491,7 +2507,7 @@ msgstr "找不到使用者。"
 msgid "Username"
 msgstr "使用者名稱"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Username (required; cannot be changed after registration)"
 msgstr "使用者名稱（必填；註冊後無法更改）"
 
@@ -2507,7 +2523,7 @@ msgstr "驗證失敗。請重新載入頁面並重試。"
 msgid "Verified email address: "
 msgstr "已驗證的email地址： "
 
-#: includes/class-admin.php:589
+#: includes/class-admin.php:606
 msgid "Verifies ownership of the new address when a member changes their email."
 msgstr "當會員更改他們的email時，驗證新地址的所有權。"
 
@@ -2523,7 +2539,7 @@ msgstr "版本 %s"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:40 includes/class-content.php:42
+#: includes/class-content.php:41 includes/class-content.php:43
 msgid "View %s"
 msgstr "檢視%s"
 
@@ -2531,7 +2547,7 @@ msgstr "檢視%s"
 msgid "View Details"
 msgstr "檢視詳細資訊"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:487
 msgid "View Page"
 msgstr "檢視頁面"
 
@@ -2549,7 +2565,7 @@ msgstr "網站URL"
 msgid "When changing the site key, enter the matching secret key from the same widget settings."
 msgstr "更改網站金鑰時，請從相同的小部件設定中輸入匹配的密碼。"
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "When enabled, new members must wait for review. Set their status to Active in Member Management to grant access. If unsure, you can start with this unchecked."
 msgstr "啟用後，新會員必須等待審查。在「會員管理」中將其狀態設定為「已啟用」以授予訪問權限。如果您不確定，您可以先不勾選此選項。"
 
@@ -2557,7 +2573,7 @@ msgstr "啟用後，新會員必須等待審查。在「會員管理」中將其
 msgid "Who can view it"
 msgstr "誰可以檢視它"
 
-#: includes/class-admin.php:525
+#: includes/class-admin.php:542
 msgid "Without a profile plugin integration, the form includes a username, first and last names, email address, and password. Add any additional profile fields using the settings below."
 msgstr "如果沒有個人資料外掛整合，表格包括使用者名稱、名字和姓氏、email地址和密碼。使用以下設定新增任何其他個人資料欄位。"
 
@@ -2565,7 +2581,7 @@ msgstr "如果沒有個人資料外掛整合，表格包括使用者名稱、名
 msgid "WordPress Standard Roles"
 msgstr "WordPress標準角色"
 
-#: includes/class-admin.php:631
+#: includes/class-admin.php:648
 msgid "WordPress Web Server (Private Directory)"
 msgstr "WordPress Web伺服器（私人目錄）"
 
@@ -2593,11 +2609,11 @@ msgstr "您無法執行此操作。"
 msgid "You cannot select this file."
 msgstr "您無法選擇此檔案。"
 
-#: includes/class-content.php:132 includes/class-files.php:227 includes/class-files.php:236
+#: includes/class-content.php:138 includes/class-files.php:227 includes/class-files.php:236
 msgid "You cannot view this content."
 msgstr "您無法檢視此內容。"
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:436
 msgid "You cannot view this member's settings."
 msgstr "您無法檢視此會員的設定。"
 
@@ -2741,11 +2757,11 @@ msgstr "atshift Members：每分鐘一次"
 msgid "atshift User Profile Fields / Pro Add-on"
 msgstr "atshift User Profile Fields / Pro Add-on"
 
-#: includes/class-admin.php:577
+#: includes/class-admin.php:594
 msgid "{site} Office"
 msgstr "{site}辦公室"
 
-#: includes/class-admin.php:573
+#: includes/class-admin.php:590
 msgid "{site} Office\nContact: info@example.com\nhttps://example.com/"
 msgstr "{site}辦公室\n\n聯絡方式：info@example.com\n\nhttps://example.com/"
 

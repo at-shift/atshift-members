@@ -1,7 +1,7 @@
 # Translation catalog for atshift Members.
 # Licensed under GPL-2.0-or-later.
 msgid ""
-msgstr "Project-Id-Version: atshift Members 1.0.1\nReport-Msgid-Bugs-To: https://plugins.at-shift.net/\nPOT-Creation-Date: 2026-09-27 00:00+0000\nPO-Revision-Date: 2026-09-27 00:00+0000\nLast-Translator: atshift\nLanguage-Team: atshift\nLanguage: ru_RU\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\nX-Domain: atshift-members\n"
+msgstr "Project-Id-Version: atshift Members 1.0.4\nReport-Msgid-Bugs-To: https://plugins.at-shift.net/\nPOT-Creation-Date: 2026-09-27 00:00+0000\nPO-Revision-Date: 2026-09-27 00:00+0000\nLast-Translator: atshift\nLanguage-Team: atshift\nLanguage: ru_RU\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\nX-Domain: atshift-members\n"
 
 #: includes/class-profile.php:102
 msgid " (Optional)"
@@ -11,19 +11,19 @@ msgstr " (Необязательно)"
 msgid " (Required)"
 msgstr " (Обязательно)"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:463
 msgid " (default)"
 msgstr " (по умолчанию)"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:537
 msgid " (required)"
 msgstr " (обязательно)"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:521
 msgid " (user classification) "
 msgstr " (классификация пользователя) "
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid " Email Notifications"
 msgstr " Уведомления по электронной почте"
 
@@ -33,7 +33,7 @@ msgstr " и "
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:620
+#: includes/class-admin.php:637
 msgid "%1$s specifies the public directory containing WordPress, and %2$s specifies members-only storage. WordPress must be able to read and write in the private directory."
 msgstr "%1$s указывает публичный каталог, содержащий WordPress, а %2$s указывает хранилище только для участников. WordPress должен иметь права на чтение и запись в частном каталоге."
 
@@ -45,31 +45,31 @@ msgstr "%1$s: %2$s"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:52
+#: includes/class-content.php:53
 msgid "%s Archives"
 msgstr "Архивы %s"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:54
+#: includes/class-content.php:55
 msgid "%s Attributes"
 msgstr "Атрибуты %s"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:76
+#: includes/class-content.php:77
 msgid "%s Link"
 msgstr "Ссылка на %s"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:64
+#: includes/class-content.php:65
 msgid "%s List"
 msgstr "Список %s"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:62
+#: includes/class-content.php:63
 msgid "%s List Navigation"
 msgstr "Навигация по списку %s"
 
@@ -81,31 +81,31 @@ msgstr "%s упрощает настройку полей профиля и ра
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:68
+#: includes/class-content.php:69
 msgid "%s published privately."
 msgstr "%s опубликовано для закрытого доступа."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:66
+#: includes/class-content.php:67
 msgid "%s published."
 msgstr "%s опубликовано."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:70
+#: includes/class-content.php:71
 msgid "%s reverted to draft."
 msgstr "%s возвращено в черновик."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:72
+#: includes/class-content.php:73
 msgid "%s scheduled."
 msgstr "%s запланировано."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:74
+#: includes/class-content.php:75
 msgid "%s updated."
 msgstr "%s обновлено."
 
@@ -121,7 +121,7 @@ msgstr "(Без названия)"
 msgid ", "
 msgstr ", "
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid ". Create an account if you do not have one."
 msgstr "Создайте учетную запись, если у вас ее нет."
 
@@ -137,27 +137,27 @@ msgstr "2. Регистрация и администрирование"
 msgid "3. Pro Add-on Features"
 msgstr "3. Функции Pro-дополнений"
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid ": Access is temporarily suspended. The member cannot log in, but their information and content are retained. Change the status back to Active to restore access."
 msgstr ": Доступ временно приостановлен. Член не может войти, но его информация и контент сохранены. Измените статус обратно на Активен, чтобы восстановить доступ."
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid ": Can log in and use member features."
 msgstr ": Может войти и использовать функции члена."
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid ": Classification name; "
 msgstr "Название категории: "
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid ": Registration is awaiting review. The member cannot log in yet. Change the status to Active after reviewing their information."
 msgstr ": Регистрация ожидает проверки. Член не может войти. Измените статус на Активен после проверки его информации."
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid ": Rejection reason"
 msgstr "Причина отклонения:"
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid ": Requested classification; "
 msgstr "Запрошенная категория: "
 
@@ -165,17 +165,17 @@ msgstr "Запрошенная категория: "
 msgid "A closed account cannot be restored by removing its suspension."
 msgstr "Закрытую учетную запись нельзя восстановить снятием блокировки."
 
-#: includes/class-admin.php:365
+#: includes/class-admin.php:377
 msgid "A free plugin for adding fields such as phone numbers and arranging profile forms. It is optional: atshift Members can also provide basic name and biography fields on its own."
 msgstr "Бесплатный плагин для добавления таких полей, как номера телефонов, и организации форм профиля. Он необязателен: atshift Members также может предоставить базовые поля имени и биографии самостоятельно."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:78
+#: includes/class-content.php:79
 msgid "A link to a %s."
 msgstr "Ссылка на %s."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:486
 msgid "A page for member account procedures."
 msgstr "Страница с процедурами учётной записи участника."
 
@@ -183,27 +183,31 @@ msgstr "Страница с процедурами учётной записи �
 msgid "A password reset was requested for your account. Follow this link to reset it.\n{link}\n\nIf you did not request this, please ignore this email."
 msgstr "Запросили сброс пароля для вашей учетной записи. Воспользуйтесь этой ссылкой для сброса:\n{link}\n\nЕсли вы не запрашивали это, проигнорируйте это email."
 
-#: includes/class-admin.php:562
+#: includes/class-admin.php:579
 msgid "A private key used to verify responses with Cloudflare. Saved values are never displayed. Leave this blank to keep the current key. If you change the site key, enter its matching secret key as well."
 msgstr "Приватный ключ, используемый для проверки ответов с Cloudflare. Сохраненные значения никогда не отображаются. Оставьте это поле пустым, чтобы сохранить текущий ключ. Если вы измените ключ сайта, введите также соответствующий секретный ключ."
 
-#: includes/class-admin.php:607
+#: includes/class-admin.php:624
 msgid "A small marker file is also placed in shared storage to verify the connection."
 msgstr "В общем хранилище также размещается небольшой маркерный файл для проверки соединения."
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:356
+msgid "AI access via MCP"
+msgstr "Доступ ИИ через MCP"
+
+#: includes/class-admin.php:426
 msgid "About Member Status and Changes"
 msgstr "О статусе и изменениях членства"
 
-#: includes/class-admin.php:606
+#: includes/class-admin.php:623
 msgid "Absolute Path to the Members-Only Storage Directory"
 msgstr "Абсолютный путь к каталогу хранения только для участников"
 
-#: includes/class-admin.php:605
+#: includes/class-admin.php:622
 msgid "Absolute Path to the Public Directory Containing WordPress"
 msgstr "Абсолютный путь к публичному каталогу, содержащему WordPress"
 
-#: includes/class-admin.php:487
+#: includes/class-admin.php:504
 msgid "Accepting Member Registrations"
 msgstr "Приём регистраций участников"
 
@@ -243,7 +247,7 @@ msgstr "Информация об аккаунте"
 msgid "Activate"
 msgstr "Активировать"
 
-#: includes/class-admin.php:409 includes/class-member-list-table.php:34 includes/class-members.php:5
+#: includes/class-admin.php:426 includes/class-member-list-table.php:34 includes/class-members.php:5
 msgid "Active"
 msgstr "Активно"
 
@@ -251,21 +255,21 @@ msgstr "Активно"
 msgid "Active members"
 msgstr "Активные участники"
 
-#: includes/class-content.php:32
+#: includes/class-content.php:33
 msgid "Add New"
 msgstr "Добавить новый"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:34
+#: includes/class-content.php:35
 msgid "Add New %s"
 msgstr "Добавить новый %s"
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Add a Turnstile widget for this site and register the domains where it will be used."
 msgstr "Добавьте виджет Turnstile для этого сайта и зарегистрируйте домены, где он будет использоваться."
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:545
 msgid "Add or Change Fields"
 msgstr "Добавить или изменить поля"
 
@@ -279,11 +283,11 @@ msgstr "Добавить поле фото профиля, предоставл�
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:620
+#: includes/class-admin.php:637
 msgid "Add these settings to %s before the comment that says to stop editing. If they already exist, edit them instead of adding duplicates."
 msgstr "Добавьте эти настройки в %s перед комментарием с указанием прекращения редактирования. Если они уже существуют, отредактируйте их вместо добавления дубликатов."
 
-#: includes/class-admin.php:358
+#: includes/class-admin.php:365
 msgid "Add tools for reviewing posts, sending announcements, and sharing responsibilities among staff."
 msgstr "Добавьте инструменты для проверки записей, отправки объявлений и распределения обязанностей среди персонала."
 
@@ -291,7 +295,7 @@ msgstr "Добавьте инструменты для проверки запи
 msgid "Additional Settings"
 msgstr "Дополнительные настройки"
 
-#: includes/class-admin.php:371
+#: includes/class-admin.php:388
 msgid "Adds more design controls to the free atshift Freeform Login plugin. Use a custom logo and adjust the form's position, opacity, border, corner radius, and shadow. Button borders and shadows can also be customized."
 msgstr "Добавляет больше элементов управления дизайном к бесплатному плагину atshift Freeform Login. Используйте пользовательский логотип и настройте положение, прозрачность, рамку, радиус скругления углов и тень формы. Также можно настроить рамки и тени кнопок."
 
@@ -309,15 +313,15 @@ msgstr "Все"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:50
+#: includes/class-content.php:51
 msgid "All %s"
 msgstr "Все %s"
 
-#: includes/class-admin.php:380
+#: includes/class-admin.php:397
 msgid "All Members"
 msgstr "Все участники"
 
-#: includes/class-admin.php:385
+#: includes/class-admin.php:402
 msgid "Allowed User Categories"
 msgstr "Разрешенные категории пользователей"
 
@@ -329,11 +333,11 @@ msgstr "Администратор должен подтвердить учет�
 msgid "An operation is in progress. Please try again."
 msgstr "Выполняется операция. Повторите попытку."
 
-#: includes/class-admin.php:369
+#: includes/class-admin.php:386
 msgid "An optional plugin for styling your login page to match your site and enabling passkey login. It is not required for member registration."
 msgstr "Необязательный плагин для стилизации страницы входа в соответствии с вашим сайтом и включения входа по ключу доступа. Он не обязателен для регистрации участников."
 
-#: includes/class-admin.php:360
+#: includes/class-admin.php:367
 msgid "Announcement Emails and Scheduling"
 msgstr "Объявления по электронной почте и планирование"
 
@@ -345,11 +349,15 @@ msgstr "Применить"
 msgid "Approval or Access Restored"
 msgstr "Утверждено или доступ восстановлен"
 
-#: includes/class-admin.php:451
+#: includes/class-admin.php:468
 msgid "Ask a site administrator to change the allowed post types."
 msgstr "Попросите администратора сайта изменить разрешенные типы записей."
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:372
+msgid "Ask an AI assistant to check member counts, pending reviews, and delivery status within your scope. If the site administrator allows requests, you can submit post edits, classification changes, announcements, invitations, account suspensions, and permission changes for human approval."
+msgstr "Попросите ИИ-помощника проверить число участников, заявки на рассмотрении и статус рассылок в вашей зоне ответственности. Если администратор сайта разрешил подачу заявок, вы можете запросить изменение записей, классификаций и прав доступа, отправку объявлений и приглашений или приостановку действия учётных записей. Каждую заявку должен одобрить ответственный сотрудник."
+
+#: includes/class-admin.php:368
 msgid "Assign post approvals, announcement delivery, and CSV member onboarding to individual staff members."
 msgstr "Назначьте утверждение постов, рассылку объявлений и онбординг участников CSV отдельным сотрудникам."
 
@@ -369,15 +377,15 @@ msgstr "Прикрепить файлы"
 msgid "Attachment Visibility"
 msgstr "Видимость вложений"
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:544
 msgid "Authentication Features Available After Registration"
 msgstr "Функции аутентификации, доступные после регистрации"
 
-#: includes/class-admin.php:397
+#: includes/class-admin.php:414
 msgid "Author Links"
 msgstr "Ссылки автора"
 
-#: includes/class-admin.php:441 includes/class-member-list-table.php:9
+#: includes/class-admin.php:458 includes/class-member-list-table.php:9
 msgid "Available Post Types"
 msgstr "Доступные типы записей"
 
@@ -385,15 +393,15 @@ msgstr "Доступные типы записей"
 msgid "Banned"
 msgstr "Заблокировано"
 
-#: includes/class-admin.php:424
+#: includes/class-admin.php:441
 msgid "Banned accounts cannot log in. Accounts, content, and records are retained. Only a site administrator can restore access."
 msgstr "Заблокированные учетные записи не могут войти в систему. Учетные записи, контент и записи сохраняются. Восстановить доступ может только администратор сайта."
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:566
 msgid "Before launching a membership site, check any page caching plugins and server caches to prevent one member's information from being shown to someone else. "
 msgstr "Перед запуском сайта с членством проверьте плагины кэширования страниц и серверные кэши, чтобы предотвратить показ информации об одном участнике другому. "
 
-#: includes/class-admin.php:607
+#: includes/class-admin.php:624
 msgid "Before saving, the plugin checks that it can create, read, and delete a test file in the specified directory."
 msgstr "Перед сохранением плагин проверяет, что может создавать, читать и удалять тестовый файл в указанном каталоге."
 
@@ -401,7 +409,7 @@ msgstr "Перед сохранением плагин проверяет, чт�
 msgid "Biography"
 msgstr "Биография"
 
-#: includes/class-admin.php:596
+#: includes/class-admin.php:613
 msgid "Body"
 msgstr "Содержимое"
 
@@ -491,27 +499,27 @@ msgstr "Изменить видимость"
 msgid "Change posting permissions in Posting Settings."
 msgstr "Изменить разрешения на публикацию в Настройках публикаций."
 
-#: includes/class-admin.php:436
+#: includes/class-admin.php:453
 msgid "Change role:"
 msgstr "Изменить роль:"
 
-#: includes/class-admin.php:429
+#: includes/class-admin.php:446
 msgid "Change status:"
 msgstr "Изменить статус:"
 
-#: includes/class-admin.php:451
+#: includes/class-admin.php:468
 msgid "Change the allowed post types in Posting Settings."
 msgstr "Измените разрешенные типы записей в Настройках публикации."
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid "Changing a member's status sends them a notification email and ends any active login sessions."
 msgstr "Изменение статуса участника отправляет ему уведомление email и завершает все активные сеансы входа."
 
-#: includes/class-admin.php:548
+#: includes/class-admin.php:565
 msgid "Check Cache Settings Before Launch"
 msgstr "Проверьте настройки кэша перед запуском"
 
-#: includes/class-admin.php:607
+#: includes/class-admin.php:624
 msgid "Check and Save Storage Location"
 msgstr "Проверить и сохранить местоположение хранилища"
 
@@ -623,7 +631,7 @@ msgstr "Выберите, принимать ли новые регистрац�
 msgid "Choose which members are allowed to post."
 msgstr "Выберите, каким членам разрешено публиковать."
 
-#: includes/class-admin.php:377
+#: includes/class-admin.php:394
 msgid "Choose which members can create content for each post type registered on this site. All Members means members whose status is Active. By default, only standard WordPress posts are available to all members."
 msgstr "Выберите, какие участники могут создавать контент для каждого типа записи, зарегистрированного на этом сайте. «Все участники» означает участников со статусом «Активен». По умолчанию все участники могут создавать только стандартные записи WordPress."
 
@@ -643,7 +651,7 @@ msgstr "Город / Муниципалитет"
 msgid "Classifications allowed to view the directory (when selected classifications are used)"
 msgstr "Группы, которым разрешено просматривать каталог (при использовании выбранных групп)"
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Click Save Registration Settings on the right to apply your changes."
 msgstr "Нажмите «Сохранить настройки регистрации» справа, чтобы применить изменения."
 
@@ -655,19 +663,19 @@ msgstr "Закрыть учетную запись"
 msgid "Closing your account deletes your account and personal data and prevents further login. If you want to preserve contributions, you can transfer selected posts to the site operator. Review the deletion and transfer details on the next screen."
 msgstr "Закрытие вашего аккаунта удалит ваш аккаунт и личные данные и предотвратит дальнейший вход. Если вы хотите сохранить свои материалы, вы можете передать выбранные записи оператору сайта. Ознакомьтесь с деталями удаления и передачи на следующем экране."
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Configure IP addresses and NAS credentials on the server. atshift Members uses the mounted directory. It does not set up VPN or cloud API connections, import existing documents, or migrate files when storage locations change."
 msgstr "Настройте IP-адреса и учетные данные NAS на сервере. atshift Members использует смонтированный каталог. Он не настраивает подключения VPN или облачный API, не импортирует существующие документы и не мигрирует файлы при изменении мест хранения."
 
-#: includes/class-admin.php:554
+#: includes/class-admin.php:571
 msgid "Configured"
 msgstr "Настроено"
 
-#: includes/class-admin.php:632
+#: includes/class-admin.php:649
 msgid "Configured in wp-config.php"
 msgstr "Настроено в wp-config.php"
 
-#: includes/class-admin.php:566
+#: includes/class-admin.php:583
 msgid "Configured means the keys have been saved. Test an actual request form afterward to verify connectivity and domain settings."
 msgstr "Настроено означает, что ключи сохранены. После этого протестируйте реальную форму запроса, чтобы проверить подключение и настройки домена."
 
@@ -699,11 +707,11 @@ msgstr "Подтвердить смену адреса электронной п
 msgid "Confirm your email address to continue registration."
 msgstr "Подтвердите свой адрес email для продолжения регистрации."
 
-#: includes/class-admin.php:588
+#: includes/class-admin.php:605
 msgid "Confirms that the password has changed. The password itself is never included."
 msgstr "Подтверждает, что пароль изменен. Сам пароль никогда не указывается."
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Copy the issued Site Key and Secret Key into the fields below, then save them."
 msgstr "Скопируйте выданный Site Key и Secret Key в поля ниже, затем сохраните их."
 
@@ -803,7 +811,7 @@ msgstr "Не удалось верифицировать. Запросить н�
 msgid "Create Member Home"
 msgstr "Создать главную для участников"
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:499
 msgid "Create Member Pages"
 msgstr "Создать страницы для участников"
 
@@ -811,41 +819,41 @@ msgstr "Создать страницы для участников"
 msgid "Create a page with account and posting links. Approval status is also shown when the Pro add-on is active. You can edit the generated page in the block editor."
 msgstr "Создайте страницу со ссылками на аккаунт и публикации. Статус одобрения также отображается при активации дополнения Pro. Вы можете редактировать сгенерированную страницу в блочном редакторе."
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:499
 msgid "Create all missing member pages. Existing pages are left unchanged."
 msgstr "Создать все отсутствующие страницы участников. Существующие страницы остаются без изменений."
 
-#: includes/class-admin.php:367
+#: includes/class-admin.php:379
 msgid "Create hierarchical user classifications, such as branches, departments, or membership types. This paid add-on requires the free atshift User Profile Fields plugin."
 msgstr "Создавайте иерархические классификации пользователей, такие как филиалы, отделы или типы членства. Эта платная надстройка требует бесплатный плагин atshift User Profile Fields."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:529
 msgid "Create profile fields in atshift User Profile Fields."
 msgstr "Создайте поля профиля в atshift User Profile Fields."
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:482
 msgid "Create the five pages used for registration and account management. Click Create Member Pages to add all five. Pages that already exist are left unchanged; only missing pages are created."
 msgstr "Создайте пять страниц, используемых для регистрации и управления учетной записью. Нажмите Создать страницы для участников, чтобы добавить все пять. Существующие страницы остаются без изменений; создаются только отсутствующие."
 
-#: includes/class-admin.php:615
+#: includes/class-admin.php:632
 msgid "Create the members-only directory outside the server's public directory first. Set the path here or in wp-config.php. The plugin does not create the directory automatically."
 msgstr "Сначала создайте каталог только для участников вне публичного каталога сервера. Укажите путь здесь или в wp-config.php. Плагин не создает каталог автоматически."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:389
+#: includes/class-admin.php:406
 msgid "Create user categories in %s."
 msgstr "Создавайте категории пользователей в %s."
 
-#: includes/class-admin.php:631
+#: includes/class-admin.php:648
 msgid "Current storage: "
 msgstr "Текущее хранилище: "
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:443
 msgid "Currently Active"
 msgstr "Активен"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:443
 msgid "Currently Suspended"
 msgstr "Приостановлен"
 
@@ -853,7 +861,7 @@ msgstr "Приостановлен"
 msgid "Customize the automatic emails sent for registration, password changes, and other account events. Default text is provided. Messages are sent through the standard WordPress mail function."
 msgstr "Настройте автоматические email, отправляемые при регистрации, смене пароля и других событиях аккаунта. Предобавлен текст по умолчанию. Сообщения отправляются через стандартную почтовую функцию WordPress."
 
-#: includes/class-admin.php:488
+#: includes/class-admin.php:505
 msgid "Decide whether new members can start using the site immediately. Approval is unnecessary if the site is open to everyone."
 msgstr "Определить, могут ли новые участники сразу начать пользоваться сайтом. Утверждение не требуется, если сайт открыт для всех."
 
@@ -861,11 +869,11 @@ msgstr "Определить, могут ли новые участники ср
 msgid "Delete Attachment"
 msgstr "Удалить вложение"
 
-#: includes/class-admin.php:563
+#: includes/class-admin.php:580
 msgid "Delete Saved Keys"
 msgstr "Удалить сохраненные ключи"
 
-#: includes/class-admin.php:563
+#: includes/class-admin.php:580
 msgid "Delete both keys"
 msgstr "Удалить оба ключа"
 
@@ -905,11 +913,11 @@ msgstr "Отображает участников в рамках назначе
 msgid "Displays passkey registration and management on the account editing page"
 msgstr "Отображает регистрацию и управление ключами доступа на странице редактирования аккаунта"
 
-#: includes/class-admin.php:611
+#: includes/class-admin.php:628
 msgid "Documents, reports, images, and videos intended only for members need a storage location that is not publicly accessible. This includes PDF, Word, Excel, and PowerPoint files."
 msgstr "Документы, отчеты, изображения и видео, предназначенные только для участников, требуют места хранения, недоступного для публичного доступа. Сюда входят файлы PDF, Word, Excel и PowerPoint."
 
-#: includes/class-admin.php:365 includes/class-admin.php:369
+#: includes/class-admin.php:377 includes/class-admin.php:386
 msgid "Download from WordPress.org"
 msgstr "Скачать с WordPress.org"
 
@@ -919,7 +927,7 @@ msgstr "Перетащите файлы для загрузки"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:36
+#: includes/class-content.php:37
 msgid "Edit %s"
 msgstr "Редактировать %s"
 
@@ -931,11 +939,11 @@ msgstr "Редактировать информацию об учетной за
 msgid "Edit Member Home"
 msgstr "Редактировать главную для участников"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:487
 msgid "Edit Page"
 msgstr "Редактировать страницу"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:549
 msgid "Edit Profile Fields in atshift User Profile Fields"
 msgstr "Редактировать поля профиля в atshift User Profile Fields"
 
@@ -955,19 +963,19 @@ msgstr "Адрес электронной почты "
 msgid "Email Change Notification (Old and New Addresses)"
 msgstr "Уведомление об изменении адреса электронной почты (старый и новый адреса)"
 
-#: includes/class-admin.php:298 includes/class-admin.php:597
+#: includes/class-admin.php:298 includes/class-admin.php:614
 msgid "Email Settings"
 msgstr "Настройки электронной почты"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Email address (required; verified by confirmation email)"
 msgstr "Адрес электронной почты (обязательно; подтверждается подтверждением email)"
 
-#: includes/class-admin.php:360
+#: includes/class-admin.php:367
 msgid "Email announcement titles and links to members who have opted in. Combine multiple announcements into one email or schedule delivery."
 msgstr "Заголовки и ссылки объявлений для участников, подписавшихся на рассылку. Объедините несколько объявлений в одно email или запланируйте рассылку."
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "Enable approval below if your organization needs to check membership eligibility."
 msgstr "Включите утверждение ниже, если вашей организации необходимо проверять право на членство."
 
@@ -993,7 +1001,7 @@ msgstr "Введите веб-сайт URL, начинающийся с http:// 
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Enter field identifiers used in code, not labels such as Biography. For example, use %1$s for the nickname and %2$s for the biography. To use just these two fields, enter %3$s."
 msgstr "Введите идентификаторы полей, используемые в коде, а не метки, такие как Биография. Например, используйте %1$s для nickname и %2$s для биографии. Чтобы использовать только эти два поля, введите %3$s."
 
@@ -1007,7 +1015,7 @@ msgstr "Введите два ключа, выданных Cloudflare."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:577
+#: includes/class-admin.php:594
 msgid "Enter your organization name and contact details. For example, %1$s uses %2$s as a placeholder for the site name. The signature is appended to all emails sent by this plugin, including atshift Members Pro announcements. You do not need to repeat it in each template. Leave this field empty to omit the signature."
 msgstr "Укажите название вашей организации и контактные данные. Например, %1$s использует %2$s в качестве плейсхолдера для названия сайта. Подпись добавляется ко всем email, отправляемым этим плагином, включая объявления atshift Members Pro. Вам не нужно повторять ее в каждой форме. Оставьте это поле пустым, чтобы опустить подпись."
 
@@ -1015,7 +1023,7 @@ msgstr "Укажите название вашей организации и к�
 msgid "Everyone"
 msgstr "Все"
 
-#: includes/class-admin.php:617
+#: includes/class-admin.php:634
 msgid "Example Configuration for wp-config.php"
 msgstr "Пример конфигурации для wp-config.php"
 
@@ -1023,31 +1031,31 @@ msgstr "Пример конфигурации для wp-config.php"
 msgid "Exclude Users from the Directory"
 msgstr "Скрыть пользователей из каталога"
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:566
 msgid "Exclude member pages from caching."
 msgstr "Исключить страницы участников из кэширования."
 
-#: includes/class-admin.php:510
+#: includes/class-admin.php:527
 msgid "Excluded fields are omitted from member forms. Integration Not Implemented means the field does not yet have an atshift Members integration. Email addresses, passwords, and saving are handled by atshift Members account procedures."
 msgstr "Исключенные поля опускаются из форм участников. «Интеграция не реализована» означает, что поле еще не имеет интеграции atshift Members. Адреса электронной почты, пароли и сохранение обрабатываются процедурами учетной записи atshift Members."
 
-#: includes/class-admin.php:596
+#: includes/class-admin.php:613
 msgid "Explain what happened and what the recipient should do next."
 msgstr "Объясните, что произошло и что должен предпринять получатель дальше."
 
-#: includes/class-admin.php:474 includes/class-admin.php:540
+#: includes/class-admin.php:491 includes/class-admin.php:557
 msgid "Extend Your Site Further"
 msgstr "Расширить свой сайт"
 
-#: includes/class-admin.php:363
+#: includes/class-admin.php:370
 msgid "Features Available with User Categories"
 msgstr "Функции с категориями пользователей"
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Field Identifiers to Use"
 msgstr "Идентификаторы полей для использования"
 
-#: includes/class-admin.php:631
+#: includes/class-admin.php:648
 msgid "File Server / NAS (Mounted Share)"
 msgstr "Файловый сервер / NAS (Смонтированная папка)"
 
@@ -1055,13 +1063,13 @@ msgstr "Файловый сервер / NAS (Смонтированная пап
 msgid "File not found."
 msgstr "Файл не найден."
 
-#: includes/class-admin.php:628
+#: includes/class-admin.php:645
 msgid "Files marked Public are saved to the standard WordPress media directory. Anyone who knows the file URL can open them directly, even if the post is restricted to members. Storage does not change automatically when a post's visibility changes."
 msgstr "Файлы, помеченные как «Публично», сохраняются в стандартный каталог медиа WordPress. Любой, кто знает файл URL, может открыть его напрямую, даже если запись ограничена участниками. Хранилище не меняется автоматически при изменении видимости записи."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:60
+#: includes/class-content.php:61
 msgid "Filter %s"
 msgstr "Фильтр %s"
 
@@ -1073,11 +1081,11 @@ msgstr "Финальный обзор закрытия аккаунта"
 msgid "First Name"
 msgstr "Имя"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:531
 msgid "First name, then last name"
 msgstr "Имя, затем фамилия"
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "For custom fields added in code, use the identifiers assigned when they were created. Code to render the fields in registration and editing forms and save their values is also required."
 msgstr "Для пользовательских полей, добавленных в коде, используйте идентификаторы, присвоенные им при создании. Также требуется код для отображения полей в формах регистрации и редактирования и сохранения их значений."
 
@@ -1091,19 +1099,19 @@ msgstr "Для файлов, которые делят хранилище с ф�
 msgid "Functionality extended by %s"
 msgstr "Функциональность расширена с помощью %s"
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Grant a dedicated account read, write, and delete permissions, then mount the shared directory on the server."
 msgstr "Предоставьте выделенной учетной записи права на чтение, запись и удаление, а затем смонтируйте общий каталог на сервере."
 
-#: includes/class-admin.php:553
+#: includes/class-admin.php:570
 msgid "Helps prevent automated registration and password reset requests. Add the two keys issued by Cloudflare to enable checks on this plugin's request forms."
 msgstr "Помогает предотвратить автоматическую регистрацию и запросы сброса пароля. Добавьте два ключа, выданных Cloudflare, чтобы включить проверку на формах запросов этого плагина."
 
-#: includes/class-admin.php:397
+#: includes/class-admin.php:414
 msgid "Hide standard author links that contain usernames"
 msgstr "Скрыть стандартные ссылки автора с никнеймами"
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "How to Get Your Keys"
 msgstr "Как получить ключи"
 
@@ -1117,21 +1125,21 @@ msgstr "Я ознакомился с тем, что будет удалено и
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:617
+#: includes/class-admin.php:634
 msgid "If the public directory is %1$s, create a members-only directory outside it, such as %2$s. Replace these examples with the actual paths on your server."
 msgstr "Если публичный каталог — %1$s, создайте каталог только для участников вне него, например, %2$s. Замените эти примеры на фактические пути на вашем сервере."
 
-#: includes/class-admin.php:385
+#: includes/class-admin.php:402
 msgid "If you select multiple categories, membership in any one of them is sufficient."
 msgstr "Если вы выбираете несколько категорий, достаточно членства в любой из них."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:579
+#: includes/class-admin.php:596
 msgid "In email subjects and bodies, %1$s is replaced with the site name and %2$s with a link to the relevant account procedure. Keep %2$s in emails that provide a link."
 msgstr "В темах и теле сообщений email замена %1$s на название сайта, а %2$s — на ссылку с соответствующей процедурой для аккаунта. Сохраните %2$s в email, которые содержат ссылку."
 
-#: includes/class-admin.php:391
+#: includes/class-admin.php:408
 msgid "Include child categories"
 msgstr "Включить дочерние категории"
 
@@ -1145,7 +1153,7 @@ msgstr "Вставить выбранные файлы"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:56
+#: includes/class-content.php:57
 msgid "Insert into %s"
 msgstr "Вставить в %s"
 
@@ -1163,11 +1171,11 @@ msgstr "Неверный идентификатор файла."
 msgid "Invalid post selection."
 msgstr "Некорректный выбор записей."
 
-#: includes/class-admin.php:382
+#: includes/class-admin.php:399
 msgid "Keep the current category settings"
 msgstr "Сохранить текущие настройки категорий"
 
-#: includes/class-admin.php:554
+#: includes/class-admin.php:571
 msgid "Key status: "
 msgstr "Статус ключей: "
 
@@ -1175,7 +1183,7 @@ msgstr "Статус ключей: "
 msgid "Last Name"
 msgstr "Фамилия"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:531
 msgid "Last name, then first name"
 msgstr "Фамилия, затем имя"
 
@@ -1183,11 +1191,11 @@ msgstr "Фамилия, затем имя"
 msgid "Leading or trailing spaces and control characters are not allowed."
 msgstr "Не допускаются пробелы в начале или конце, а также управляющие символы."
 
-#: includes/class-admin.php:571
+#: includes/class-admin.php:588
 msgid "Leave blank to use the WordPress sender name."
 msgstr "Оставить пустым, чтобы использовать имя отправителя WordPress."
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Leave empty to add no profile fields. If needed, specify identifiers for names, nickname, display name, website URL, biography, or other supported fields."
 msgstr "Оставьте пустым, чтобы не добавлять поля профиля. При необходимости укажите идентификаторы для имен, nickname, отображаемого имени, веб-сайта URL, биографии или других поддерживаемых полей."
 
@@ -1215,15 +1223,23 @@ msgstr "Пожалуйста, войдите снова и просмотрит�
 msgid "Log out before registering."
 msgstr "Выйдите из системы перед регистрацией."
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Logged-in members can view their information here and proceed to edit it or close their account."
 msgstr "Авторизованные участники могут просмотреть здесь свою информацию и перейти к её редактированию или закрытию учётной записи."
 
-#: includes/class-admin.php:620
+#: includes/class-admin.php:358
+msgid "MCP is off by default. Requires WordPress 6.9 or later and MCP Adapter."
+msgstr "По умолчанию MCP отключён. Требуются WordPress 6.9 или более поздняя версия и MCP Adapter."
+
+#: includes/class-admin.php:359
+msgid "MCP setup guide"
+msgstr "Руководство по настройке MCP"
+
+#: includes/class-admin.php:637
 msgid "Make sure no other server configuration exposes the members-only directory to the public."
 msgstr "Убедитесь, что никакая другая конфигурация сервера не делает каталог только для участников публично доступным."
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Make the shared directory accessible from the WordPress server. If connecting from outside your organization, arrange a connection such as a VPN on the server first."
 msgstr "Сделайте общий каталог доступным с сервера WordPress. Если подключение осуществляется извне вашей организации, сначала организуйте подключение, например, через VPN на сервере."
 
@@ -1243,15 +1259,15 @@ msgstr "Медиабиблиотека"
 msgid "Member"
 msgstr "Участник"
 
-#: includes/class-admin.php:437
+#: includes/class-admin.php:454
 msgid "Member (Posting Permissions)"
 msgstr "Участник (Разрешения на публикацию)"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Announcement"
 msgstr "Объявление для участника"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Announcements"
 msgstr "Объявления для участников"
 
@@ -1263,11 +1279,11 @@ msgstr "Каталог участников"
 msgid "Member Home"
 msgstr "Главная для участников"
 
-#: includes/class-admin.php:432 includes/class-admin.php:439
+#: includes/class-admin.php:449 includes/class-admin.php:456
 msgid "Member Information"
 msgstr "Информация об участнике"
 
-#: includes/class-admin.php:362
+#: includes/class-admin.php:369
 msgid "Member Invitations via CSV"
 msgstr "Приглашения для участников через CSV"
 
@@ -1275,19 +1291,19 @@ msgstr "Приглашения для участников через CSV"
 msgid "Member Management"
 msgstr "Управление участниками"
 
-#: includes/class-admin.php:297 includes/class-admin.php:482
+#: includes/class-admin.php:297 includes/class-admin.php:499
 msgid "Member Page Setup"
 msgstr "Настройка страницы участника"
 
-#: includes/class-admin.php:464
+#: includes/class-admin.php:481
 msgid "Member Pages"
 msgstr "Страницы для участников"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Post"
 msgstr "Запись участника"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Posts"
 msgstr "Записи участников"
 
@@ -1295,11 +1311,11 @@ msgstr "Записи участников"
 msgid "Member Registration"
 msgstr "Регистрация участника"
 
-#: includes/class-admin.php:436
+#: includes/class-admin.php:453
 msgid "Member Role"
 msgstr "Роль участника"
 
-#: includes/class-admin.php:427 includes/class-member-list-table.php:9
+#: includes/class-admin.php:444 includes/class-member-list-table.php:9
 msgid "Member Status"
 msgstr "Статус участника"
 
@@ -1315,7 +1331,7 @@ msgstr "Регистрация участников временно закры�
 msgid "Member resources"
 msgstr "Ресурсы участников"
 
-#: includes/class-admin.php:380
+#: includes/class-admin.php:397
 msgid "Members Allowed to Post"
 msgstr "Участникам, которым разрешено публиковать"
 
@@ -1327,15 +1343,15 @@ msgstr "Базовый профиль члена"
 msgid "Members Only"
 msgstr "Только для участников"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Members can close their account here. Their content is deleted by default, but they can choose contributions to transfer to the site operator."
 msgstr "Участники могут закрыть свою учётную запись здесь. По умолчанию их контент удаляется, но они могут выбрать материалы для передачи владельцу сайта."
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Members can edit their name, biography, and other information here. Changing an email address requires confirmation of the new address."
 msgstr "Участники могут отредактировать здесь своё имя, биографию и другую информацию. Смена адреса email требует подтверждения нового адреса."
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:544
 msgid "Members can register and manage passkeys. After signing up, add a passkey on Edit Account Information to use it for future logins."
 msgstr "Участники могут регистрироваться и управлять ключами доступа. После регистрации добавьте ключ доступа на странице Редактирование информации об учетной записи, чтобы использовать его для будущих входов."
 
@@ -1345,15 +1361,15 @@ msgstr "Участники выбранных групп"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:407
+#: includes/class-admin.php:424
 msgid "Members updated: %1$d / Unchanged: %2$d / Could not update: %3$d"
 msgstr "Обновлено членство: %1$d / Без изменений: %2$d / Не удалось обновить: %3$d"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Members who have forgotten their password can request a password reset email here."
 msgstr "Участники, забывшие пароль, могут запросить сброс пароля email здесь."
 
-#: includes/class-admin.php:377
+#: includes/class-admin.php:394
 msgid "Members with permission can create, edit, publish, and delete their own content. They gain no permission to edit other people's content. These settings do not change who can read content. Published standard WordPress posts remain visible to the public."
 msgstr "Участники с разрешениями могут создавать, редактировать, публиковать и удалять свой собственный контент. Они не получают разрешения на редактирование контента других людей. Эти настройки не меняют, кто может читать контент. Опубликованные стандартные записи WordPress остаются видимыми для общественности."
 
@@ -1395,13 +1411,13 @@ msgstr "Мой %s"
 msgid "Name"
 msgstr "Имя"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:531
 msgid "Name Order"
 msgstr "Порядок имени и фамилии"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:38
+#: includes/class-content.php:39
 msgid "New %s"
 msgstr "Новый %s"
 
@@ -1413,11 +1429,11 @@ msgstr "Новый адрес электронной почты"
 msgid "New Email Address Verification"
 msgstr "Подтверждение нового адреса электронной почты"
 
-#: includes/class-admin.php:490
+#: includes/class-admin.php:507
 msgid "New Member Registrations"
 msgstr "Новые регистрации участников"
 
-#: includes/class-admin.php:563
+#: includes/class-admin.php:580
 msgid "New registration and password reset requests will be unavailable until you save new keys."
 msgstr "Новые запросы на регистрацию и сброс пароля будут недоступны, пока вы не сохраните новые ключи."
 
@@ -1435,17 +1451,17 @@ msgstr "Ник"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:48
+#: includes/class-content.php:49
 msgid "No %s found in Trash."
 msgstr "В корзине не найдено %s."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:46
+#: includes/class-content.php:47
 msgid "No %s found."
 msgstr "Не найдено %s."
 
-#: includes/class-admin.php:380
+#: includes/class-admin.php:397
 msgid "No Members"
 msgstr "Нет участников"
 
@@ -1457,7 +1473,7 @@ msgstr "Файлы для выбора недоступны."
 msgid "No members match your criteria."
 msgstr "По вашим критериям не найдено ни одного участника."
 
-#: includes/class-admin.php:450
+#: includes/class-admin.php:467
 msgid "No posting permissions."
 msgstr "Нет разрешений на публикацию."
 
@@ -1473,35 +1489,35 @@ msgstr "Оператор сайта не сохранит записи."
 msgid "None Allowed"
 msgstr "Не разрешено"
 
-#: includes/class-admin.php:554
+#: includes/class-admin.php:571
 msgid "Not Configured"
 msgstr "Не настроено"
 
-#: includes/class-content.php:133 includes/class-content.php:137 includes/class-content.php:139
+#: includes/class-content.php:139 includes/class-content.php:143 includes/class-content.php:145
 msgid "Not found."
 msgstr "Не найдено."
 
-#: includes/class-admin.php:590
+#: includes/class-admin.php:607
 msgid "Notifies both the old and new addresses when an email change is complete."
 msgstr "Уведомляет как старый, так и новый адрес о завершении смены email."
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid "Notifies the member only when a user category change is finally approved or rejected. No email is sent on submission, intermediate approval, or cancellation."
 msgstr "Уведомляет участника только после окончательного одобрения или отклонения изменения категории пользователя. При отправке, промежуточном одобрении или отмене не отправляется email."
 
-#: includes/class-admin.php:490
+#: includes/class-admin.php:507
 msgid "Off (do not accept new registration requests)"
 msgstr "Выкл. (не принимать новые запросы на регистрацию)"
 
-#: includes/class-admin.php:363 includes/class-admin.php:365 includes/class-admin.php:367 includes/class-admin.php:369 includes/class-admin.php:371
+#: includes/class-admin.php:375 includes/class-admin.php:377 includes/class-admin.php:384 includes/class-admin.php:386 includes/class-admin.php:388
 msgid "Official Website"
 msgstr "Официальный сайт"
 
-#: includes/class-admin.php:490
+#: includes/class-admin.php:507
 msgid "On (accept new registration requests)"
 msgstr "Вкл. (принимать новые запросы на регистрацию)"
 
-#: includes/class-admin.php:627
+#: includes/class-admin.php:644
 msgid "Once storage is configured, media controls in posts and the Media screen offer Public and Members Only options. Members-only images, galleries, and videos appear within posts; documents use download links. Only authorized members can access them."
 msgstr "После настройки хранилища медиа-контроль в записях и на экране «Медиа» предлагают опции «Публично» и «Только для участников». Изображения, галереи и видео, доступные только участникам, отображаются в записях; документы используют ссылки для скачивания. Доступ к ним имеют только авторизованные участники."
 
@@ -1509,7 +1525,7 @@ msgstr "После настройки хранилища медиа-контро
 msgid "Only active members are listed. Login names, email addresses, and administrative permissions are never shown. When Everyone is selected, the chosen profile details are available without logging in."
 msgstr "Показаны только активные участники. Имена входа, адреса email и административные права никогда не отображаются. При выборе «Все» доступна информация о профиле без входа в систему."
 
-#: includes/class-admin.php:408
+#: includes/class-admin.php:425
 msgid "Only members within your assigned scope are shown."
 msgstr "Показаны только члены в рамках вашей области действия."
 
@@ -1533,7 +1549,7 @@ msgstr "Открыть файл"
 msgid "Open each post and check its text, images, and attachments for information you do not want to retain."
 msgstr "Откройте каждую запись и проверьте её текст, изображения и вложения на предмет информации, которую вы не хотите сохранять."
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Open the Cloudflare dashboard (new tab)"
 msgstr "Откройте панель управления Cloudflare (новая вкладка)"
 
@@ -1549,7 +1565,7 @@ msgstr "Необязательная классификация члена. Тр
 msgid "Other Plugin Roles"
 msgstr "Роли других плагинов"
 
-#: includes/class-content.php:123 includes/class-content.php:127
+#: includes/class-content.php:129 includes/class-content.php:133
 msgid "Page not found."
 msgstr "Страница не найдена."
 
@@ -1557,7 +1573,7 @@ msgstr "Страница не найдена."
 msgid "Password (at least 12 characters)"
 msgstr "Пароль (не менее 12 символов)"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Password (required; set during registration)"
 msgstr "Пароль (обязательно; устанавливается при регистрации)"
 
@@ -1565,7 +1581,7 @@ msgstr "Пароль (обязательно; устанавливается п�
 msgid "Password Change Notification"
 msgstr "Уведомление об изменении пароля"
 
-#: includes/class-admin.php:409 includes/class-admin.php:426 includes/class-mail.php:13 includes/class-member-list-table.php:34 includes/class-members.php:5
+#: includes/class-admin.php:426 includes/class-admin.php:443 includes/class-mail.php:13 includes/class-member-list-table.php:34 includes/class-members.php:5
 msgid "Pending Approval"
 msgstr "Ожидает утверждения"
 
@@ -1573,7 +1589,7 @@ msgstr "Ожидает утверждения"
 msgid "Permanently delete this attachment"
 msgstr "Удалить вложения навсегда"
 
-#: includes/class-admin.php:377
+#: includes/class-admin.php:394
 msgid "Permissions by Post Type"
 msgstr "Разрешения по типу записи"
 
@@ -1601,19 +1617,15 @@ msgstr "Пожалуйста, используйте страницу регис
 msgid "Please wait a moment and try again."
 msgstr "Подождите немного и повторите попытку."
 
-#: includes/class-admin.php:359
+#: includes/class-admin.php:366
 msgid "Post Approval"
 msgstr "Утверждение записей"
-
-#: includes/class-admin.php:363
-msgid "Post approval applies to Member Posts, Public Pages, and Member Announcements only. It does not apply to standard WordPress posts or other post types."
-msgstr "Утверждение постов применяется только к постам участников, публичным страницам и объявлениям участников. Оно не применяется к стандартным постам WordPress или другим типам постов."
 
 #: includes/class-profile-preset.php:48
 msgid "Postal Code"
 msgstr "Почтовый индекс"
 
-#: includes/class-admin.php:296 includes/class-admin.php:398
+#: includes/class-admin.php:296 includes/class-admin.php:415
 msgid "Posting Settings"
 msgstr "Настройки публикаций"
 
@@ -1637,7 +1649,7 @@ msgstr "Записи для передачи оператору сайта"
 msgid "Prefecture / State"
 msgstr "Префектура / Штат"
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Prepare a non-public directory exclusively for member files and specify its path on the server."
 msgstr "Создайте закрытый каталог исключительно для файлов участников и укажите его путь на сервере."
 
@@ -1657,11 +1669,11 @@ msgstr "Обработка…"
 msgid "Profile Details to Show"
 msgstr "Данные профиля для отображения"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:532
 msgid "Profile Fields for Registration and Editing"
 msgstr "Поля профиля для регистрации и редактирования"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:516
 msgid "Profile Fields from the Integration"
 msgstr "Поля профиля из интеграции"
 
@@ -1669,7 +1681,7 @@ msgstr "Поля профиля из интеграции"
 msgid "Profile Picture"
 msgstr "Фото профиля"
 
-#: includes/class-admin.php:493
+#: includes/class-admin.php:510
 msgid "Profile information collected during registration. Members can view it on Your Account Information and update it on Edit Account Information."
 msgstr "Информация о профиле, собранная при регистрации. Участники могут просмотреть ее в Сведениях об учетной записи и обновить в Редактировать сведения об учетной записи."
 
@@ -1677,7 +1689,7 @@ msgstr "Информация о профиле, собранная при рег
 msgid "Profile saved."
 msgstr "Профиль сохранён."
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Prospective members enter their email address here, then follow the confirmation email to continue registration."
 msgstr "Потенциальные участники введут свой адрес email здесь, а затем перейдут к подтверждению по email, чтобы продолжить регистрацию."
 
@@ -1697,19 +1709,19 @@ msgstr "Общедоступно"
 msgid "Public Media"
 msgstr "Публичный медиаконтент"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Public Page"
 msgstr "Публичная страница"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Public Pages"
 msgstr "Публичные страницы"
 
-#: includes/class-admin.php:363 includes/class-admin.php:367 includes/class-admin.php:371
+#: includes/class-admin.php:375 includes/class-admin.php:384 includes/class-admin.php:388
 msgid "Purchase and Official Website"
 msgstr "Покупка и официальный сайт"
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Read Cloudflare's official instructions (new tab)"
 msgstr "Прочтите официальные инструкции Cloudflare (новая вкладка)"
 
@@ -1725,7 +1737,7 @@ msgstr "Регистрация ключей доступа и управлени
 msgid "Register and manage passkeys with atshift Freeform Login."
 msgstr "Регистрируйте и управляйте ключами доступа с входом atshift Freeform Login."
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "Registration Approval"
 msgstr "Утверждение регистрации"
 
@@ -1741,11 +1753,11 @@ msgstr "Подтверждение регистрации по электрон�
 msgid "Registration Needs Review"
 msgstr "Регистрация требует проверки"
 
-#: includes/class-admin.php:295 includes/class-admin.php:546
+#: includes/class-admin.php:295 includes/class-admin.php:563
 msgid "Registration Settings"
 msgstr "Настройки регистрации"
 
-#: includes/class-admin.php:492
+#: includes/class-admin.php:509
 msgid "Registration and Editing Forms"
 msgstr "Формы регистрации и редактирования"
 
@@ -1793,11 +1805,11 @@ msgstr "Запросить новую ссылку для сброса паро�
 msgid "Request received. If we can process it, you will receive an email. If it does not arrive, please wait before trying again."
 msgstr "Заявка получена. Если мы сможем ее обработать, вы получите email. Если он не придет, пожалуйста, подождите, прежде чем повторять попытку."
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "Require operator approval after registration"
 msgstr "Требовать одобрение оператора после регистрации"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Required Account Registration and Editing Fields"
 msgstr "Обязательные поля регистрации и редактирования учетной записи"
 
@@ -1821,7 +1833,7 @@ msgstr "Просмотр закрытия учетной записи"
 msgid "Review and Edit Content"
 msgstr "Просмотр и редактирование контента"
 
-#: includes/class-admin.php:359
+#: includes/class-admin.php:366
 msgid "Review content before publication. Supports sequential reviews, revision requests, resubmission, and approval history."
 msgstr "Проверяйте контент перед публикацией. Поддерживает последовательные проверки, запросы на доработку, повторную отправку и историю утверждений."
 
@@ -1837,11 +1849,11 @@ msgstr "Роль"
 msgid "Save"
 msgstr "Сохранить"
 
-#: includes/class-admin.php:432 includes/class-admin.php:439
+#: includes/class-admin.php:449 includes/class-admin.php:456
 msgid "Save Changes"
 msgstr "Сохранить изменения"
 
-#: includes/class-admin.php:597
+#: includes/class-admin.php:614
 msgid "Save Email Settings"
 msgstr "Сохранить настройки электронной почты"
 
@@ -1849,11 +1861,11 @@ msgstr "Сохранить настройки электронной почты"
 msgid "Save Member Directory Settings"
 msgstr "Сохранить настройки справочника участников"
 
-#: includes/class-admin.php:398
+#: includes/class-admin.php:415
 msgid "Save Posting Settings"
 msgstr "Сохранить настройки публикаций"
 
-#: includes/class-admin.php:546
+#: includes/class-admin.php:563
 msgid "Save Registration Settings"
 msgstr "Сохранить настройки регистрации"
 
@@ -1861,35 +1873,35 @@ msgstr "Сохранить настройки регистрации"
 msgid "Save Settings"
 msgstr "Сохранить настройки"
 
-#: includes/class-admin.php:564
+#: includes/class-admin.php:581
 msgid "Save Turnstile Settings"
 msgstr "Сохранить настройки Turnstile"
 
-#: includes/class-admin.php:398
+#: includes/class-admin.php:415
 msgid "Save permissions for all post types. Removing permission does not delete existing content."
 msgstr "Сохранить разрешения для всех типов записей. Удаление разрешения не удаляет существующий контент."
 
-#: includes/class-admin.php:546
+#: includes/class-admin.php:563
 msgid "Save registration availability, approval requirements, and profile field settings."
 msgstr "Сохранить настройки доступности регистрации, требования к одобрению и поля профиля."
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:456
 msgid "Save the member status and role changes made on this screen."
 msgstr "Сохранить изменения статуса и роли участника, внесенные на этой странице."
 
-#: includes/class-admin.php:597
+#: includes/class-admin.php:614
 msgid "Save the sender name, shared signature, and all email subjects and bodies."
 msgstr "Сохранить имя отправителя, общую подпись и все темы и тексты email."
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:449
 msgid "Save this member's status."
 msgstr "Сохранить статус этого участника."
 
-#: includes/class-admin.php:564
+#: includes/class-admin.php:581
 msgid "Save your Cloudflare Turnstile keys separately from the registration settings."
 msgstr "Сохраните ваши ключи Cloudflare Turnstile отдельно от настроек регистрации."
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:448
 msgid "Saving a status change sends the member a notification email and ends any active login sessions."
 msgstr "Сохранение изменения статуса отправляет участнику уведомление email и завершает все активные сеансы входа."
 
@@ -1903,11 +1915,11 @@ msgstr "Поиск"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:44
+#: includes/class-content.php:45
 msgid "Search %s"
 msgstr "Поиск %s"
 
-#: includes/class-admin.php:414
+#: includes/class-admin.php:431
 msgid "Search Members"
 msgstr "Поиск участников"
 
@@ -1915,7 +1927,7 @@ msgstr "Поиск участников"
 msgid "Search by Filename"
 msgstr "Поиск по имени файла"
 
-#: includes/class-admin.php:562
+#: includes/class-admin.php:579
 msgid "Secret Key"
 msgstr "Секретный ключ"
 
@@ -1953,7 +1965,7 @@ msgstr "Выберите разрешенные категории пользо�
 msgid "Select the posts to transfer and confirm that you have reviewed their content and attachments."
 msgstr "Выберите записи для передачи и подтвердите, что вы ознакомились с их содержимым и вложениями."
 
-#: includes/class-admin.php:381
+#: includes/class-admin.php:398
 msgid "Selected Categories"
 msgstr "Выбранные категории"
 
@@ -1965,39 +1977,39 @@ msgstr "Выбранные пользователи останутся скры�
 msgid "Send Confirmation to the New Address"
 msgstr "Отправить подтверждение на новый адрес"
 
-#: includes/class-admin.php:362
+#: includes/class-admin.php:369
 msgid "Send registration invitations to a list of prospective members. Each recipient confirms the invitation and completes registration."
 msgstr "Отправьте приглашения на регистрацию списку потенциальных участников. Каждый получатель подтверждает приглашение и завершает регистрацию."
 
-#: includes/class-admin.php:569
+#: includes/class-admin.php:586
 msgid "Sender Information"
 msgstr "Информация об отправителе"
 
-#: includes/class-admin.php:571
+#: includes/class-admin.php:588
 msgid "Sender Name "
 msgstr "Имя отправителя "
 
-#: includes/class-admin.php:585
+#: includes/class-admin.php:602
 msgid "Sent to the former member when account closure and deletion have finished."
 msgstr "Отправляется бывшему участнику после завершения закрытия и удаления аккаунта."
 
-#: includes/class-admin.php:587
+#: includes/class-admin.php:604
 msgid "Sent to the member with a reset link when a password reset is requested."
 msgstr "Отправляется участнику со ссылкой для сброса пароля при запросе сброса пароля."
 
-#: includes/class-admin.php:581
+#: includes/class-admin.php:598
 msgid "Sent to the submitted email address with a confirmation link when a registration request is accepted."
 msgstr "Отправляется на указанный адрес email со ссылкой для подтверждения при принятии запроса на регистрацию."
 
-#: includes/class-admin.php:586
+#: includes/class-admin.php:603
 msgid "Sent when an operator suspends a member's account."
 msgstr "Отправляется, когда администратор блокирует аккаунт участника."
 
-#: includes/class-admin.php:584
+#: includes/class-admin.php:601
 msgid "Sent when approval or removal of a suspension activates the account."
 msgstr "Отправляется при активации аккаунта после одобрения или снятия блокировки."
 
-#: includes/class-admin.php:582
+#: includes/class-admin.php:599
 msgid "Sent when registration is complete and no approval is required."
 msgstr "Отправляется после завершения регистрации, если одобрение не требуется."
 
@@ -2033,7 +2045,7 @@ msgstr "Настройки изменены. Обновить экран."
 msgid "Settings saved."
 msgstr "Настройки сохранены."
 
-#: includes/class-admin.php:573
+#: includes/class-admin.php:590
 msgid "Shared Signature"
 msgstr "Общая подпись"
 
@@ -2049,11 +2061,11 @@ msgstr "Показываются публичные файлы, которые �
 msgid "Site Administrator"
 msgstr "Администратор сайта"
 
-#: includes/class-admin.php:561
+#: includes/class-admin.php:578
 msgid "Site Key"
 msgstr "Ключ сайта"
 
-#: includes/class-admin.php:27 includes/class-admin.php:437 includes/class-member-list-table.php:60 includes/class-members.php:15
+#: includes/class-admin.php:27 includes/class-admin.php:454 includes/class-member-list-table.php:60 includes/class-members.php:15
 msgid "Site Operator"
 msgstr "Оператор сайта"
 
@@ -2077,7 +2089,7 @@ msgstr "Администраторы сайта не могут закрыть �
 msgid "Site operators"
 msgstr "Администраторы сайта"
 
-#: includes/class-admin.php:438
+#: includes/class-admin.php:455
 msgid "Site operators can approve members and change their status. They can also be changed back to members. Changing a role ends the user's active login sessions."
 msgstr "Администраторы сайта могут одобрять участников и изменять их статус. Их также можно вернуть в статус участника. Изменение роли завершает активные сеансы входа пользователя."
 
@@ -2097,11 +2109,11 @@ msgstr "Недопустимые поля регистрации."
 msgid "Some selected members cannot be updated. Select them again. No changes have been made."
 msgstr "Некоторые выбранные участники нельзя обновить. Выберите их снова. Изменений не внесено."
 
-#: includes/class-admin.php:564
+#: includes/class-admin.php:581
 msgid "Spam Protection"
 msgstr "Защита от спама"
 
-#: includes/class-admin.php:553
+#: includes/class-admin.php:570
 msgid "Spam Protection (Cloudflare Turnstile)"
 msgstr "Защита от спама (Cloudflare Turnstile)"
 
@@ -2113,15 +2125,15 @@ msgstr "Укажите абсолютный путь на сервере."
 msgid "Specify the public directory containing WordPress and a separate readable and writable directory outside it."
 msgstr "Укажите публичный каталог, содержащий WordPress, и отдельный, доступный для чтения и записи каталог вне его."
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:368
 msgid "Staff Responsibilities"
 msgstr "Обязанности персонала"
 
-#: includes/class-admin.php:397
+#: includes/class-admin.php:414
 msgid "Standard author archives are also disabled. Display names and output generated by other plugins are not changed."
 msgstr "Стандартные архивы автора также отключены. Имена и вывод, сгенерированные другими плагинами, не изменяются."
 
-#: includes/class-admin.php:610
+#: includes/class-admin.php:627
 msgid "Storage for Member Documents and Images"
 msgstr "Хранилище документов и изображений участников"
 
@@ -2129,7 +2141,7 @@ msgstr "Хранилище документов и изображений уча
 msgid "Storage is configured in wp-config.php."
 msgstr "Хранение настроено в wp-config.php."
 
-#: includes/class-admin.php:633
+#: includes/class-admin.php:650
 msgid "Storage path: "
 msgstr "Путь к хранилищу: "
 
@@ -2137,11 +2149,11 @@ msgstr "Путь к хранилищу: "
 msgid "Street Address"
 msgstr "Улица"
 
-#: includes/class-admin.php:596
+#: includes/class-admin.php:613
 msgid "Subject"
 msgstr "Тема"
 
-#: includes/class-admin.php:636
+#: includes/class-admin.php:653
 msgid "Supported attachments include JPEG, PNG, GIF, WebP, PDF, Word (doc, docx), Excel (xls, xlsx), PowerPoint (ppt, pptx), text (txt), ZIP, and video (MP4, WebM). Upload size limits follow WordPress and server settings. Attachments added through this feature require member login even when attached to a public page."
 msgstr "Поддерживаемые вложения включают JPEG, PNG, GIF, WebP, PDF, Word (doc, docx), Excel (xls, xlsx), PowerPoint (ppt, pptx), текст (txt), ZIP и видео (MP4, WebM). Ограничения размера загрузки следуют WordPress и настройкам сервера. Вложения, добавленные через эту функцию, требуют входа участника даже при прикреплении к публичной странице."
 
@@ -2149,11 +2161,11 @@ msgstr "Поддерживаемые вложения включают JPEG, PNG
 msgid "Suspend"
 msgstr "Временно приостановить"
 
-#: includes/class-admin.php:409 includes/class-member-list-table.php:34 includes/class-members.php:5
+#: includes/class-admin.php:426 includes/class-member-list-table.php:34 includes/class-members.php:5
 msgid "Suspended"
 msgstr "Временно приостановлено"
 
-#: includes/class-admin.php:583
+#: includes/class-admin.php:600
 msgid "Tells the member that their account is awaiting approval."
 msgstr "Сообщает участнику, что его аккаунт ожидает одобрения."
 
@@ -2161,7 +2173,7 @@ msgstr "Сообщает участнику, что его аккаунт ожи
 msgid "Test keys cannot be used on a production site. Get keys for this site from Cloudflare."
 msgstr "Тестовые ключи нельзя использовать на рабочем сайте. Получите ключи для этого сайта в Cloudflare."
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid "The Available Post Types column shows where each member can create content. Site administrators can change these permissions in Posting Settings."
 msgstr "В столбце «Доступные типы записей» указано, где каждый участник может создавать контент. Администраторы сайта могут изменить эти разрешения в Настройках публикаций."
 
@@ -2171,7 +2183,7 @@ msgstr "Интеграция классификации не удалось пр
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:536
+#: includes/class-admin.php:553
 msgid "The fields are specified by %s in the WordPress configuration file (wp-config.php)."
 msgstr "Поля указаны как %s в файле конфигурации WordPress (wp-config.php)."
 
@@ -2213,11 +2225,11 @@ msgstr "Имя, отображаемое на сайте. Оставьте пу�
 msgid "The page is created as a draft. Existing pages, the site front page, and the login redirect are not changed. The member directory is not inserted automatically."
 msgstr "Страница создана в черновиках. Существующие страницы, главная страница сайта и редирект входа не изменены. Каталог участников не вставлен автоматически."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:516
 msgid "The profile configured in atshift User Profile Fields is used for registration and account editing."
 msgstr "Профиль, настроенный в atshift User Profile Fields, используется для регистрации и редактирования учетной записи."
 
-#: includes/class-admin.php:530
+#: includes/class-admin.php:547
 msgid "The profile layout, field order, and conditional rules are used automatically. You do not need to select fields again or grant additional front-end display or self-editing permissions here."
 msgstr "Макет профиля, порядок полей и условные правила используются автоматически. Вам не нужно повторно выбирать поля или предоставлять дополнительные разрешения на отображение на фронтенде или саморедактирование здесь."
 
@@ -2261,11 +2273,11 @@ msgstr "Эти файлы видны только авторизованным �
 msgid "These files are visible to everyone. "
 msgstr "Эти файлы видны всем. "
 
-#: includes/class-admin.php:556
+#: includes/class-admin.php:573
 msgid "These keys are configured on the server by the person who set up your site. Ask them to make any changes."
 msgstr "Эти ключи настроены на сервере лицом, которое настраивало ваш сайт. Попросите их внести любые изменения."
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:483
 msgid "These pages are published in WordPress, but that does not make members' personal information public. The plugin checks access and displays account details, editing forms, and withdrawal forms only to the account owner. Leave these pages published."
 msgstr "Эти страницы опубликованы в WordPress, но это не делает личную информацию участников общедоступной. Плагин проверяет доступ и отображает данные учетной записи, формы редактирования и формы вывода средств только владельцу учетной записи. Оставьте эти страницы в опубликованном состоянии."
 
@@ -2355,7 +2367,7 @@ msgstr "Эти данные для верификации недействите
 msgid "To continue registration, open the following link within 30 minutes and click the confirmation button.\n{link}\n\nIf you did not request this, please ignore this email."
 msgstr "Чтобы продолжить регистрацию, откройте следующую ссылку в течение 30 минут и нажмите кнопку подтверждения.\n{link}\n\nЕсли вы не запрашивали это, пожалуйста, проигнорируйте это email."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:486
 msgid "To create a page yourself, paste this shortcode into its content: "
 msgstr "Чтобы создать страницу самостоятельно, вставьте этот шорткод в её содержимое: "
 
@@ -2367,7 +2379,7 @@ msgstr "Чтобы отобразить изображение в посте, в
 msgid "To keep a field out of registration and account editing forms, open the field in atshift User Profile Fields and turn on \"Hide from member registration and account forms\" under Member Forms."
 msgstr "Чтобы скрыть поле из форм регистрации и редактирования профиля, откройте поле в atshift User Profile Fields и активируйте «Скрыть из форм регистрации и профиля» в Формах для участников."
 
-#: includes/class-admin.php:534
+#: includes/class-admin.php:551
 msgid "To use custom fields defined in code, provide the integration that renders and saves them in registration and editing forms, then specify their identifiers. Leave this empty if no additional fields are needed."
 msgstr "Для использования пользовательских полей, определенных в коде, предоставьте интеграцию, которая отображает и сохраняет их в формах регистрации и редактирования, а затем укажите их идентификаторы. Оставьте это поле пустым, если дополнительные поля не требуются."
 
@@ -2375,7 +2387,7 @@ msgstr "Для использования пользовательских по�
 msgid "To verify your identity, log in again and complete this within 10 minutes."
 msgstr "Для подтверждения личности войдите снова и завершите это в течение 10 минут."
 
-#: includes/class-admin.php:367
+#: includes/class-admin.php:379
 msgid "Together with atshift Members, it lets you choose posting permissions by user category. Add atshift Members Pro to delegate member management by category and send targeted announcements."
 msgstr "Вместе с atshift Members он позволяет выбирать права на публикацию по категориям пользователей. Добавьте atshift Members Pro для делегирования управления участниками по категориям и отправки целевых объявлений."
 
@@ -2387,7 +2399,7 @@ msgstr "Передать выбранные записи владельцу са
 msgid "Try Pro Add-on"
 msgstr "Попробовать надстройку Pro"
 
-#: includes/class-admin.php:489
+#: includes/class-admin.php:506
 msgid "Turning this off stops new registration requests. People who have already received a confirmation email can still complete registration before the link expires. Existing members can continue to log in."
 msgstr "Отключение этого параметра останавливает новые запросы на регистрацию. Лица, получившие подтверждение email, всё ещё могут завершить регистрацию до истечения срока действия ссылки. Существующие участники могут продолжать входить в систему."
 
@@ -2395,7 +2407,7 @@ msgstr "Отключение этого параметра останавлив�
 msgid "Unavailable"
 msgstr "Недоступно"
 
-#: includes/class-admin.php:387
+#: includes/class-admin.php:404
 msgid "Unavailable category ("
 msgstr "Недоступная категория («"
 
@@ -2417,7 +2429,7 @@ msgstr "Загрузить изображения, видео и докумен�
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:58
+#: includes/class-content.php:59
 msgid "Uploaded to This %s"
 msgstr "Загружено в %s"
 
@@ -2443,7 +2455,7 @@ msgstr "Используйте %s для отправки объявлений e
 msgid "Use 1–60 letters, numbers, periods, hyphens, or underscores. Your username cannot be changed after registration. You can also log in with your email address."
 msgstr "Используйте 1–60 буквы, цифры, точки, дефисы или подчеркивания. Имя пользователя нельзя изменить после регистрации. Вы также можете войти по адресу email."
 
-#: includes/class-admin.php:623
+#: includes/class-admin.php:640
 msgid "Use a File Server or NAS"
 msgstr "Используйте файловый сервер или NAS"
 
@@ -2451,23 +2463,27 @@ msgstr "Используйте файловый сервер или NAS"
 msgid "Use a password of at least 12 characters and no more than 256 bytes."
 msgstr "Используйте пароль длиной не менее 12 символов и не более 256 байт."
 
-#: includes/class-admin.php:613
+#: includes/class-admin.php:630
 msgid "Use a private directory on the web server or a file server/NAS share already mounted on that server."
 msgstr "Используйте частный каталог на веб-сервере или общий ресурс файлового сервера/NAS, уже смонтированный на этом сервере."
 
-#: includes/class-admin.php:363
+#: includes/class-admin.php:381
+msgid "Use an AI assistant to find and count members by profile fields selected by an administrator. You can also propose profile and classification changes for administrator approval."
+msgstr "С помощью ИИ-помощника можно искать и подсчитывать участников по полям профиля, выбранным администратором. Вы также можете предложить изменения профилей и классификаций на утверждение администратору."
+
+#: includes/class-admin.php:370
 msgid "Use atshift User Profile Fields and its Pro Add-on to create hierarchical classifications such as branches, departments, or membership types. Use these categories to assign member management responsibilities and target announcements."
 msgstr "Используйте atshift User Profile Fields и его надстройку Pro для создания иерархических классификаций, таких как филиалы, отделы или типы членства. Используйте эти категории для назначения обязанностей по управлению участниками и таргетирования объявлений."
 
-#: includes/class-admin.php:614
+#: includes/class-admin.php:631
 msgid "Use the Web Server Running WordPress"
 msgstr "Используйте веб-сервер, работающий по адресу WordPress"
 
-#: includes/class-admin.php:570
+#: includes/class-admin.php:587
 msgid "Use your organization's or site's name so recipients can recognize the sender, for example, Example Association Office."
 msgstr "Используйте название вашей организации или сайта, чтобы получатели могли узнать отправителя, например, Офис Ассоциации Пример."
 
-#: includes/class-admin.php:561
+#: includes/class-admin.php:578
 msgid "Used to display the verification widget on your forms."
 msgstr "Используется для отображения виджета проверки на ваших формах."
 
@@ -2475,7 +2491,7 @@ msgstr "Используется для отображения виджета п
 msgid "User (Posting Permissions)"
 msgstr "Пользователь (Разрешения на публикацию)"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:475
 msgid "User Categories and Posting Permissions"
 msgstr "Категории пользователей и разрешения на публикацию"
 
@@ -2491,7 +2507,7 @@ msgstr "Пользователь не найден."
 msgid "Username"
 msgstr "Имя пользователя"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Username (required; cannot be changed after registration)"
 msgstr "Имя пользователя (обязательно; нельзя изменить после регистрации)"
 
@@ -2507,7 +2523,7 @@ msgstr "Верификация не удалась. Обновите стран�
 msgid "Verified email address: "
 msgstr "Подтвержденный адрес: email "
 
-#: includes/class-admin.php:589
+#: includes/class-admin.php:606
 msgid "Verifies ownership of the new address when a member changes their email."
 msgstr "Подтверждает право собственности на новый адрес, когда участник меняет свой email."
 
@@ -2523,7 +2539,7 @@ msgstr "Версия %s"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:40 includes/class-content.php:42
+#: includes/class-content.php:41 includes/class-content.php:43
 msgid "View %s"
 msgstr "Просмотреть %s"
 
@@ -2531,7 +2547,7 @@ msgstr "Просмотреть %s"
 msgid "View Details"
 msgstr "Посмотреть детали"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:487
 msgid "View Page"
 msgstr "Просмотреть страницу"
 
@@ -2549,7 +2565,7 @@ msgstr "Веб-сайт URL"
 msgid "When changing the site key, enter the matching secret key from the same widget settings."
 msgstr "При изменении ключа сайта введите соответствующий секретный ключ из настроек этого виджета."
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "When enabled, new members must wait for review. Set their status to Active in Member Management to grant access. If unsure, you can start with this unchecked."
 msgstr "При включении новые участники должны дождаться проверки. Установите их статус в «Активен» в Управлении участниками, чтобы предоставить доступ. Если сомневаетесь, можете оставить это поле не отмеченным."
 
@@ -2557,7 +2573,7 @@ msgstr "При включении новые участники должны д�
 msgid "Who can view it"
 msgstr "Кто может просматривать"
 
-#: includes/class-admin.php:525
+#: includes/class-admin.php:542
 msgid "Without a profile plugin integration, the form includes a username, first and last names, email address, and password. Add any additional profile fields using the settings below."
 msgstr "Без интеграции с плагином профиля форма включает имя пользователя, имя и фамилию, адрес email и пароль. Добавьте любые дополнительные поля профиля с помощью настроек ниже."
 
@@ -2565,7 +2581,7 @@ msgstr "Без интеграции с плагином профиля форм�
 msgid "WordPress Standard Roles"
 msgstr "WordPress Стандартные роли"
 
-#: includes/class-admin.php:631
+#: includes/class-admin.php:648
 msgid "WordPress Web Server (Private Directory)"
 msgstr "WordPress Веб-сервер (Закрытый каталог)"
 
@@ -2593,11 +2609,11 @@ msgstr "Вы не можете выполнить это действие."
 msgid "You cannot select this file."
 msgstr "Невозможно выбрать этот файл."
 
-#: includes/class-content.php:132 includes/class-files.php:227 includes/class-files.php:236
+#: includes/class-content.php:138 includes/class-files.php:227 includes/class-files.php:236
 msgid "You cannot view this content."
 msgstr "Вы не можете просмотреть этот контент."
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:436
 msgid "You cannot view this member's settings."
 msgstr "Вы не можете просмотреть настройки этого участника."
 
@@ -2741,11 +2757,11 @@ msgstr "atshift Members: Каждую минуту"
 msgid "atshift User Profile Fields / Pro Add-on"
 msgstr "atshift User Profile Fields / Pro Add-on"
 
-#: includes/class-admin.php:577
+#: includes/class-admin.php:594
 msgid "{site} Office"
 msgstr "Офис {site}"
 
-#: includes/class-admin.php:573
+#: includes/class-admin.php:590
 msgid "{site} Office\nContact: info@example.com\nhttps://example.com/"
 msgstr "{site} Офис\nКонтакт: info@example.com\nhttps://example.com/"
 

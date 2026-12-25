@@ -1,7 +1,7 @@
 # Translation catalog for atshift Members.
 # Licensed under GPL-2.0-or-later.
 msgid ""
-msgstr "Project-Id-Version: atshift Members 1.0.1\nReport-Msgid-Bugs-To: https://plugins.at-shift.net/\nPOT-Creation-Date: 2026-09-27 00:00+0000\nPO-Revision-Date: 2026-09-27 00:00+0000\nLast-Translator: atshift\nLanguage-Team: atshift\nLanguage: tr_TR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\nX-Domain: atshift-members\n"
+msgstr "Project-Id-Version: atshift Members 1.0.4\nReport-Msgid-Bugs-To: https://plugins.at-shift.net/\nPOT-Creation-Date: 2026-09-27 00:00+0000\nPO-Revision-Date: 2026-09-27 00:00+0000\nLast-Translator: atshift\nLanguage-Team: atshift\nLanguage: tr_TR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\nX-Domain: atshift-members\n"
 
 #: includes/class-profile.php:102
 msgid " (Optional)"
@@ -11,19 +11,19 @@ msgstr " (İsteğe bağlı)"
 msgid " (Required)"
 msgstr " (Gerekli)"
 
-#: includes/class-admin.php:446
+#: includes/class-admin.php:463
 msgid " (default)"
 msgstr " (varsayılan)"
 
-#: includes/class-admin.php:520
+#: includes/class-admin.php:537
 msgid " (required)"
 msgstr " (gereklidir)"
 
-#: includes/class-admin.php:504
+#: includes/class-admin.php:521
 msgid " (user classification) "
 msgstr " (kullanıcı sınıflandırma) "
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid " Email Notifications"
 msgstr " E-posta Bildirimleri"
 
@@ -33,7 +33,7 @@ msgstr " ve "
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:620
+#: includes/class-admin.php:637
 msgid "%1$s specifies the public directory containing WordPress, and %2$s specifies members-only storage. WordPress must be able to read and write in the private directory."
 msgstr "%1$s WordPress'in bulunduğu genel dizini, %2$s ise yalnızca üyelere özel depolamayı belirtir. WordPress özel dizinde okuma ve yazma yapabilmelidir."
 
@@ -45,31 +45,31 @@ msgstr "%1$s: %2$s"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:52
+#: includes/class-content.php:53
 msgid "%s Archives"
 msgstr "%s Arşivler"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:54
+#: includes/class-content.php:55
 msgid "%s Attributes"
 msgstr "%s Özellikler"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:76
+#: includes/class-content.php:77
 msgid "%s Link"
 msgstr "%s Bağlantı"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:64
+#: includes/class-content.php:65
 msgid "%s List"
 msgstr "%s Listesi"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:62
+#: includes/class-content.php:63
 msgid "%s List Navigation"
 msgstr "%s Liste Gezintisi"
 
@@ -81,31 +81,31 @@ msgstr "%s, profil alanlarını yapılandırmak ve kaydın, hesap görüntüsün
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:68
+#: includes/class-content.php:69
 msgid "%s published privately."
 msgstr "%s özel olarak yayınlandı."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:66
+#: includes/class-content.php:67
 msgid "%s published."
 msgstr "%s yayınlandı."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:70
+#: includes/class-content.php:71
 msgid "%s reverted to draft."
 msgstr "%s taslağa geri döndü."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:72
+#: includes/class-content.php:73
 msgid "%s scheduled."
 msgstr "%s planlandı."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:74
+#: includes/class-content.php:75
 msgid "%s updated."
 msgstr "%s güncellendi."
 
@@ -121,7 +121,7 @@ msgstr "(Başlığı yok)"
 msgid ", "
 msgstr ", "
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid ". Create an account if you do not have one."
 msgstr ". Bir hesabınız yoksa bir hesap oluşturun."
 
@@ -137,27 +137,27 @@ msgstr "2. Kayıt ve Yönetim"
 msgid "3. Pro Add-on Features"
 msgstr "3. Pro Ek Özellikleri"
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid ": Access is temporarily suspended. The member cannot log in, but their information and content are retained. Change the status back to Active to restore access."
 msgstr ": Erişim geçici olarak askıya alınmıştır. Üye oturum açamaz, ancak bilgileri ve içeriği korunur. Erişimi geri yüklemek için durumunu Aktif'e geri değiştirin."
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid ": Can log in and use member features."
 msgstr ": Giriş yapabilir ve üye özelliklerini kullanabilir."
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid ": Classification name; "
 msgstr ": Sınıflandırma adı; "
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid ": Registration is awaiting review. The member cannot log in yet. Change the status to Active after reviewing their information."
 msgstr ": Kayıt inceleme bekliyor. Üye henüz oturum açamıyor. Bilgilerini inceledikten sonra durumunu Aktif olarak değiştirin."
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid ": Rejection reason"
 msgstr ": Reddetme nedeni"
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid ": Requested classification; "
 msgstr ": Talep edilen sınıflandırma; "
 
@@ -165,17 +165,17 @@ msgstr ": Talep edilen sınıflandırma; "
 msgid "A closed account cannot be restored by removing its suspension."
 msgstr "Kapatılmış bir hesap, askısını kaldırarak geri yüklenemez."
 
-#: includes/class-admin.php:365
+#: includes/class-admin.php:377
 msgid "A free plugin for adding fields such as phone numbers and arranging profile forms. It is optional: atshift Members can also provide basic name and biography fields on its own."
 msgstr "Telefon numaraları gibi alanlar eklemek ve profil formlarını düzenlemek için ücretsiz bir eklenti. İsteğe bağlıdır: atshift Members ayrıca kendi başına temel isim ve biyografi alanları sağlayabilir."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:78
+#: includes/class-content.php:79
 msgid "A link to a %s."
 msgstr "Bir %s'a giden bir bağlantı."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:486
 msgid "A page for member account procedures."
 msgstr "Üye hesap prosedürleri için bir sayfa."
 
@@ -183,27 +183,31 @@ msgstr "Üye hesap prosedürleri için bir sayfa."
 msgid "A password reset was requested for your account. Follow this link to reset it.\n{link}\n\nIf you did not request this, please ignore this email."
 msgstr "Hesabınız için parola sıfırlama istenmiştir. Sıfırlamak için bu bağlantıya tıklayın.\n\n{link}\n\nBunu talep etmediyseniz, lütfen bu email'i görmezden gelin."
 
-#: includes/class-admin.php:562
+#: includes/class-admin.php:579
 msgid "A private key used to verify responses with Cloudflare. Saved values are never displayed. Leave this blank to keep the current key. If you change the site key, enter its matching secret key as well."
 msgstr "Cloudflare ile yanıtları doğrulamak için kullanılan özel bir anahtar. Kaydedilen değerler asla görüntülenmez. Mevcut anahtarı korumak için bunu boş bırakın. Site anahtarını değiştirirseniz, eşleşen gizli anahtarını da girin."
 
-#: includes/class-admin.php:607
+#: includes/class-admin.php:624
 msgid "A small marker file is also placed in shared storage to verify the connection."
 msgstr "Bağlantıyı doğrulamak için paylaşılan depoda küçük bir işaretleyici dosyası da yerleştirilir."
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:356
+msgid "AI access via MCP"
+msgstr "MCP ile yapay zekâ erişimi"
+
+#: includes/class-admin.php:426
 msgid "About Member Status and Changes"
 msgstr "Üye Durumu ve Değişiklikler Hakkında"
 
-#: includes/class-admin.php:606
+#: includes/class-admin.php:623
 msgid "Absolute Path to the Members-Only Storage Directory"
 msgstr "Sadece Üyelere Sahip Depolama Dizininin Mutlak Yolu"
 
-#: includes/class-admin.php:605
+#: includes/class-admin.php:622
 msgid "Absolute Path to the Public Directory Containing WordPress"
 msgstr "WordPress İçeren Kamu Dizini'ne Doğru Mutlak Yol"
 
-#: includes/class-admin.php:487
+#: includes/class-admin.php:504
 msgid "Accepting Member Registrations"
 msgstr "Üye Kayıtlarını Kabul Ediyoruz"
 
@@ -243,7 +247,7 @@ msgstr "Hesap bilgileri"
 msgid "Activate"
 msgstr "Etkinleştir"
 
-#: includes/class-admin.php:409 includes/class-member-list-table.php:34 includes/class-members.php:5
+#: includes/class-admin.php:426 includes/class-member-list-table.php:34 includes/class-members.php:5
 msgid "Active"
 msgstr "Etkin"
 
@@ -251,21 +255,21 @@ msgstr "Etkin"
 msgid "Active members"
 msgstr "Aktif üyeler"
 
-#: includes/class-content.php:32
+#: includes/class-content.php:33
 msgid "Add New"
 msgstr "Yeni Ekle"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:34
+#: includes/class-content.php:35
 msgid "Add New %s"
 msgstr "Yeni %s Ekle"
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Add a Turnstile widget for this site and register the domains where it will be used."
 msgstr "Bu site için bir Turnstile widget'ı ekleyin ve kullanılacağı alan adlarını kaydedin."
 
-#: includes/class-admin.php:528
+#: includes/class-admin.php:545
 msgid "Add or Change Fields"
 msgstr "Alanları Ekle veya Değiştir"
 
@@ -279,11 +283,11 @@ msgstr "UPF tarafından sağlanan profil fotoğrafı alanını ekleyin."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:620
+#: includes/class-admin.php:637
 msgid "Add these settings to %s before the comment that says to stop editing. If they already exist, edit them instead of adding duplicates."
 msgstr "Düzenlemeyi durdurması gereken yorumdan önce bu ayarları %s'a ekleyin. Eğer zaten mevcutlarsa, kopyaları eklemek yerine onları düzenleyin."
 
-#: includes/class-admin.php:358
+#: includes/class-admin.php:365
 msgid "Add tools for reviewing posts, sending announcements, and sharing responsibilities among staff."
 msgstr "Gönderileri incelemek, duyurular göndermek ve personel arasında sorumlulukları paylaşmak için araçlar ekleyin."
 
@@ -291,7 +295,7 @@ msgstr "Gönderileri incelemek, duyurular göndermek ve personel arasında sorum
 msgid "Additional Settings"
 msgstr "Ek ayarlar"
 
-#: includes/class-admin.php:371
+#: includes/class-admin.php:388
 msgid "Adds more design controls to the free atshift Freeform Login plugin. Use a custom logo and adjust the form's position, opacity, border, corner radius, and shadow. Button borders and shadows can also be customized."
 msgstr "Ücretsiz atshift Freeform Login eklentisine daha fazla tasarım kontrolü ekler. Özel bir logo kullanın ve formun konumunu, görünürlüğünü, kenarını, köşe yarıçapını ve gölgesini ayarlayın. Düğme kenarları ve gölgeleri de özelleştirilebilir."
 
@@ -309,15 +313,15 @@ msgstr "hepsi"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:50
+#: includes/class-content.php:51
 msgid "All %s"
 msgstr "Tüm %s"
 
-#: includes/class-admin.php:380
+#: includes/class-admin.php:397
 msgid "All Members"
 msgstr "Tüm Üyeler"
 
-#: includes/class-admin.php:385
+#: includes/class-admin.php:402
 msgid "Allowed User Categories"
 msgstr "İzin verilen Kullanıcı Kategorileri"
 
@@ -329,11 +333,11 @@ msgstr "Bir yönetici, aktarılan içerik için alıcı hesabını doğrulamak z
 msgid "An operation is in progress. Please try again."
 msgstr "Bir işlem devam etmektedir. Lütfen tekrar deneyin."
 
-#: includes/class-admin.php:369
+#: includes/class-admin.php:386
 msgid "An optional plugin for styling your login page to match your site and enabling passkey login. It is not required for member registration."
 msgstr "Giriş sayfanızı sitenize uyacak şekilde stillemek ve parola anahtarlı girişi etkinleştirmek için isteğe bağlı bir eklenti. Üye kayıtları için gerekli değildir."
 
-#: includes/class-admin.php:360
+#: includes/class-admin.php:367
 msgid "Announcement Emails and Scheduling"
 msgstr "Duyuru E-postaları ve Planlama"
 
@@ -345,11 +349,15 @@ msgstr "Uygula"
 msgid "Approval or Access Restored"
 msgstr "Onay veya Erişim Yeniden Sağlandı"
 
-#: includes/class-admin.php:451
+#: includes/class-admin.php:468
 msgid "Ask a site administrator to change the allowed post types."
 msgstr "Bir site yöneticisine izin verilen gönderi türlerini değiştirmesini isteyin."
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:372
+msgid "Ask an AI assistant to check member counts, pending reviews, and delivery status within your scope. If the site administrator allows requests, you can submit post edits, classification changes, announcements, invitations, account suspensions, and permission changes for human approval."
+msgstr "Yapay zekâ asistanından sorumluluk alanınızdaki üye sayısını, bekleyen incelemeleri ve gönderim durumunu kontrol etmesini isteyebilirsiniz. Site yöneticisi taleplere izin verirse yazı, sınıflandırma ve yetki değişikliklerini, duyuru gönderimlerini, davetleri ve hesap askıya alma işlemlerini bir görevlinin onayına sunabilirsiniz."
+
+#: includes/class-admin.php:368
 msgid "Assign post approvals, announcement delivery, and CSV member onboarding to individual staff members."
 msgstr "Görev onaylarını, duyuru gönderiminı ve CSV üye işe alımını bireysel personel üyelerine atayın."
 
@@ -369,15 +377,15 @@ msgstr "Dosyaları Ekle"
 msgid "Attachment Visibility"
 msgstr "Ek Görünürlüğü"
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:544
 msgid "Authentication Features Available After Registration"
 msgstr "Kayıt Sonrasında Kullanılabilir Kimlik Doğrulama Öz"
 
-#: includes/class-admin.php:397
+#: includes/class-admin.php:414
 msgid "Author Links"
 msgstr "Yazar Bağlantıları"
 
-#: includes/class-admin.php:441 includes/class-member-list-table.php:9
+#: includes/class-admin.php:458 includes/class-member-list-table.php:9
 msgid "Available Post Types"
 msgstr "Mevcut Gönderi Türleri"
 
@@ -385,15 +393,15 @@ msgstr "Mevcut Gönderi Türleri"
 msgid "Banned"
 msgstr "Engellendi"
 
-#: includes/class-admin.php:424
+#: includes/class-admin.php:441
 msgid "Banned accounts cannot log in. Accounts, content, and records are retained. Only a site administrator can restore access."
 msgstr "Yasaklı hesaplar oturum açamaz. Hesaplar, içerikler ve kayıtlar saklanır. Erişimi yalnızca bir site yöneticisi geri yükleyebilir."
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:566
 msgid "Before launching a membership site, check any page caching plugins and server caches to prevent one member's information from being shown to someone else. "
 msgstr "Bir üyelik sitesi başlatmadan önce, bir üyenin bilgisinin başkalarına gösterilmesini önlemek için herhangi bir sayfa önbellekleme eklentisini ve sunucu önbelleklerini kontrol edin. "
 
-#: includes/class-admin.php:607
+#: includes/class-admin.php:624
 msgid "Before saving, the plugin checks that it can create, read, and delete a test file in the specified directory."
 msgstr "Kaydetmeden önce eklenti, belirtilen dizinde bir test dosyası oluşturup oluşturamayacağını, okuyup okuyamayacağını ve silip silemeyeceğini kontrol eder."
 
@@ -401,7 +409,7 @@ msgstr "Kaydetmeden önce eklenti, belirtilen dizinde bir test dosyası oluştur
 msgid "Biography"
 msgstr "Biyografi"
 
-#: includes/class-admin.php:596
+#: includes/class-admin.php:613
 msgid "Body"
 msgstr "İçerik"
 
@@ -491,27 +499,27 @@ msgstr "Görünürlüğü Değiştir"
 msgid "Change posting permissions in Posting Settings."
 msgstr "Gönderi Ayarlarında gönderi izinlerini değiştirin."
 
-#: includes/class-admin.php:436
+#: includes/class-admin.php:453
 msgid "Change role:"
 msgstr "Rolü değiştirin:"
 
-#: includes/class-admin.php:429
+#: includes/class-admin.php:446
 msgid "Change status:"
 msgstr "Durumu değiştir:"
 
-#: includes/class-admin.php:451
+#: includes/class-admin.php:468
 msgid "Change the allowed post types in Posting Settings."
 msgstr "Gönderi Ayarlarında izin verilen gönderi türlerini değiştirin."
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid "Changing a member's status sends them a notification email and ends any active login sessions."
 msgstr "Bir üyenin durumunu değiştirmek onlara bir bildirim gönderir email ve herhangi bir aktif oturum açma seansını sonlandırır."
 
-#: includes/class-admin.php:548
+#: includes/class-admin.php:565
 msgid "Check Cache Settings Before Launch"
 msgstr "Başlatmadan Önce Önbellek Ayarlarını Kontrol Edin"
 
-#: includes/class-admin.php:607
+#: includes/class-admin.php:624
 msgid "Check and Save Storage Location"
 msgstr "Depolama Konumunu Kontrol Et ve Kaydet"
 
@@ -623,7 +631,7 @@ msgstr "Yeni kayıtları kabul edip etmeyeceğinizi ve onay alıp almadıkların
 msgid "Choose which members are allowed to post."
 msgstr "Hangi üyelerin gönderi yapmasına izin verildiğini seçin."
 
-#: includes/class-admin.php:377
+#: includes/class-admin.php:394
 msgid "Choose which members can create content for each post type registered on this site. All Members means members whose status is Active. By default, only standard WordPress posts are available to all members."
 msgstr "Bu sitede kayıtlı her gönderi türü için hangi üyelerin içerik oluşturabileceğini seçin. Tüm Üyeler, statüsü Aktif olan üyeleri ifade eder. Varsayılan olarak, yalnızca standart WordPress gönderileri tüm üyeler için mevcuttur."
 
@@ -643,7 +651,7 @@ msgstr "Şehir / Belediye"
 msgid "Classifications allowed to view the directory (when selected classifications are used)"
 msgstr "Katalogu görüntülemek için izin verilen sınıflandırmalar (seçilen sınıflandırmalar kullanıldığında)"
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Click Save Registration Settings on the right to apply your changes."
 msgstr "Değişikliklerinizi uygulamak için sağdaki Kayıt Ayarlarını Kaydet'e tıklayın."
 
@@ -655,19 +663,19 @@ msgstr "Hesabı Kapat"
 msgid "Closing your account deletes your account and personal data and prevents further login. If you want to preserve contributions, you can transfer selected posts to the site operator. Review the deletion and transfer details on the next screen."
 msgstr "Hesabınızı kapatmak hesabınızı ve kişisel verilerinizi siler ve daha fazla oturum açmayı engeller. Katkıları korumak isterseniz, seçilen gönderileri site operatörüye aktarabilirsiniz. Silme ve aktarma ayrıntılarını bir sonraki ekranda inceleyin."
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Configure IP addresses and NAS credentials on the server. atshift Members uses the mounted directory. It does not set up VPN or cloud API connections, import existing documents, or migrate files when storage locations change."
 msgstr "Sunucuda IP adreslerini ve NAS kimlik bilgilerini yapılandırın. atshift Members monte edilmiş dizini kullanır. VPN veya bulut API bağlantıları kurmaz, mevcut belgeleri içe aktarmaz veya depolama konumları değiştiğinde dosyaları göç ettirmez."
 
-#: includes/class-admin.php:554
+#: includes/class-admin.php:571
 msgid "Configured"
 msgstr "Yapılandırıldı"
 
-#: includes/class-admin.php:632
+#: includes/class-admin.php:649
 msgid "Configured in wp-config.php"
 msgstr "wp-config.php'de yapılandırılmıştır"
 
-#: includes/class-admin.php:566
+#: includes/class-admin.php:583
 msgid "Configured means the keys have been saved. Test an actual request form afterward to verify connectivity and domain settings."
 msgstr "Kurulmuş, anahtarların kaydedildiğini ifade eder. Bağlantı ve alan adı ayarlarını doğrulamak için daha sonra gerçek bir talep formunu test edin."
 
@@ -699,11 +707,11 @@ msgstr "E-posta Adresi Değişikliğini Onay"
 msgid "Confirm your email address to continue registration."
 msgstr "Kayıtın devam etmesi için email adresinizi onaylayın."
 
-#: includes/class-admin.php:588
+#: includes/class-admin.php:605
 msgid "Confirms that the password has changed. The password itself is never included."
 msgstr "Şifrenin değiştiğini doğrular. Şifre kendisi asla dahil edilmez."
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Copy the issued Site Key and Secret Key into the fields below, then save them."
 msgstr "Verilen Site Anahtarını ve Gizli Anahtarını aşağıdaki alanlara kopyalayın ve ardından kaydedin."
 
@@ -803,7 +811,7 @@ msgstr "Doğrulayamadı. Yeni bir onay isteyin email."
 msgid "Create Member Home"
 msgstr "Üye Ana Sayfasını Oluştur"
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:499
 msgid "Create Member Pages"
 msgstr "Üye Sayfaları Oluşturun"
 
@@ -811,41 +819,41 @@ msgstr "Üye Sayfaları Oluşturun"
 msgid "Create a page with account and posting links. Approval status is also shown when the Pro add-on is active. You can edit the generated page in the block editor."
 msgstr "Hesap ve gönderi bağlantıları içeren bir sayfa oluşturun. Pro eklentisi aktif olduğunda onay durumu da görüntülenir. Oluşturulan sayfayı blok düzenleyicisinde düzenleyebilirsiniz."
 
-#: includes/class-admin.php:482
+#: includes/class-admin.php:499
 msgid "Create all missing member pages. Existing pages are left unchanged."
 msgstr "Tüm eksik üye sayfalarını oluşturun. Mevcut sayfalar değiştirilmeden bırakılır."
 
-#: includes/class-admin.php:367
+#: includes/class-admin.php:379
 msgid "Create hierarchical user classifications, such as branches, departments, or membership types. This paid add-on requires the free atshift User Profile Fields plugin."
 msgstr "Aşrama, departman veya üye türü gibi hiyerarşik kullanıcı sınıflandırmaları oluşturun. Bu ücretli eklenti, ücretsiz atshift User Profile Fields eklentisini gerektirir."
 
-#: includes/class-admin.php:512
+#: includes/class-admin.php:529
 msgid "Create profile fields in atshift User Profile Fields."
 msgstr "atshift User Profile Fields'da profil alanları oluşturun."
 
-#: includes/class-admin.php:465
+#: includes/class-admin.php:482
 msgid "Create the five pages used for registration and account management. Click Create Member Pages to add all five. Pages that already exist are left unchanged; only missing pages are created."
 msgstr "Kayıt ve hesap yönetimi için kullanılan beş sayfayı oluşturun. Hepsini eklemek için Üye Sayfaları Oluştur'a tıklayın. Daha önce var olan sayfalar değiştirilmeden kalır; yalnızca eksik sayfalar oluşturulur."
 
-#: includes/class-admin.php:615
+#: includes/class-admin.php:632
 msgid "Create the members-only directory outside the server's public directory first. Set the path here or in wp-config.php. The plugin does not create the directory automatically."
 msgstr "Öncelikle sunucunun genel dizininin dışında yalnızca üyelere özel dizini oluşturun. Yolu burada veya wp-config.php'de ayarlayın. Eklenti dizini otomatik olarak oluşturmaz."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:389
+#: includes/class-admin.php:406
 msgid "Create user categories in %s."
 msgstr "%s'da kullanıcı kategorileri oluşturun."
 
-#: includes/class-admin.php:631
+#: includes/class-admin.php:648
 msgid "Current storage: "
 msgstr "Mevcut depolama: "
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:443
 msgid "Currently Active"
 msgstr "Şu anda Aktif"
 
-#: includes/class-admin.php:426
+#: includes/class-admin.php:443
 msgid "Currently Suspended"
 msgstr "Şu anda askıya alınmıştır"
 
@@ -853,7 +861,7 @@ msgstr "Şu anda askıya alınmıştır"
 msgid "Customize the automatic emails sent for registration, password changes, and other account events. Default text is provided. Messages are sent through the standard WordPress mail function."
 msgstr "Kayıt, şifre değişikliği ve diğer hesap olayları için gönderilen otomatik email'ları özelleştirin. Varsayılan metin sağlanır. Mesajlar standart WordPress posta işleviyle gönderilir."
 
-#: includes/class-admin.php:488
+#: includes/class-admin.php:505
 msgid "Decide whether new members can start using the site immediately. Approval is unnecessary if the site is open to everyone."
 msgstr "Yeni üyelerin siteyi hemen kullanmaya başlayıp başlayamayacağını kararlaştırın. Site herkesin erişimine açıksa onay gereksizdir."
 
@@ -861,11 +869,11 @@ msgstr "Yeni üyelerin siteyi hemen kullanmaya başlayıp başlayamayacağını 
 msgid "Delete Attachment"
 msgstr "Ekleri Sil"
 
-#: includes/class-admin.php:563
+#: includes/class-admin.php:580
 msgid "Delete Saved Keys"
 msgstr "Kaydedilen Anahtarları Sil"
 
-#: includes/class-admin.php:563
+#: includes/class-admin.php:580
 msgid "Delete both keys"
 msgstr "Her iki anahtarı da silin"
 
@@ -905,11 +913,11 @@ msgstr "Atanan kapsam içindeki üyeleri görüntüler ve kategori seçimleri ü
 msgid "Displays passkey registration and management on the account editing page"
 msgstr "Hesap düzenleme sayfasında geçiş anahtarının kaydı ve yönetimini görüntüler"
 
-#: includes/class-admin.php:611
+#: includes/class-admin.php:628
 msgid "Documents, reports, images, and videos intended only for members need a storage location that is not publicly accessible. This includes PDF, Word, Excel, and PowerPoint files."
 msgstr "Sadece üyeler için tasarlanmış belgeler, raporlar, görüntüler ve videolar, kamuya açık olmayan bir depolama konumu gerektirir. Bu, PDF, Word, Excel ve PowerPoint dosyalarını içerir."
 
-#: includes/class-admin.php:365 includes/class-admin.php:369
+#: includes/class-admin.php:377 includes/class-admin.php:386
 msgid "Download from WordPress.org"
 msgstr "WordPress.org adresinden indirin"
 
@@ -919,7 +927,7 @@ msgstr "Yüklemek İçin Dosyaları Dökün"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:36
+#: includes/class-content.php:37
 msgid "Edit %s"
 msgstr "%s'u düzenle"
 
@@ -931,11 +939,11 @@ msgstr "Hesap Bilgilerini Düzenle"
 msgid "Edit Member Home"
 msgstr "Üye Ana Sayfasını Düzenle"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:487
 msgid "Edit Page"
 msgstr "Sayfa Düzenle"
 
-#: includes/class-admin.php:532
+#: includes/class-admin.php:549
 msgid "Edit Profile Fields in atshift User Profile Fields"
 msgstr "atshift User Profile Fields'daki Profil Alanlarını Düzenleyin"
 
@@ -955,19 +963,19 @@ msgstr "E-posta Adresi "
 msgid "Email Change Notification (Old and New Addresses)"
 msgstr "E-posta Değişiklik Bildirimi (Eski ve Yeni Adresler)"
 
-#: includes/class-admin.php:298 includes/class-admin.php:597
+#: includes/class-admin.php:298 includes/class-admin.php:614
 msgid "Email Settings"
 msgstr "E-posta Ayarları"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Email address (required; verified by confirmation email)"
 msgstr "E-posta adresi (gereklidir; onay email tarafından doğrulanmıştır)"
 
-#: includes/class-admin.php:360
+#: includes/class-admin.php:367
 msgid "Email announcement titles and links to members who have opted in. Combine multiple announcements into one email or schedule delivery."
 msgstr "Katılan üyelere e-posta duyuru başlıkları ve bağlantıları gönderin. Birden fazla duyuruyu tek bir email'a birleştirin veya gönderim planlayın."
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "Enable approval below if your organization needs to check membership eligibility."
 msgstr "Kuruluşunuz üyelik uygunluğunu kontrol etmesi gerekiyorsa aşağıdaki onay seçeneğini etkinleştirin."
 
@@ -993,7 +1001,7 @@ msgstr "http:// ile başlayan veya 100 karakter uzunluğunda olan URL veya https
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Enter field identifiers used in code, not labels such as Biography. For example, use %1$s for the nickname and %2$s for the biography. To use just these two fields, enter %3$s."
 msgstr "Biyografi gibi etiketler değil, kodda kullanılan alan tanımlayıcılarını girin. Örneğin, nickname için %1$s ve biyografiye için %2$s için kullanın. Sadece bu iki alanı kullanmak için %3$s girin."
 
@@ -1007,7 +1015,7 @@ msgstr "Cloudflare tarafından verilen iki anahtarı girin."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:577
+#: includes/class-admin.php:594
 msgid "Enter your organization name and contact details. For example, %1$s uses %2$s as a placeholder for the site name. The signature is appended to all emails sent by this plugin, including atshift Members Pro announcements. You do not need to repeat it in each template. Leave this field empty to omit the signature."
 msgstr "Kuruluşunuzun adını ve iletişim bilgilerini girin. Örneğin, %1$s, site adı için bir yer tutucu olarak %2$s kullanır. İmza, atshift Members Pro duyuruları da dahil olmak üzere bu eklentinin gönderdiği tüm email'lere eklenir. Her şablonda tekrar etmenize gerek yoktur. İmzayı kaldırmak için bu alanı boş bırakın."
 
@@ -1015,7 +1023,7 @@ msgstr "Kuruluşunuzun adını ve iletişim bilgilerini girin. Örneğin, %1$s, 
 msgid "Everyone"
 msgstr "Herkes"
 
-#: includes/class-admin.php:617
+#: includes/class-admin.php:634
 msgid "Example Configuration for wp-config.php"
 msgstr "wp-config.php için Örnek Konfigürasyon"
 
@@ -1023,31 +1031,31 @@ msgstr "wp-config.php için Örnek Konfigürasyon"
 msgid "Exclude Users from the Directory"
 msgstr "Kullanıcıları Kataloğundan Çıkarın"
 
-#: includes/class-admin.php:549
+#: includes/class-admin.php:566
 msgid "Exclude member pages from caching."
 msgstr "Üye sayfalarını önbelleğe almadan geçirin."
 
-#: includes/class-admin.php:510
+#: includes/class-admin.php:527
 msgid "Excluded fields are omitted from member forms. Integration Not Implemented means the field does not yet have an atshift Members integration. Email addresses, passwords, and saving are handled by atshift Members account procedures."
 msgstr "Çıkarılan alanlar üye formlarından çıkarılır. Entegrasyon Uygulanmadı, alanın henüz bir atshift Members entegrasyonuna sahip olmadığı anlamına gelir. E-posta adresleri, şifreler ve kaydetme atshift Members hesap prosedürleri tarafından işlenir."
 
-#: includes/class-admin.php:596
+#: includes/class-admin.php:613
 msgid "Explain what happened and what the recipient should do next."
 msgstr "Ne olduğunu ve alıcının bundan sonra ne yapması gerektiğini açıklayın."
 
-#: includes/class-admin.php:474 includes/class-admin.php:540
+#: includes/class-admin.php:491 includes/class-admin.php:557
 msgid "Extend Your Site Further"
 msgstr "Sitenizi Daha Derine Genişletin"
 
-#: includes/class-admin.php:363
+#: includes/class-admin.php:370
 msgid "Features Available with User Categories"
 msgstr "Kullanıcı Kategorileriyle Kullanılabilir Özellikler"
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Field Identifiers to Use"
 msgstr "Kullanılacak Alan Tanımlayıcıları"
 
-#: includes/class-admin.php:631
+#: includes/class-admin.php:648
 msgid "File Server / NAS (Mounted Share)"
 msgstr "Dosya Sunucusu / NAS (Montajlı Paylaşım)"
 
@@ -1055,13 +1063,13 @@ msgstr "Dosya Sunucusu / NAS (Montajlı Paylaşım)"
 msgid "File not found."
 msgstr "Dosya bulunamadı."
 
-#: includes/class-admin.php:628
+#: includes/class-admin.php:645
 msgid "Files marked Public are saved to the standard WordPress media directory. Anyone who knows the file URL can open them directly, even if the post is restricted to members. Storage does not change automatically when a post's visibility changes."
 msgstr "Kamuya Açık olarak işaretlenmiş dosyalar standart WordPress medya dizinine kaydedilir. Dosya URL'i bilen herkes, gönderi üyelere kısıtlı olsa bile doğrudan açabilir. Bir gönderinin görünürlüğü değiştiğinde depolama otomatik olarak değişmez."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:60
+#: includes/class-content.php:61
 msgid "Filter %s"
 msgstr "Filtrele %s"
 
@@ -1073,11 +1081,11 @@ msgstr "Son Hesap Kapatma İncelemesi"
 msgid "First Name"
 msgstr "Ad"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:531
 msgid "First name, then last name"
 msgstr "İlk ad, sonra soyad"
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "For custom fields added in code, use the identifiers assigned when they were created. Code to render the fields in registration and editing forms and save their values is also required."
 msgstr "Kodda eklenen özel alanlar için, bunlar oluşturulduğunda atanan tanımlayıcıları kullanın. Kayıt ve düzenleme formlarında alanların görüntülenmesi ve değerlerinin kaydedilmesi için gereken kod da gereklidir."
 
@@ -1091,19 +1099,19 @@ msgstr "Başka bir sahibin dosyalarıyla depolama paylaşan dosyalar için yaln�
 msgid "Functionality extended by %s"
 msgstr "%s tarafından genişletilen işlevsellik"
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Grant a dedicated account read, write, and delete permissions, then mount the shared directory on the server."
 msgstr "Özel bir hesaba okuma, yazma ve silme izinleri verin, ardından paylaşılan dizini sunucuya takın."
 
-#: includes/class-admin.php:553
+#: includes/class-admin.php:570
 msgid "Helps prevent automated registration and password reset requests. Add the two keys issued by Cloudflare to enable checks on this plugin's request forms."
 msgstr "Otomatik kayıt ve şifre sıfırlama isteklerini önlemeye yardımcı olur. Bu eklentinin talep formlarında kontroller etkinleştirmek için Cloudflare tarafından verilen iki anahtarı ekleyin."
 
-#: includes/class-admin.php:397
+#: includes/class-admin.php:414
 msgid "Hide standard author links that contain usernames"
 msgstr "Kullanıcı adları içeren standart yazar bağlantılarını gizleyin"
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "How to Get Your Keys"
 msgstr "Anahtarlar nasıl alınır"
 
@@ -1117,21 +1125,21 @@ msgstr "Silinecek ve aktarılacak olanları gözden geçirdim. Bu işlem geri al
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:617
+#: includes/class-admin.php:634
 msgid "If the public directory is %1$s, create a members-only directory outside it, such as %2$s. Replace these examples with the actual paths on your server."
 msgstr "Kamu dizin %1$s ise, içinde olmayan, örneğin %2$s gibi yalnızca üyelere özel bir dizin oluşturun. Bu örnekleri sunucunuzdaki gerçek yollarla değiştirin."
 
-#: includes/class-admin.php:385
+#: includes/class-admin.php:402
 msgid "If you select multiple categories, membership in any one of them is sufficient."
 msgstr "Birden fazla kategori seçerseniz, bunlardan herhangi birine üye olmak yeterlidir."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:579
+#: includes/class-admin.php:596
 msgid "In email subjects and bodies, %1$s is replaced with the site name and %2$s with a link to the relevant account procedure. Keep %2$s in emails that provide a link."
 msgstr "email konularında ve vücutlarında %1$s site adıyla değiştirilir ve %2$s ilgili hesap prosedürü bağlantısıyla değiştirilir. %2$s'ü bağlantı sağlayan email'lerde saklayın."
 
-#: includes/class-admin.php:391
+#: includes/class-admin.php:408
 msgid "Include child categories"
 msgstr "Alt kategorileri dahil et"
 
@@ -1145,7 +1153,7 @@ msgstr "Seçilen Dosyaları Yerleştirin"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:56
+#: includes/class-content.php:57
 msgid "Insert into %s"
 msgstr "%s'a ekleyin"
 
@@ -1163,11 +1171,11 @@ msgstr "Geçersiz dosya tanımlayıcısı."
 msgid "Invalid post selection."
 msgstr "Geçersiz gönderi seçimi."
 
-#: includes/class-admin.php:382
+#: includes/class-admin.php:399
 msgid "Keep the current category settings"
 msgstr "Mevcut kategori ayarlarını koruyun"
 
-#: includes/class-admin.php:554
+#: includes/class-admin.php:571
 msgid "Key status: "
 msgstr "Anahtar durumu: "
 
@@ -1175,7 +1183,7 @@ msgstr "Anahtar durumu: "
 msgid "Last Name"
 msgstr "Soyad"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:531
 msgid "Last name, then first name"
 msgstr "Soyad, sonra isim"
 
@@ -1183,11 +1191,11 @@ msgstr "Soyad, sonra isim"
 msgid "Leading or trailing spaces and control characters are not allowed."
 msgstr "Ön veya arka boşluklar ve kontrol karakterleri yasaktır."
 
-#: includes/class-admin.php:571
+#: includes/class-admin.php:588
 msgid "Leave blank to use the WordPress sender name."
 msgstr "WordPress gönderici adını kullanmak için boş bırakın."
 
-#: includes/class-admin.php:538
+#: includes/class-admin.php:555
 msgid "Leave empty to add no profile fields. If needed, specify identifiers for names, nickname, display name, website URL, biography, or other supported fields."
 msgstr "Profil alanları eklemek için boş bırakın. Gerekirse, isimler için tanımlayıcıları, nickname, gösterim adı, web sitesi URL, biyografi veya diğer desteklenen alanları belirtin."
 
@@ -1215,15 +1223,23 @@ msgstr "Tekrar oturum açın ve son onayını inceleyin."
 msgid "Log out before registering."
 msgstr "Kayıt yapmadan önce oturumunuzu kapatın."
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Logged-in members can view their information here and proceed to edit it or close their account."
 msgstr "Giriş yapmış üyeler bilgilerini burada görüntüleyebilir ve düzenlemeye devam edebilir veya hesabını kapatabilirler."
 
-#: includes/class-admin.php:620
+#: includes/class-admin.php:358
+msgid "MCP is off by default. Requires WordPress 6.9 or later and MCP Adapter."
+msgstr "MCP varsayılan olarak kapalıdır. WordPress 6.9 veya üzeri ve MCP Adapter gerekir."
+
+#: includes/class-admin.php:359
+msgid "MCP setup guide"
+msgstr "MCP kurulum kılavuzu"
+
+#: includes/class-admin.php:637
 msgid "Make sure no other server configuration exposes the members-only directory to the public."
 msgstr "Başka bir sunucu yapılandırmasının yalnızca üyelere özel dizini halka açık hale getirmemesine emin olun."
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Make the shared directory accessible from the WordPress server. If connecting from outside your organization, arrange a connection such as a VPN on the server first."
 msgstr "Paylaşılan dizini WordPress sunucusundan erişilebilir hale getirin. Kuruluşunuzun dışından bağlanıyorsanız, önce sunucuda bir VPN gibi bir bağlantı ayarlayın."
 
@@ -1243,15 +1259,15 @@ msgstr "Medya Kütüphanesi"
 msgid "Member"
 msgstr "üye"
 
-#: includes/class-admin.php:437
+#: includes/class-admin.php:454
 msgid "Member (Posting Permissions)"
 msgstr "Üye (Gönderi Yetkilendirmeleri)"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Announcement"
 msgstr "Üye Duyurusu"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Announcements"
 msgstr "Üye Duyuruları"
 
@@ -1263,11 +1279,11 @@ msgstr "Üye dizini"
 msgid "Member Home"
 msgstr "Üye Ana Sayfası"
 
-#: includes/class-admin.php:432 includes/class-admin.php:439
+#: includes/class-admin.php:449 includes/class-admin.php:456
 msgid "Member Information"
 msgstr "Üye Bilgileri"
 
-#: includes/class-admin.php:362
+#: includes/class-admin.php:369
 msgid "Member Invitations via CSV"
 msgstr "CSV aracılığıyla Üye Davetiyeleri"
 
@@ -1275,19 +1291,19 @@ msgstr "CSV aracılığıyla Üye Davetiyeleri"
 msgid "Member Management"
 msgstr "Üye yönetimi"
 
-#: includes/class-admin.php:297 includes/class-admin.php:482
+#: includes/class-admin.php:297 includes/class-admin.php:499
 msgid "Member Page Setup"
 msgstr "Üye Sayfası Kurulumu"
 
-#: includes/class-admin.php:464
+#: includes/class-admin.php:481
 msgid "Member Pages"
 msgstr "Üye Sayfaları"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Post"
 msgstr "Üye Gönderisi"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Member Posts"
 msgstr "Üye Gönderileri"
 
@@ -1295,11 +1311,11 @@ msgstr "Üye Gönderileri"
 msgid "Member Registration"
 msgstr "Üye Kaydı"
 
-#: includes/class-admin.php:436
+#: includes/class-admin.php:453
 msgid "Member Role"
 msgstr "Üye Rolü"
 
-#: includes/class-admin.php:427 includes/class-member-list-table.php:9
+#: includes/class-admin.php:444 includes/class-member-list-table.php:9
 msgid "Member Status"
 msgstr "Üye Durumu"
 
@@ -1315,7 +1331,7 @@ msgstr "Üye kayıtları şu anda kapalıdır."
 msgid "Member resources"
 msgstr "Üye kaynakları"
 
-#: includes/class-admin.php:380
+#: includes/class-admin.php:397
 msgid "Members Allowed to Post"
 msgstr "Gönderime Yetkili Üyeler"
 
@@ -1327,15 +1343,15 @@ msgstr "Üyeler Temel Profili"
 msgid "Members Only"
 msgstr "Sadece Üyeler İçin"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Members can close their account here. Their content is deleted by default, but they can choose contributions to transfer to the site operator."
 msgstr "Üyeler hesaplarını burada kapatabilirler. İçerikleri varsayılan olarak silinir, ancak site operatörüye aktarmak için katkıları seçebilirler."
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Members can edit their name, biography, and other information here. Changing an email address requires confirmation of the new address."
 msgstr "Üyeler isimlerini, biyografilerini ve diğer bilgileri burada düzenleyebilirler. Bir email adresi değiştirme işlemi yeni adrese dair bir onay gerektirir."
 
-#: includes/class-admin.php:527
+#: includes/class-admin.php:544
 msgid "Members can register and manage passkeys. After signing up, add a passkey on Edit Account Information to use it for future logins."
 msgstr "Üyeler şifre anahtarları kaydolabilir ve yönetebilirler. Kaydolduktan sonra, gelecekteki oturum açmaları için kullanmak üzere Hesap Bilgilerini Düzenle'ye bir şifre anahtarı ekleyin."
 
@@ -1345,15 +1361,15 @@ msgstr "Seçilen sınıflamalarda üyeler"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:407
+#: includes/class-admin.php:424
 msgid "Members updated: %1$d / Unchanged: %2$d / Could not update: %3$d"
 msgstr "Üyeler güncellendi: %1$d / Değişiklik yapılmadı: %2$d / Güncelleme yapılamadı: %3$d"
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Members who have forgotten their password can request a password reset email here."
 msgstr "Şifresini unutan üyeler burada şifre sıfırlama emaili isteyebilir."
 
-#: includes/class-admin.php:377
+#: includes/class-admin.php:394
 msgid "Members with permission can create, edit, publish, and delete their own content. They gain no permission to edit other people's content. These settings do not change who can read content. Published standard WordPress posts remain visible to the public."
 msgstr "İzin verilen üyeler kendi içeriklerini oluşturabilir, düzenleyebilir, yayınlayabilir ve silebilirler. Başkalarının içeriğini düzenleme izni kazanmazlar. Bu ayarlar içeriği kimin okuyabileceğini değiştirmez. Yayınlanan standart WordPress gönderileri halka görünür kalır."
 
@@ -1395,13 +1411,13 @@ msgstr "Benim %s"
 msgid "Name"
 msgstr "Ad"
 
-#: includes/class-admin.php:514
+#: includes/class-admin.php:531
 msgid "Name Order"
 msgstr "Ad ve soyad sırası"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:38
+#: includes/class-content.php:39
 msgid "New %s"
 msgstr "Yeni %s"
 
@@ -1413,11 +1429,11 @@ msgstr "Yeni E-posta Adresi"
 msgid "New Email Address Verification"
 msgstr "Yeni E-posta Adresi Doğrulama"
 
-#: includes/class-admin.php:490
+#: includes/class-admin.php:507
 msgid "New Member Registrations"
 msgstr "Yeni Üye Kayıtları"
 
-#: includes/class-admin.php:563
+#: includes/class-admin.php:580
 msgid "New registration and password reset requests will be unavailable until you save new keys."
 msgstr "Yeni anahtarları kaydedene kadar yeni kayıt ve şifre sıfırlama talepleri kullanılamayacaktır."
 
@@ -1435,17 +1451,17 @@ msgstr "Takma ad"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:48
+#: includes/class-content.php:49
 msgid "No %s found in Trash."
 msgstr "Çöp Kutusu'nda %s bulunamadı."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:46
+#: includes/class-content.php:47
 msgid "No %s found."
 msgstr "%s bulunamadı."
 
-#: includes/class-admin.php:380
+#: includes/class-admin.php:397
 msgid "No Members"
 msgstr "Hiç Üye Yok"
 
@@ -1457,7 +1473,7 @@ msgstr "Seçilecek herhangi bir dosya bulunmamaktadır."
 msgid "No members match your criteria."
 msgstr "Kriterlerinize uyan üyeler yok."
 
-#: includes/class-admin.php:450
+#: includes/class-admin.php:467
 msgid "No posting permissions."
 msgstr "Gönderi izinleri yok."
 
@@ -1473,35 +1489,35 @@ msgstr "Sitede bulunan gönderiler, site operatörü tarafından saklanmayacakt�
 msgid "None Allowed"
 msgstr "Hiçbirisi İzin Verilmez"
 
-#: includes/class-admin.php:554
+#: includes/class-admin.php:571
 msgid "Not Configured"
 msgstr "Tanımlanmadı"
 
-#: includes/class-content.php:133 includes/class-content.php:137 includes/class-content.php:139
+#: includes/class-content.php:139 includes/class-content.php:143 includes/class-content.php:145
 msgid "Not found."
 msgstr "Bulunamadı."
 
-#: includes/class-admin.php:590
+#: includes/class-admin.php:607
 msgid "Notifies both the old and new addresses when an email change is complete."
 msgstr "Bir email değişikliği tamamlandığında hem eski hem de yeni adresleri bildirir."
 
-#: includes/class-admin.php:595
+#: includes/class-admin.php:612
 msgid "Notifies the member only when a user category change is finally approved or rejected. No email is sent on submission, intermediate approval, or cancellation."
 msgstr "Üyeyi yalnızca bir kullanıcı kategorisi değişikliği nihayet onaylandığında veya reddedildiğinde bildirir. Gönderim, ara onay veya iptal sırasında email gönderilmez."
 
-#: includes/class-admin.php:490
+#: includes/class-admin.php:507
 msgid "Off (do not accept new registration requests)"
 msgstr "Kapalı (yeni kayıt taleplerini kabul etmeyin)"
 
-#: includes/class-admin.php:363 includes/class-admin.php:365 includes/class-admin.php:367 includes/class-admin.php:369 includes/class-admin.php:371
+#: includes/class-admin.php:375 includes/class-admin.php:377 includes/class-admin.php:384 includes/class-admin.php:386 includes/class-admin.php:388
 msgid "Official Website"
 msgstr "Resmi Web Sitesi"
 
-#: includes/class-admin.php:490
+#: includes/class-admin.php:507
 msgid "On (accept new registration requests)"
 msgstr "(yeni kayıt taleplerini kabul etmek için)"
 
-#: includes/class-admin.php:627
+#: includes/class-admin.php:644
 msgid "Once storage is configured, media controls in posts and the Media screen offer Public and Members Only options. Members-only images, galleries, and videos appear within posts; documents use download links. Only authorized members can access them."
 msgstr "Depolama yapılandırıldıktan sonra, gönderilerdeki medya kontrolleri ve Medya ekranı Halka Açık ve Sadece Üyeler için seçenekler sunar. Sadece üyeler için görüntüler, galeriler ve videolar gönderilerde görünür; belgeler indirme bağlantıları kullanır. Sadece yetkili üyeler bunlara erişebilir."
 
@@ -1509,7 +1525,7 @@ msgstr "Depolama yapılandırıldıktan sonra, gönderilerdeki medya kontrolleri
 msgid "Only active members are listed. Login names, email addresses, and administrative permissions are never shown. When Everyone is selected, the chosen profile details are available without logging in."
 msgstr "Sadece aktif üyeler listelenir. Giriş adları, email adresleri ve idari izinler asla gösterilmez. Herkes seçildiğinde, seçilen profil bilgileri oturum açmadan mevcuttur."
 
-#: includes/class-admin.php:408
+#: includes/class-admin.php:425
 msgid "Only members within your assigned scope are shown."
 msgstr "Sadece atanan kapsamınızdaki üyeler gösterilir."
 
@@ -1533,7 +1549,7 @@ msgstr "Dosyayı Aç"
 msgid "Open each post and check its text, images, and attachments for information you do not want to retain."
 msgstr "Her gönderiyi açın ve saklamak istemediğiniz bilgiler için metni, görsellerini ve ekleri kontrol edin."
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Open the Cloudflare dashboard (new tab)"
 msgstr "Cloudflare kontrol panelini açın (yeni sekme)"
 
@@ -1549,7 +1565,7 @@ msgstr "İsteğe bağlı üye sınıflandırma. UPF Pro ön ayarlı uygulama API
 msgid "Other Plugin Roles"
 msgstr "Diğer Eklenti Rolleri"
 
-#: includes/class-content.php:123 includes/class-content.php:127
+#: includes/class-content.php:129 includes/class-content.php:133
 msgid "Page not found."
 msgstr "Sayfa bulunamadı."
 
@@ -1557,7 +1573,7 @@ msgstr "Sayfa bulunamadı."
 msgid "Password (at least 12 characters)"
 msgstr "Şifre (en az 12 karakter)"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Password (required; set during registration)"
 msgstr "Şifre (gereklidir; kayıt sırasında ayarlanır)"
 
@@ -1565,7 +1581,7 @@ msgstr "Şifre (gereklidir; kayıt sırasında ayarlanır)"
 msgid "Password Change Notification"
 msgstr "Şifre Değişikliği Bildir"
 
-#: includes/class-admin.php:409 includes/class-admin.php:426 includes/class-mail.php:13 includes/class-member-list-table.php:34 includes/class-members.php:5
+#: includes/class-admin.php:426 includes/class-admin.php:443 includes/class-mail.php:13 includes/class-member-list-table.php:34 includes/class-members.php:5
 msgid "Pending Approval"
 msgstr "Onay bekliyor"
 
@@ -1573,7 +1589,7 @@ msgstr "Onay bekliyor"
 msgid "Permanently delete this attachment"
 msgstr "Bu eklemeyi kalıcı olarak silin"
 
-#: includes/class-admin.php:377
+#: includes/class-admin.php:394
 msgid "Permissions by Post Type"
 msgstr "Gönderi Türüne Göre İzinler"
 
@@ -1601,19 +1617,15 @@ msgstr "Lütfen üye kayıt sayfasını kullanın."
 msgid "Please wait a moment and try again."
 msgstr "Lütfen bir dakika bekleyin ve tekrar deneyin."
 
-#: includes/class-admin.php:359
+#: includes/class-admin.php:366
 msgid "Post Approval"
 msgstr "Yazı onayı"
-
-#: includes/class-admin.php:363
-msgid "Post approval applies to Member Posts, Public Pages, and Member Announcements only. It does not apply to standard WordPress posts or other post types."
-msgstr "Onay sonrası gönderim yalnızca Üye Gönderilerine, Halka Açık Sayfalarına ve Üye Duyurularına uygulanır. Standart WordPress gönderilerine veya diğer gönderi türlerine uygulanmaz."
 
 #: includes/class-profile-preset.php:48
 msgid "Postal Code"
 msgstr "Posta Kodu"
 
-#: includes/class-admin.php:296 includes/class-admin.php:398
+#: includes/class-admin.php:296 includes/class-admin.php:415
 msgid "Posting Settings"
 msgstr "Gönderi Ayarları"
 
@@ -1637,7 +1649,7 @@ msgstr "Site Operatörü'ne Transfer Edilecek Gönderiler"
 msgid "Prefecture / State"
 msgstr "İlçe / Eyalet"
 
-#: includes/class-admin.php:624
+#: includes/class-admin.php:641
 msgid "Prepare a non-public directory exclusively for member files and specify its path on the server."
 msgstr "Sadece üye dosyaları için özel olarak gizli bir dizini hazırlayın ve sunucuda yolunu belirtin."
 
@@ -1657,11 +1669,11 @@ msgstr "İşleme devam ediyor..."
 msgid "Profile Details to Show"
 msgstr "Gösterilecek Profil Detayları"
 
-#: includes/class-admin.php:515
+#: includes/class-admin.php:532
 msgid "Profile Fields for Registration and Editing"
 msgstr "Kayıt ve Düzenleme için Profil Alanları"
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:516
 msgid "Profile Fields from the Integration"
 msgstr "Entegrasyondan Gelen Profil Alanları"
 
@@ -1669,7 +1681,7 @@ msgstr "Entegrasyondan Gelen Profil Alanları"
 msgid "Profile Picture"
 msgstr "Profil fotoğrafı"
 
-#: includes/class-admin.php:493
+#: includes/class-admin.php:510
 msgid "Profile information collected during registration. Members can view it on Your Account Information and update it on Edit Account Information."
 msgstr "Kayıt sırasında toplanan profil bilgileri. Üyeler bunu Hesap Bilgileriniz'de görüntüleyebilir ve Hesap Bilgilerini Düzenle'de güncelleyebilirler."
 
@@ -1677,7 +1689,7 @@ msgstr "Kayıt sırasında toplanan profil bilgileri. Üyeler bunu Hesap Bilgile
 msgid "Profile saved."
 msgstr "Profil kaydedildi."
 
-#: includes/class-admin.php:467
+#: includes/class-admin.php:484
 msgid "Prospective members enter their email address here, then follow the confirmation email to continue registration."
 msgstr "Üye adayları email adreslerini buraya girer ve ardından kayda devam etmek için onay emailindeki bağlantıyı izler."
 
@@ -1697,19 +1709,19 @@ msgstr "Herkese açık"
 msgid "Public Media"
 msgstr "Kamu Medyası"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Public Page"
 msgstr "Kamu Sayfası"
 
-#: includes/class-content.php:24
+#: includes/class-content.php:25
 msgid "Public Pages"
 msgstr "Kamu Sayfaları"
 
-#: includes/class-admin.php:363 includes/class-admin.php:367 includes/class-admin.php:371
+#: includes/class-admin.php:375 includes/class-admin.php:384 includes/class-admin.php:388
 msgid "Purchase and Official Website"
 msgstr "Satın Alma ve Resmi Web Sitesi"
 
-#: includes/class-admin.php:559
+#: includes/class-admin.php:576
 msgid "Read Cloudflare's official instructions (new tab)"
 msgstr "Cloudflare'ın resmi talimatlarını okuyun (yeni sekme)"
 
@@ -1725,7 +1737,7 @@ msgstr "Geçiş anahtarlarını kaydet ve yönet"
 msgid "Register and manage passkeys with atshift Freeform Login."
 msgstr "atshift Freeform Login ile şifre anahtarlarını kaydedin ve yönetin."
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "Registration Approval"
 msgstr "Kayıt Onayı"
 
@@ -1741,11 +1753,11 @@ msgstr "Kayıt E-posta Doğrulama"
 msgid "Registration Needs Review"
 msgstr "Kayıt İncelemesi Gerektirir"
 
-#: includes/class-admin.php:295 includes/class-admin.php:546
+#: includes/class-admin.php:295 includes/class-admin.php:563
 msgid "Registration Settings"
 msgstr "Kayıt Ayarları"
 
-#: includes/class-admin.php:492
+#: includes/class-admin.php:509
 msgid "Registration and Editing Forms"
 msgstr "Kayıt ve Düzenleme Formları"
 
@@ -1793,11 +1805,11 @@ msgstr "Yeni bir şifre sıfırlama bağlantısı talep edin."
 msgid "Request received. If we can process it, you will receive an email. If it does not arrive, please wait before trying again."
 msgstr "Talep alındı. İşleyebilsek, bir email alacaksınız. Gelmezse, tekrar deneymeden önce lütfen bekleyin."
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "Require operator approval after registration"
 msgstr "Kayıt sonrası operatör onayına ihtiyaç duyulur"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Required Account Registration and Editing Fields"
 msgstr "Gerekli Hesap Kaydı ve Düzenleme Alanları"
 
@@ -1821,7 +1833,7 @@ msgstr "Hesap Kapatma İncelemesi"
 msgid "Review and Edit Content"
 msgstr "İçeriği İnceleyin ve Düzenleyin"
 
-#: includes/class-admin.php:359
+#: includes/class-admin.php:366
 msgid "Review content before publication. Supports sequential reviews, revision requests, resubmission, and approval history."
 msgstr "Yayınlanmadan önce içeriği gözden geçirin. Dizili incelemeleri, revizyon taleplerini, yeniden gönderimi ve onay geçmişini destekler."
 
@@ -1837,11 +1849,11 @@ msgstr "Rol"
 msgid "Save"
 msgstr "Kaydet"
 
-#: includes/class-admin.php:432 includes/class-admin.php:439
+#: includes/class-admin.php:449 includes/class-admin.php:456
 msgid "Save Changes"
 msgstr "Değişiklikleri Kaydet"
 
-#: includes/class-admin.php:597
+#: includes/class-admin.php:614
 msgid "Save Email Settings"
 msgstr "E-posta Ayarlarını Kaydet"
 
@@ -1849,11 +1861,11 @@ msgstr "E-posta Ayarlarını Kaydet"
 msgid "Save Member Directory Settings"
 msgstr "Üye Kataloğu Ayarlarını Kaydet"
 
-#: includes/class-admin.php:398
+#: includes/class-admin.php:415
 msgid "Save Posting Settings"
 msgstr "Gönderi Ayarlarını Kaydet"
 
-#: includes/class-admin.php:546
+#: includes/class-admin.php:563
 msgid "Save Registration Settings"
 msgstr "Kayıt Ayarlarını Kaydet"
 
@@ -1861,35 +1873,35 @@ msgstr "Kayıt Ayarlarını Kaydet"
 msgid "Save Settings"
 msgstr "Ayarları Kaydet"
 
-#: includes/class-admin.php:564
+#: includes/class-admin.php:581
 msgid "Save Turnstile Settings"
 msgstr "Turnstile ayarlarını kaydet"
 
-#: includes/class-admin.php:398
+#: includes/class-admin.php:415
 msgid "Save permissions for all post types. Removing permission does not delete existing content."
 msgstr "Tüm gönderi türlerine izinleri kaydedin. İzin kaldırma mevcut içeriği silmez."
 
-#: includes/class-admin.php:546
+#: includes/class-admin.php:563
 msgid "Save registration availability, approval requirements, and profile field settings."
 msgstr "Kayıt müsaitliğini, onay gereksinimlerini ve profil alanı ayarlarını kaydedin."
 
-#: includes/class-admin.php:439
+#: includes/class-admin.php:456
 msgid "Save the member status and role changes made on this screen."
 msgstr "Bu ekranda yapılan üye durumu ve rol değişikliklerini kaydedin."
 
-#: includes/class-admin.php:597
+#: includes/class-admin.php:614
 msgid "Save the sender name, shared signature, and all email subjects and bodies."
 msgstr "Gönderici adını, paylaşılan imzasını ve tüm email konularını ve metinlerini kaydedin."
 
-#: includes/class-admin.php:432
+#: includes/class-admin.php:449
 msgid "Save this member's status."
 msgstr "Bu üyenin durumunu kaydedin."
 
-#: includes/class-admin.php:564
+#: includes/class-admin.php:581
 msgid "Save your Cloudflare Turnstile keys separately from the registration settings."
 msgstr "Cloudflare Turnstile anahtarlarınızı kayıt ayarlarından ayrı olarak kaydedin."
 
-#: includes/class-admin.php:431
+#: includes/class-admin.php:448
 msgid "Saving a status change sends the member a notification email and ends any active login sessions."
 msgstr "Bir durum değişikliğini kaydetmek, üyeye bir bildirim email gönderir ve herhangi bir aktif oturum açma seansını sonlandırır."
 
@@ -1903,11 +1915,11 @@ msgstr "Ara"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:44
+#: includes/class-content.php:45
 msgid "Search %s"
 msgstr "%s'u ara"
 
-#: includes/class-admin.php:414
+#: includes/class-admin.php:431
 msgid "Search Members"
 msgstr "Üyeleri Ara"
 
@@ -1915,7 +1927,7 @@ msgstr "Üyeleri Ara"
 msgid "Search by Filename"
 msgstr "Dosya Adına Göre Arama"
 
-#: includes/class-admin.php:562
+#: includes/class-admin.php:579
 msgid "Secret Key"
 msgstr "Gizli anahtar"
 
@@ -1953,7 +1965,7 @@ msgstr "İzin verilen kullanıcı kategorilerini seçin."
 msgid "Select the posts to transfer and confirm that you have reviewed their content and attachments."
 msgstr "Aktarmak istediğiniz gönderileri seçin ve içeriğini ve eklerini incelediğinizden emin olun."
 
-#: includes/class-admin.php:381
+#: includes/class-admin.php:398
 msgid "Selected Categories"
 msgstr "Seçilen Kategoriler"
 
@@ -1965,39 +1977,39 @@ msgstr "Seçilen kullanıcılar, liste kapsamına uymalarına rağmen gizli kal�
 msgid "Send Confirmation to the New Address"
 msgstr "Onayı Yeni Adrese Gönderin"
 
-#: includes/class-admin.php:362
+#: includes/class-admin.php:369
 msgid "Send registration invitations to a list of prospective members. Each recipient confirms the invitation and completes registration."
 msgstr "Kayıt davetiyelerini potansiyel üyeler için bir listeye gönderin. Her alıcı daveti onaylar ve kaydolmayı tamamlar."
 
-#: includes/class-admin.php:569
+#: includes/class-admin.php:586
 msgid "Sender Information"
 msgstr "Gönderici Bilgileri"
 
-#: includes/class-admin.php:571
+#: includes/class-admin.php:588
 msgid "Sender Name "
 msgstr "Gönderici Adı "
 
-#: includes/class-admin.php:585
+#: includes/class-admin.php:602
 msgid "Sent to the former member when account closure and deletion have finished."
 msgstr "Hesap kapatma ve silme işlemleri tamamlandığında eski üyeye gönderilir."
 
-#: includes/class-admin.php:587
+#: includes/class-admin.php:604
 msgid "Sent to the member with a reset link when a password reset is requested."
 msgstr "Parola sıfırlama istenildiğinde sıfırlama bağlantısı ile üyeye gönderilir."
 
-#: includes/class-admin.php:581
+#: includes/class-admin.php:598
 msgid "Sent to the submitted email address with a confirmation link when a registration request is accepted."
 msgstr "Bir kayıt talebi kabul edildiğinde, onay bağlantısıyla gönderilen email adresine gönderilir."
 
-#: includes/class-admin.php:586
+#: includes/class-admin.php:603
 msgid "Sent when an operator suspends a member's account."
 msgstr "Bir operatör bir üyenin hesabını askıya aldığında gönderilir."
 
-#: includes/class-admin.php:584
+#: includes/class-admin.php:601
 msgid "Sent when approval or removal of a suspension activates the account."
 msgstr "Bir askıya alınmanın onaylanması veya kaldırılması hesabı etkinleştirdiğinde gönderilir."
 
-#: includes/class-admin.php:582
+#: includes/class-admin.php:599
 msgid "Sent when registration is complete and no approval is required."
 msgstr "Kayıt tamamlandığında ve onay gerekmediğinde gönderilir."
 
@@ -2033,7 +2045,7 @@ msgstr "Ayarlar değişti. Bu ekranı yeniden yükleyin."
 msgid "Settings saved."
 msgstr "Ayarlar kaydedildi."
 
-#: includes/class-admin.php:573
+#: includes/class-admin.php:590
 msgid "Shared Signature"
 msgstr "Paylaşılan İmza"
 
@@ -2049,11 +2061,11 @@ msgstr "Kullanabileceğiniz kamu dosyalarını gösteriyoruz."
 msgid "Site Administrator"
 msgstr "Site Yöneticisi"
 
-#: includes/class-admin.php:561
+#: includes/class-admin.php:578
 msgid "Site Key"
 msgstr "Site anahtarı"
 
-#: includes/class-admin.php:27 includes/class-admin.php:437 includes/class-member-list-table.php:60 includes/class-members.php:15
+#: includes/class-admin.php:27 includes/class-admin.php:454 includes/class-member-list-table.php:60 includes/class-members.php:15
 msgid "Site Operator"
 msgstr "Site sorumlusu"
 
@@ -2077,7 +2089,7 @@ msgstr "Site yöneticileri hesaplarını bu ekrandan kapatamazlar."
 msgid "Site operators"
 msgstr "Site operatörleri"
 
-#: includes/class-admin.php:438
+#: includes/class-admin.php:455
 msgid "Site operators can approve members and change their status. They can also be changed back to members. Changing a role ends the user's active login sessions."
 msgstr "Site operatörleri üyeleri onaylayabilir ve statülerini değiştirebilirler. Ayrıca üyelere geri dönüştürülebilirler. Bir rolü değiştirmek, kullanıcının aktif oturum açma seanslarını sona erdirir."
 
@@ -2097,11 +2109,11 @@ msgstr "Bazı kayıt alanları izin verilmemektedir."
 msgid "Some selected members cannot be updated. Select them again. No changes have been made."
 msgstr "Seçilen bazı üyeler güncellenemez. Tekrar seçin. Değişiklik yapılmadı."
 
-#: includes/class-admin.php:564
+#: includes/class-admin.php:581
 msgid "Spam Protection"
 msgstr "Spam Koruması"
 
-#: includes/class-admin.php:553
+#: includes/class-admin.php:570
 msgid "Spam Protection (Cloudflare Turnstile)"
 msgstr "Spam Koruması (Cloudflare Turnstile)"
 
@@ -2113,15 +2125,15 @@ msgstr "Sunucuda kesin bir yol belirtin."
 msgid "Specify the public directory containing WordPress and a separate readable and writable directory outside it."
 msgstr "WordPress ve bunun dışında ayrı bir okunabilir ve yazılabilir dizinin bulunduğu genel dizini belirtin."
 
-#: includes/class-admin.php:361
+#: includes/class-admin.php:368
 msgid "Staff Responsibilities"
 msgstr "Personel Sorumlulukları"
 
-#: includes/class-admin.php:397
+#: includes/class-admin.php:414
 msgid "Standard author archives are also disabled. Display names and output generated by other plugins are not changed."
 msgstr "Standart yazar arşivleri de devre dışı bırakılmıştır. Diğer eklentiler tarafından oluşturulan görüntüleme isimleri ve çıktı değiştirilmez."
 
-#: includes/class-admin.php:610
+#: includes/class-admin.php:627
 msgid "Storage for Member Documents and Images"
 msgstr "Üye Belgeleri ve Görselleri için Depolama"
 
@@ -2129,7 +2141,7 @@ msgstr "Üye Belgeleri ve Görselleri için Depolama"
 msgid "Storage is configured in wp-config.php."
 msgstr "Depolama, wp-config.php'de yapılandırılır."
 
-#: includes/class-admin.php:633
+#: includes/class-admin.php:650
 msgid "Storage path: "
 msgstr "Depolama yolu: "
 
@@ -2137,11 +2149,11 @@ msgstr "Depolama yolu: "
 msgid "Street Address"
 msgstr "Sokak Adresi"
 
-#: includes/class-admin.php:596
+#: includes/class-admin.php:613
 msgid "Subject"
 msgstr "Konu"
 
-#: includes/class-admin.php:636
+#: includes/class-admin.php:653
 msgid "Supported attachments include JPEG, PNG, GIF, WebP, PDF, Word (doc, docx), Excel (xls, xlsx), PowerPoint (ppt, pptx), text (txt), ZIP, and video (MP4, WebM). Upload size limits follow WordPress and server settings. Attachments added through this feature require member login even when attached to a public page."
 msgstr "Desteklenen ekler arasında JPEG, PNG, GIF, WebP, PDF, Word (doc, docx), Excel (xls, xlsx), PowerPoint (ppt, pptx), metin (txt), ZIP ve video (MP4, WebM) bulunur. Yüklenen boyut sınırları WordPress ve sunucu ayarlarına tabidir. Bu özelliğin aracılığıyla eklenen ekler, kamu bir sayfaya eklendiğinde bile üyelik girişi gerektirir."
 
@@ -2149,11 +2161,11 @@ msgstr "Desteklenen ekler arasında JPEG, PNG, GIF, WebP, PDF, Word (doc, docx),
 msgid "Suspend"
 msgstr "Geçici olarak askıya al"
 
-#: includes/class-admin.php:409 includes/class-member-list-table.php:34 includes/class-members.php:5
+#: includes/class-admin.php:426 includes/class-member-list-table.php:34 includes/class-members.php:5
 msgid "Suspended"
 msgstr "Geçici olarak askıya alındı"
 
-#: includes/class-admin.php:583
+#: includes/class-admin.php:600
 msgid "Tells the member that their account is awaiting approval."
 msgstr "Üyeye hesabının onay beklediğini söyler."
 
@@ -2161,7 +2173,7 @@ msgstr "Üyeye hesabının onay beklediğini söyler."
 msgid "Test keys cannot be used on a production site. Get keys for this site from Cloudflare."
 msgstr "Test anahtarları bir üretim sitesinde kullanılamaz. Bu site için anahtarları Cloudflare'dan edinin."
 
-#: includes/class-admin.php:409
+#: includes/class-admin.php:426
 msgid "The Available Post Types column shows where each member can create content. Site administrators can change these permissions in Posting Settings."
 msgstr "Mevcut Gönderi Türleri sütunu, her üyenin içeriği nerede oluşturabileceğini gösterir. Site yöneticileri, bu izinleri Gönderi Ayarları'nda değiştirebilirler."
 
@@ -2171,7 +2183,7 @@ msgstr "Sınıflandırma entegrasyonu doğrulanamadı. Bu ekranı yeniden açın
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-admin.php:536
+#: includes/class-admin.php:553
 msgid "The fields are specified by %s in the WordPress configuration file (wp-config.php)."
 msgstr "Alanlar, %s'ın WordPress yapılandırma dosyasında (wp-config.php) belirtilir."
 
@@ -2213,11 +2225,11 @@ msgstr "Sitede gösterilen isim. nickname'unuzu kullanmak için boş bırakın."
 msgid "The page is created as a draft. Existing pages, the site front page, and the login redirect are not changed. The member directory is not inserted automatically."
 msgstr "Sayfa bir taslak olarak oluşturulur. Mevcut sayfalar, site ön sayfası ve oturum açma yönlendirmesi değiştirilmez. Üye dizini otomatik olarak eklenmez."
 
-#: includes/class-admin.php:499
+#: includes/class-admin.php:516
 msgid "The profile configured in atshift User Profile Fields is used for registration and account editing."
 msgstr "atshift User Profile Fields'da yapılandırılan profil, kayıt ve hesap düzenleme için kullanılır."
 
-#: includes/class-admin.php:530
+#: includes/class-admin.php:547
 msgid "The profile layout, field order, and conditional rules are used automatically. You do not need to select fields again or grant additional front-end display or self-editing permissions here."
 msgstr "Profil düzeni, alan sırası ve koşulu olan kurallar otomatik olarak kullanılır. Alanları tekrar seçmen veya burada ek ön uç görüntüleme veya öz düzenleme izinleri vermen gerekmez."
 
@@ -2261,11 +2273,11 @@ msgstr "Bu dosyalar yalnızca yetkili üyeler tarafından görülebilir. "
 msgid "These files are visible to everyone. "
 msgstr "Bu dosyalar herkes tarafından görülebiliyor. "
 
-#: includes/class-admin.php:556
+#: includes/class-admin.php:573
 msgid "These keys are configured on the server by the person who set up your site. Ask them to make any changes."
 msgstr "Bu anahtarlar, sitenizi kuran kişi tarafından sunucuda yapılandırılır. Onlardan herhangi bir değişiklik yapmalarını isteyin."
 
-#: includes/class-admin.php:466
+#: includes/class-admin.php:483
 msgid "These pages are published in WordPress, but that does not make members' personal information public. The plugin checks access and displays account details, editing forms, and withdrawal forms only to the account owner. Leave these pages published."
 msgstr "Bu sayfalar WordPress'da yayınlanır, ancak bu üyelerin kişisel bilgilerini kamuya açık yapmaz. Eklenti erişimi kontrol eder ve hesap ayrıntılarını, formları düzenlemeyi ve para çekme formlarını yalnızca hesap sahibine görüntüler. Bu sayfaları yayınlamaya devam edin."
 
@@ -2355,7 +2367,7 @@ msgstr "Bu doğrulama bilgileri kullanılamaz."
 msgid "To continue registration, open the following link within 30 minutes and click the confirmation button.\n{link}\n\nIf you did not request this, please ignore this email."
 msgstr "Kayıtın devam etmesi için, 30 dakika içinde aşağıdaki bağlantıyı açın ve onay düğmesine tıklayın.\n\n{link}\n\nBunu talep etmediyseniz, lütfen bu email'i görmezden gelin."
 
-#: includes/class-admin.php:469
+#: includes/class-admin.php:486
 msgid "To create a page yourself, paste this shortcode into its content: "
 msgstr "Kendi bir sayfa oluşturmak için, bu kısa kodu içeriğine yapıştırın: "
 
@@ -2367,7 +2379,7 @@ msgstr "Gönderinizde bir görüntü görüntülemek için bunu Kısa Kod bloğu
 msgid "To keep a field out of registration and account editing forms, open the field in atshift User Profile Fields and turn on \"Hide from member registration and account forms\" under Member Forms."
 msgstr "Bir alanı kayıt ve hesap düzenleme formlarından uzak tutmak için alanı atshift User Profile Fields'da açın ve Üye Formları altında \"Üye kayıtlarından ve hesap formlarından gizle\"yi açın."
 
-#: includes/class-admin.php:534
+#: includes/class-admin.php:551
 msgid "To use custom fields defined in code, provide the integration that renders and saves them in registration and editing forms, then specify their identifiers. Leave this empty if no additional fields are needed."
 msgstr "Kodda tanımlanan özel alanları kullanmak için, bunları kayıt ve düzenleme formlarında görüntüleyen ve kaydeden entegrasyonu sağlayın, ardından tanımlayıcılarını belirtin. Ek alan gerekmediği sürece bunu boş bırakın."
 
@@ -2375,7 +2387,7 @@ msgstr "Kodda tanımlanan özel alanları kullanmak için, bunları kayıt ve d�
 msgid "To verify your identity, log in again and complete this within 10 minutes."
 msgstr "Kimliğinizi doğrulamak için tekrar oturum açın ve bunu 10 dakika içinde tamamlayın."
 
-#: includes/class-admin.php:367
+#: includes/class-admin.php:379
 msgid "Together with atshift Members, it lets you choose posting permissions by user category. Add atshift Members Pro to delegate member management by category and send targeted announcements."
 msgstr "atshift Members ile birlikte, kullanıcı kategorisine göre yayınlama izinlerini seçmenizi sağlar. Kategori bazında üye yönetimini devretmek ve hedeflenen duyurular göndermek için atshift Members Pro ekleyin."
 
@@ -2387,7 +2399,7 @@ msgstr "Seçilen gönderileri site operatörüye aktarın ve hesabımı kapatın
 msgid "Try Pro Add-on"
 msgstr "Pro Eklentisini Deneyin"
 
-#: includes/class-admin.php:489
+#: includes/class-admin.php:506
 msgid "Turning this off stops new registration requests. People who have already received a confirmation email can still complete registration before the link expires. Existing members can continue to log in."
 msgstr "Bunu kapatmak yeni kayıt taleplerini durdurur. Daha önce bir onay email alan kişiler, bağlantının süresi dolmadan önce yine de kaydolmayı tamamlayabilirler. Mevcut üyeler oturum açmaya devam edebilirler."
 
@@ -2395,7 +2407,7 @@ msgstr "Bunu kapatmak yeni kayıt taleplerini durdurur. Daha önce bir onay emai
 msgid "Unavailable"
 msgstr "Kullanılamıyor"
 
-#: includes/class-admin.php:387
+#: includes/class-admin.php:404
 msgid "Unavailable category ("
 msgstr "Mevcut olmayan kategori ("
 
@@ -2417,7 +2429,7 @@ msgstr "Görüntüler, videolar ve belgeleri yükleyin."
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:58
+#: includes/class-content.php:59
 msgid "Uploaded to This %s"
 msgstr "Bu %s'a yüklendi"
 
@@ -2443,7 +2455,7 @@ msgstr "Katılan üyelere duyuru email'leri göndermek veya daha sonra planlamak
 msgid "Use 1–60 letters, numbers, periods, hyphens, or underscores. Your username cannot be changed after registration. You can also log in with your email address."
 msgstr "1-60 harf, rakam, noktalama işareti, işaretsiz boşluk veya alt çizgi kullanın. Kullanıcı adınız kayıtdan sonra değiştirilemez. Ayrıca email adresinizle de oturum açabilirsiniz."
 
-#: includes/class-admin.php:623
+#: includes/class-admin.php:640
 msgid "Use a File Server or NAS"
 msgstr "Bir Dosya Sunucusu veya NAS kullanın"
 
@@ -2451,23 +2463,27 @@ msgstr "Bir Dosya Sunucusu veya NAS kullanın"
 msgid "Use a password of at least 12 characters and no more than 256 bytes."
 msgstr "En az 12 karakter ve en fazla 256 bayt uzunluğunda bir şifre kullanın."
 
-#: includes/class-admin.php:613
+#: includes/class-admin.php:630
 msgid "Use a private directory on the web server or a file server/NAS share already mounted on that server."
 msgstr "Web sunucusundaki özel bir dizini veya bu sunucuya zaten yüklü olan bir dosya sunucusu/NAS paylaşımını kullanın."
 
-#: includes/class-admin.php:363
+#: includes/class-admin.php:381
+msgid "Use an AI assistant to find and count members by profile fields selected by an administrator. You can also propose profile and classification changes for administrator approval."
+msgstr "Yöneticinin seçtiği profil alanlarına göre üyeleri bulmak ve saymak için yapay zekâ asistanını kullanın. Profil ve sınıflandırma değişikliği önerilerini de yönetici onayına sunabilirsiniz."
+
+#: includes/class-admin.php:370
 msgid "Use atshift User Profile Fields and its Pro Add-on to create hierarchical classifications such as branches, departments, or membership types. Use these categories to assign member management responsibilities and target announcements."
 msgstr "Şubeler, departmanlar veya üyelik türleri gibi hiyerarşik sınıflandırmalar oluşturmak için atshift User Profile Fields ve Pro Eklentisini kullanın. Üye yönetimi sorumluluklarını atamak ve duyuruları hedeflemek için bu kategorileri kullanın."
 
-#: includes/class-admin.php:614
+#: includes/class-admin.php:631
 msgid "Use the Web Server Running WordPress"
 msgstr "WordPress Çalıştırılan Web Sunucusunu Kullanın"
 
-#: includes/class-admin.php:570
+#: includes/class-admin.php:587
 msgid "Use your organization's or site's name so recipients can recognize the sender, for example, Example Association Office."
 msgstr "Alıcıların göndereni tanımasını sağlamak için kuruluşunuzun veya sitenizin adını kullanın, örneğin Örnek Derneği Ofisi."
 
-#: includes/class-admin.php:561
+#: includes/class-admin.php:578
 msgid "Used to display the verification widget on your forms."
 msgstr "Formlarınızda doğrulama widget'ını görüntülemek için kullanılır."
 
@@ -2475,7 +2491,7 @@ msgstr "Formlarınızda doğrulama widget'ını görüntülemek için kullanıl�
 msgid "User (Posting Permissions)"
 msgstr "Kullanıcı (Gönderi Yetkilendirmeleri)"
 
-#: includes/class-admin.php:458
+#: includes/class-admin.php:475
 msgid "User Categories and Posting Permissions"
 msgstr "Kullanıcı Kategorileri ve Yayınlama Yetkilileri"
 
@@ -2491,7 +2507,7 @@ msgstr "Kullanıcı bulunamadı."
 msgid "Username"
 msgstr "Kullanıcı adı"
 
-#: includes/class-admin.php:495
+#: includes/class-admin.php:512
 msgid "Username (required; cannot be changed after registration)"
 msgstr "Kullanıcı adı (gereklidir; kayıttan sonra değiştirilemez)"
 
@@ -2507,7 +2523,7 @@ msgstr "Doğrulama başarısız oldu. Sayfayı yeniden yükleyin ve tekrar deney
 msgid "Verified email address: "
 msgstr "Doğrulanmış email adresi: "
 
-#: includes/class-admin.php:589
+#: includes/class-admin.php:606
 msgid "Verifies ownership of the new address when a member changes their email."
 msgstr "Bir üye email'unu değiştirirken yeni adresin sahipliğini doğrular."
 
@@ -2523,7 +2539,7 @@ msgstr "Sürüm %s"
 
 #. translators: Placeholders represent the named item, path, field identifier, or count described in this message.
 #, php-format
-#: includes/class-content.php:40 includes/class-content.php:42
+#: includes/class-content.php:41 includes/class-content.php:43
 msgid "View %s"
 msgstr "%s'u görüntüle"
 
@@ -2531,7 +2547,7 @@ msgstr "%s'u görüntüle"
 msgid "View Details"
 msgstr "Ayrıntıları Görüntüle"
 
-#: includes/class-admin.php:470
+#: includes/class-admin.php:487
 msgid "View Page"
 msgstr "Sayfayı Görüntüle"
 
@@ -2549,7 +2565,7 @@ msgstr "Web sitesi URL"
 msgid "When changing the site key, enter the matching secret key from the same widget settings."
 msgstr "Site anahtarını değiştirirken, aynı widget ayarlarından eşleşen gizli anahtarı girin."
 
-#: includes/class-admin.php:491
+#: includes/class-admin.php:508
 msgid "When enabled, new members must wait for review. Set their status to Active in Member Management to grant access. If unsure, you can start with this unchecked."
 msgstr "Etkinleştirildiğinde, yeni üyeler inceleme beklemelidir. Erişim sağlamak için durumlarını Üye Yönetimi'nde Aktif olarak ayarlayın. Emin değilseniz, bunu işaretlenmemiş olarak başlayabilirsiniz."
 
@@ -2557,7 +2573,7 @@ msgstr "Etkinleştirildiğinde, yeni üyeler inceleme beklemelidir. Erişim sağ
 msgid "Who can view it"
 msgstr "Kim görebilir"
 
-#: includes/class-admin.php:525
+#: includes/class-admin.php:542
 msgid "Without a profile plugin integration, the form includes a username, first and last names, email address, and password. Add any additional profile fields using the settings below."
 msgstr "Bir profil eklentisi entegrasyonu olmadan, form bir kullanıcı adı, soyadları, email adresi ve şifre içerir. Aşağıdaki ayarları kullanarak ek profil alanları ekleyin."
 
@@ -2565,7 +2581,7 @@ msgstr "Bir profil eklentisi entegrasyonu olmadan, form bir kullanıcı adı, so
 msgid "WordPress Standard Roles"
 msgstr "WordPress Standart Roller"
 
-#: includes/class-admin.php:631
+#: includes/class-admin.php:648
 msgid "WordPress Web Server (Private Directory)"
 msgstr "WordPress Web Sunucusu (Özel Dizin)"
 
@@ -2593,11 +2609,11 @@ msgstr "Bu eylemi gerçekleştiremezsiniz."
 msgid "You cannot select this file."
 msgstr "Bu dosyayı seçemezsiniz."
 
-#: includes/class-content.php:132 includes/class-files.php:227 includes/class-files.php:236
+#: includes/class-content.php:138 includes/class-files.php:227 includes/class-files.php:236
 msgid "You cannot view this content."
 msgstr "Bu içeriği görüntüleyemezsiniz."
 
-#: includes/class-admin.php:419
+#: includes/class-admin.php:436
 msgid "You cannot view this member's settings."
 msgstr "Bu üyenin ayarlarını görüntüleyemezsiniz."
 
@@ -2741,11 +2757,11 @@ msgstr "atshift Members: Her dakika"
 msgid "atshift User Profile Fields / Pro Add-on"
 msgstr "atshift User Profile Fields / Pro Add-on"
 
-#: includes/class-admin.php:577
+#: includes/class-admin.php:594
 msgid "{site} Office"
 msgstr "{site} Ofis"
 
-#: includes/class-admin.php:573
+#: includes/class-admin.php:590
 msgid "{site} Office\nContact: info@example.com\nhttps://example.com/"
 msgstr "{site} Ofis\n\nİletişim: info@example.com\n\nhttps://example.com/"
 

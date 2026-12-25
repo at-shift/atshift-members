@@ -4,7 +4,7 @@ Tags: membership, member directory, private content, user registration, access c
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -154,6 +154,10 @@ Private downloads recheck membership and parent-content access. Public content c
 Account closure permanently erases the account and plugin-managed data by default. Members can explicitly transfer selected contributions to a non-login site custodian. Shared physical files, backups, and data stored by unrelated plugins have limits explained before final confirmation.
 
 == Changelog ==
+
+= 1.0.4 =
+
+* The Related Plugins page now explains what each Pro add-on can do through MCP and links to the setup guides for atshift Members Pro and atshift User Profile Fields Pro.
 
 = 1.0.3 =
 * Make WordPress 7.2 random post selection respect membership visibility.

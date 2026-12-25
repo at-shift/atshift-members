@@ -112,7 +112,7 @@ The data sent, retention behavior, and links to the applicable terms and privacy
 
 ## Operational notes
 
-- Version 1.0.1 supports WordPress single-site installations.
+- This plugin supports WordPress single-site installations.
 - Disable shared caching for all member pages.
 - Before production use, test registration, confirmation email, login, posting, access control, private files, and account closure on a staging site.
 - Review any REST API, profile, or SEO data exposed by optional third-party plugins separately.
@@ -126,6 +126,10 @@ The current release targets WordPress 6.6 or later and PHP 8.1 or later. Validat
 ## License
 
 GPL-2.0-or-later. See [LICENSE](LICENSE).
+
+## 1.0.4
+
+- The Related Plugins page now explains what each Pro add-on can do through MCP and links to the setup guides for atshift Members Pro and atshift User Profile Fields Pro.
 
 ## 1.0.1
 
