@@ -110,6 +110,12 @@ Bundled catalogs cover Japanese, US English, German, Spanish, French, Indonesian
 
 The data sent, retention behavior, and links to the applicable terms and privacy policies are documented in the [WordPress.org readme](readme.txt).
 
+## XML sitemaps
+
+Members omits restricted content, account pages, the member home and pages containing member shortcodes from automatically generated XML sitemaps. This includes manually inserted shortcodes for the Pro workspace and notification preferences, even after Pro is deactivated. A directory page is eligible when the directory is enabled for Everyone and the page has no other restrictions.
+
+This applies to WordPress core, Yoast SEO, Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO, XML Sitemap & Google News and XML Sitemap Generator for Google. SEO SIMPLE PACK uses the core sitemap. After upgrading, clear any page or CDN caches and review manually added URLs. Sitemap exclusion alone does not restrict access or remove previously indexed results.
+
 ## Operational notes
 
 - This plugin supports WordPress single-site installations.
@@ -126,6 +132,10 @@ The current release targets WordPress 6.6 or later and PHP 8.1 or later. Validat
 ## License
 
 GPL-2.0-or-later. See [LICENSE](LICENSE).
+
+## 1.0.5
+
+- Exclude restricted content and pages with member shortcodes from WordPress and supported SEO plugin XML sitemaps, even when Members Pro is deactivated. Public member directories remain eligible for inclusion.
 
 ## 1.0.4
 

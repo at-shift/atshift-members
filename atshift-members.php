@@ -3,7 +3,7 @@
  * Plugin Name: atshift Members
  * Plugin URI: https://plugins.at-shift.net/members/
  * Description: Build a simple, easy-to-understand membership site.
- * Version: 1.0.4
+ * Version: 1.0.5
  * Requires at least: 6.6
  * Requires PHP: 8.1
  * Author: @shift
@@ -13,7 +13,7 @@
  * Domain Path: /languages
  */
 defined('ABSPATH') || exit;
-foreach (['legacy','store','services','mail','members','withdrawal','audience','scope','files','content','posting','media','profile','profile-preset','registration','screens','dashboard','directory','admin','plugin-listing'] as $atshift_members_file) {
+foreach (['legacy','store','services','mail','members','withdrawal','audience','scope','files','content','sitemaps','posting','media','profile','profile-preset','registration','screens','dashboard','directory','admin','plugin-listing'] as $atshift_members_file) {
     require_once __DIR__ . '/includes/class-' . $atshift_members_file . '.php';
 }
 unset($atshift_members_file);
@@ -51,6 +51,7 @@ add_action('plugins_loaded', function() {
     \Atshift\Membership\Members::hooks();
     \Atshift\Membership\Withdrawal::hooks();
     \Atshift\Membership\Content::hooks();
+    \Atshift\Membership\Sitemaps::hooks();
     \Atshift\Membership\Audience::hooks();
     \Atshift\Membership\Scope::hooks();
     \Atshift\Membership\Files::hooks();

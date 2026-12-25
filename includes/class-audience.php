@@ -40,7 +40,6 @@ final class Audience {
             if(in_array($cap,['read_post','edit_post','delete_post'],true) && isset($args[0]) && !self::allows((int)$args[0],$user))return ['do_not_allow'];
             return $caps;
         },PHP_INT_MAX,4);
-        add_filter('wp_sitemaps_posts_query_args',function($args){$args['meta_query']=['relation'=>'AND',$args['meta_query']??[],['key'=>self::META,'compare'=>'NOT EXISTS'],['key'=>'_atshme_publication_lock','compare'=>'NOT EXISTS']];return $args;},20);
         add_filter('pre_get_posts',function($q){$q->set('suppress_filters',false);});
     }
 }

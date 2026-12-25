@@ -11,9 +11,6 @@ final class Content {
         add_filter('map_meta_cap',[self::class,'caps'],PHP_INT_MAX,4);
         add_action('template_redirect',[self::class,'guard'],0);
         add_filter('rest_pre_dispatch',[self::class,'rest'],PHP_INT_MAX,3);
-        add_filter('wp_sitemaps_post_types',function($types){unset($types['atshme_post'],$types['atshme_notice']);return $types;});
-        add_filter('wp_sitemaps_add_provider',function($provider,$name){return $name==='users'?false:$provider;},10,2);
-        add_filter('wp_sitemaps_posts_query_args',[self::class,'sitemap'],10,2);
         add_filter('the_content',function($content){return self::denied(get_the_ID()) ? '' : $content;},PHP_INT_MAX);
         add_filter('the_excerpt',function($content){return self::denied(get_the_ID()) ? '' : $content;},PHP_INT_MAX);
         add_filter('oembed_response_data',function($data,$post){return self::protected($post->ID)||self::withdrawn($post)?false:$data;},PHP_INT_MAX,2);
@@ -145,14 +142,5 @@ final class Content {
             if (preg_match('#^/wp/v2/comments/(\d+)#',$route,$m)) {$c=get_comment((int)$m[1]);if ($c && self::denied($c->comment_post_ID)) return new \WP_Error('rest_not_found',__('Not found.', 'atshift-members'),['status'=>404]);}
         }
         return $result;
-    }
-    public static function sitemap($args,$type) {
-        global $wpdb;
-        // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery,WordPress.DB.DirectDatabaseQuery.NoCaching -- Security-sensitive current state or atomic transaction/lock operation; WordPress object caching cannot provide these fresh predicates or synchronization semantics.
-        $args['author__not_in']=array_unique(array_merge($args['author__not_in']??[],array_map('intval',$wpdb->get_col("SELECT user_id FROM {$wpdb->usermeta} WHERE meta_key='_atshme_state' AND meta_value IN ('withdrawn','withdrawing')"))));
-        $args['meta_query']=['relation'=>'AND',$args['meta_query']??[],['relation'=>'OR',['key'=>'_atshme_members_only','compare'=>'NOT EXISTS'],['key'=>'_atshme_members_only','value'=>'1','compare'=>'!=']]];
-        $args['post__not_in']=array_unique(array_merge($args['post__not_in']??[],array_map('intval',array_values(get_option('atshme_pages',[])))));
-        if (in_array($type,['atshme_post','atshme_notice'],true)) $args['post__in']=[0];
-        return $args;
     }
 }

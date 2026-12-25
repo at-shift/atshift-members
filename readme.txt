@@ -4,7 +4,7 @@ Tags: membership, member directory, private content, user registration, access c
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -86,6 +86,12 @@ Yes. Posting Settings lets an administrator choose which registered post types a
 
 Only if an administrator enables it and selects Everyone. The directory is disabled by default. Login names, email addresses, and administrative permissions are not directory fields.
 
+= Are member pages listed in XML sitemaps? =
+
+Members excludes restricted content, account pages, the member home and pages containing member shortcodes, including manually placed Pro workspace and notification settings shortcodes. A directory open to Everyone can appear if the page has no other restrictions.
+
+This covers WordPress core, Yoast SEO, Rank Math, All in One SEO, SEOPress, The SEO Framework, Slim SEO, XML Sitemap & Google News and XML Sitemap Generator for Google. SEO SIMPLE PACK uses the core sitemap. Clear external caches after upgrading and check any manually added URLs. Sitemap exclusion alone does not prevent access or remove previously indexed results.
+
 = Are normal Media Library uploads private? =
 
 No. Standard WordPress uploads remain public. Member-only files must use the configured private storage and the member-only attachment controls.
@@ -154,6 +160,10 @@ Private downloads recheck membership and parent-content access. Public content c
 Account closure permanently erases the account and plugin-managed data by default. Members can explicitly transfer selected contributions to a non-login site custodian. Shared physical files, backups, and data stored by unrelated plugins have limits explained before final confirmation.
 
 == Changelog ==
+
+= 1.0.5 =
+
+* Exclude restricted content and pages with member shortcodes from WordPress and supported SEO plugin XML sitemaps, even when Members Pro is deactivated. Public member directories remain eligible for inclusion.
 
 = 1.0.4 =
 
